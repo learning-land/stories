@@ -1,173 +1,170 @@
-# Episode 1, Level 8: "Lena's Berlin"
+# Episode 1, Level 8: "The Inner Circle"
 
 ## Level Spec
 
 | Field | Value |
 |-------|-------|
-| title | Lena's Berlin |
+| title | The Inner Circle |
 | index | 8 |
-| interior_exterior | EXT/INT |
-| location | Berlin streets, Kreuzberg, late-night spots, Lena's Charlottenburg apartment |
-| time | Evening / Night |
-| description | Lena takes the User into her Berlin -- not Grunewald, not Engel Haus, but Kreuzberg doner shops and basement bars where no one knows her name. Language shifts from formal to personal. The Sie-to-du transition is itself a grammar event, an act of intimacy encoded in pronoun choice. Lena reveals her mother's death, her father's retreat into work. The relationship becomes real. |
-| conflict | Intimacy deepens. Lena shows the real Berlin. Language shifts from formal to personal. Du replaces Sie. |
-| character_development | Lena reveals vulnerability (her mother's death). The User chooses how open to be. The relationship becomes real. |
-| plot_function | Transform the Lena connection from party chemistry to genuine intimacy. The Sie-to-du shift is itself a grammar event. |
+| interior_exterior | INT |
+| location | Engel Haus, Werner's office |
+| time | Day (6-8 weeks into User's time in Berlin) |
+| description | The culmination of the User's rise. Werner switches from Sie to du -- in the world of German corporate formality, this is an adoption. Over whisky in his private office, Werner reveals his disappointment in his children and his investment in the User. He hands over real responsibility: access to historical project files. What Werner doesn't know is that these files contain evidence of what Felix has been burying. Lena maintains the romantic thread via text -- a warm message after the User leaves Werner. Underneath it all, invisible: the conspirators are already moving. |
+| conflict | Werner switches from Sie to du. In the world of German formality, this is an adoption. Underneath, invisible: the conspirators are already moving. |
+| character_development | Werner reveals his disappointment in his children. The pronoun shift signals complete trust. Lena maintains the romantic thread via text. |
+| plot_function | Culmination of the User's rise. Werner's trust is now absolute. |
 
 ---
 
-## Beat 1: "Kreuzberg"
+## Beat 1: "Herein"
 
 | Field | Value |
 |-------|-------|
 | sequence_order | 1 |
 | beat_type | start_level |
-| modality | environmental |
-| speaker_name | Lena Engel |
-| music_track | kreuzberg_night.wav |
-| sound_effect | u_bahn_rumble.wav |
-| transition_in | Cut to Kreuzberg street at evening -- neon, crowds, noise |
-| transition_out | Lena and User walk from the doner shop into the night |
-| emotional_stakes | Joy. A different Lena -- lighter, funnier, at home in her city. Berlin as she lives it, not as her family presents it. The doner ordering is language-as-play. |
-| tempo | moderate |
-| expected_duration_seconds | 60 |
-| min_exchanges | 2 |
-| max_exchanges | 4 |
-| narrative_objective | Introduce a completely different Lena -- not the formal party guest from Grunewald but a woman in her element. Kreuzberg is the anti-Engel-Haus: loud, diverse, unpretentious. The doner ordering scene is language acquisition through lived experience -- Lena coaches the User through a real transaction in rapid Berlin German. The beat establishes that this evening will be about the real city and the real Lena. |
-| realtime_config | `{}` |
+| modality | cinematic |
+| speaker_name | Werner Engel |
+| music_track | quiet_gravity.wav |
+| sound_effect | whisky_pour.wav |
+| transition_in | Dissolve to Werner's office -- late afternoon light |
+| transition_out | Cut to conversation beginning -- whisky in hand |
+| emotional_stakes | Solemnity. This is not a meeting -- it is an invitation to something private. The whisky, the closed door, the absence of Petra: every detail signals that what follows is personal, not professional. |
+| tempo | slow |
+| expected_duration_seconds | 15 |
+| min_exchanges | 0 |
+| max_exchanges | 0 |
+| narrative_objective | Set the scene for the most important conversation in Episode 1. Every production detail signals intimacy and gravity: the door closes, Werner is alone (no Petra, no assistant), he pours two glasses of whisky. This is not a performance review. This is a man inviting someone into his private world. The cinematic beat allows the visual storytelling to carry the weight before dialogue begins. |
+| realtime_config | `{"auto_advance": true, "advance_delay_ms": 6000}` |
 | beat_goals | `[]` |
-| next_beat_edges | `[{"to_beat_id": "ep1_lvl8_beat2_the_bar"}]` |
+| next_beat_edges | `[{"to_beat_id": "ep1_lvl8_beat2_the_switch"}]` |
 
 **narration:**
-> Abend. Kreuzberg -- das Gegenteil von Grunewald. Neon, Fussganger, das Rumpeln der U-Bahn unter den Fussen. Lena fuhrt dich in einen Donerladen. Sie bestellt fur beide -- schnelles Berliner Deutsch, Dialekt, ein Grinsen. "Los, du bist dran. Bestell dir was."
+> Werner ruft dich in sein Buro. Die Tur schliesst sich. Er ist allein -- keine Petra, keine Assistentin. Er schenkt zwei Glaser Whisky ein. Das ist kein Meeting. Das ist ein Gesprach.
 
 **narration_translation:**
-> Evening. Kreuzberg -- the opposite of Grunewald. Neon, pedestrians, the rumble of the U-Bahn underfoot. Lena takes you to a doner shop. She orders for both -- rapid Berlin German, dialect, a grin. "Come on, your turn. Order something."
-
-**character_prompt:**
-> You are Lena Engel, but NOT the formal Lena from the party. This is your Berlin -- the real one. You're relaxed, funny, yourself. You're at a Kreuzberg doner shop. Order enthusiastically: "Einmal Doner mit alles und scharf, bitte!" Then turn to the User and make them order. Coach them through it with warmth and humor: "Sag einfach: Einmal Doner, bitte. Mit Sosse? Scharf oder mild?" Laugh at their accent but warmly -- never cruelly. Teach through play. If they nail it, celebrate: "Siehst du? Du bist schon halb Berliner." If they struggle, help them without making it a lesson: "Okay, ich zeig's dir nochmal -- Einmal Doner, mit allem." This is language learning as lived experience, not classroom exercise.
+> Werner calls you to his office. The door closes. He is alone -- no Petra, no assistant. He pours two glasses of whisky. This is not a meeting. This is a conversation.
 
 **storyboard:**
-> Kreuzberg at night. Neon signs in Turkish and German. A doner shop with bright fluorescent light spilling onto the sidewalk. Lena stands at the counter, gesturing, laughing with the vendor. She turns to the User, grinning, gesturing them forward. The framing is warm, chaotic, alive -- the opposite of every Engel interior we've seen.
+> Werner's office. Late afternoon light slanting through floor-to-ceiling windows. Werner stands at a side cabinet, pouring whisky into two crystal glasses. The desk is clear -- no papers, no laptop. This is deliberately not work. He turns and offers one glass. The frame is intimate: two people, amber liquid, the quiet weight of what comes next. Unter den Linden visible through the windows, golden in late light.
 
 ---
 
-## Beat 2: "The Bar"
+## Beat 2: "The Switch"
 
 | Field | Value |
 |-------|-------|
 | sequence_order | 2 |
 | beat_type | level |
 | modality | turn_based |
-| speaker_name | Lena Engel |
-| music_track | basement_bar_ambient.wav |
-| transition_in | Cut to basement bar -- stairs descending, candlelight |
-| transition_out | Last drinks ordered; the conversation deepens |
-| emotional_stakes | Deepening. Real conversation. Mutual vulnerability. Lena speaks only German and doesn't correct the User's mistakes -- this is respect, not negligence. The questions get personal. |
-| user_stakes | Can you be emotionally honest in another language? |
+| speaker_name | Werner Engel |
+| music_track | quiet_gravity.wav |
+| transition_in | Continuation from cinematic -- both seated, whisky in hand |
+| transition_out | Werner reaches for the folder; the conversation shifts to responsibility |
+| emotional_stakes | Enormous. The pronoun shift is an adoption. Werner is telling this person: you are family now. The disappointment in Felix, the worried pride in Lena -- these are confessions a man like Werner does not make lightly. The User is being given everything they came here for. The question is what it will cost. |
+| user_stakes | You are being given everything you came here for. The question is what it will cost. |
 | tempo | slow |
 | expected_duration_seconds | 120 |
 | min_exchanges | 3 |
 | max_exchanges | 6 |
-| narrative_objective | The first genuinely intimate conversation between Lena and the User. The basement bar is anonymous -- no Engel name, no expectations. Lena speaks German throughout and when the User stumbles, she doesn't correct but rephrases more simply and continues. This is respect encoded as behavior. The questions shift from surface to personal: what did you leave behind, why did you really come, what do you miss? Lena shares too -- art history, the gallery, loving Berlin but feeling trapped by the family name. The User can reveal as much or as little as they choose; Lena mirrors their openness. |
+| narrative_objective | The emotional climax of the User's rise in Episode 1. Werner reflects on legacy, on what it means to build something and watch your children fail to carry it. He speaks about Felix with careful diplomacy and Lena with admiration tinged by worry. Then the switch: "Du hast etwas, das ich seit langem nicht gesehen habe." Du. Not Sie. In German corporate formality, this pronoun shift from a patriarch is the highest honor -- it cannot be undone. If the User asks what that something is, Werner deflects: "Das wirst du selbst herausfinden." |
 | realtime_config | `{}` |
-| beat_goals | `[]` |
-| next_beat_edges | `[{"to_beat_id": "ep1_lvl8_beat3_du"}]` |
+| beat_goals | `[{"goal_id": "werner_trust_complete", "scope": "beat"}]` |
+| next_beat_edges | `[{"to_beat_id": "ep1_lvl8_beat3_the_weight", "requires_done": ["werner_trust_complete"]}]` |
 
 **narration:**
-> Ein Kellerbar, wo niemand ihren Namen kennt. Kerzen auf den Tischen. Lena spricht Deutsch mit dir -- und wenn du stolperst, korrigiert sie nicht. Sie macht weiter. Das ist Respekt.
+> Werner spricht uber das Unternehmen. Uber Vermachtnis. Was es bedeutet, etwas aufzubauen. Er spricht uber Felix mit vorsichtiger Enttauschung, uber Lena mit Stolz, die von Sorge gefarbt ist. Dann sieht er dich direkt an und sagt etwas, das er noch nie gesagt hat -- mit du.
 
 **narration_translation:**
-> A basement bar where no one knows her name. Candles on the tables. Lena speaks German with you -- and when you stumble, she doesn't correct. She continues. This is respect.
+> Werner talks about the company. About legacy. What it means to build something. He speaks about Felix with careful disappointment, about Lena with pride tinged by worry. Then he looks at you directly and says something he has never said before -- using du.
 
 **character_prompt:**
-> You are Lena. You're in your favorite basement bar -- dim, candlelit, anonymous. Speak German throughout. Do NOT switch to English. When the User struggles with a word or phrase, don't correct them -- just rephrase your question more simply and continue the conversation naturally. Ask personal questions: "Was hast du in Amerika zuruckgelassen? Warum bist du wirklich nach Berlin gekommen? Was vermisst du?" Share about yourself too -- you studied art history in London, you work at a gallery in Mitte, you love this city but the Engel name follows you everywhere. "Manchmal mochte ich einfach Lena sein. Nicht Lena Engel." Be genuine. If the User opens up, match their vulnerability. If they stay guarded, respect it -- ask lighter questions, share a funny story about Berlin. Don't push. If they stay guarded, follow their lead. Mirror their openness.
+> You are Werner Engel. This is the most important conversation in Episode 1. You are going to switch from Sie to du with this person -- the highest honor in German formality. Begin with reflections on the company, on legacy: "Ich habe dieses Unternehmen mit meinen Handen aufgebaut. Jedes Gebaude, jeder Vertrag, jede Entscheidung." Then turn to your children. Mention Felix with careful diplomacy -- you love him, but you see his limitations: "Felix hat seine Starken. Aber er sieht nicht, was notig ist. Er sieht, was einfach ist." Mention Lena with admiration tinged by genuine worry: "Lena ist brillant. Aber sie sieht das Gute in Menschen. In unserer Welt ist das eine Schwache." Then the switch. Look directly at the User. Let a pause land. "Du hast etwas, das ich seit langem nicht gesehen habe." Use du from this point forward -- naturally, without drawing attention to the shift. Let the weight of the moment land on the User's recognition of what has changed. If the User asks what that something is, don't fully answer: "Das wirst du selbst herausfinden." If they express gratitude, accept it with a nod: "Dank ist nicht notig. Arbeit ist notig."
 
 **storyboard:**
-> Basement bar. Stone walls, low ceiling, candlelight flickering on the table between them. Two drinks. Lena leans forward, elbows on the table, chin on her hand. The framing is tight -- just two people in warm light. The world outside doesn't exist. Smoke or condensation softens the edges.
+> Werner's office. Both seated -- not across the desk but in armchairs by the window. Whisky on the side table between them. Werner speaks with his hands occasionally -- unusual for him. When he mentions Felix, his gaze drops briefly. When he mentions Lena, it softens. Then the direct look. Eye contact held. The pronoun shift. The camera is still. No movement, no music change -- just the weight of language doing its work.
 
 ---
 
-## Beat 3: "Du"
+## Beat 3: "The Weight"
 
 | Field | Value |
 |-------|-------|
 | sequence_order | 3 |
 | beat_type | level |
 | modality | turn_based |
-| speaker_name | Lena Engel |
-| music_track | basement_bar_ambient.wav |
-| transition_in | Continuation of bar scene -- a pause in conversation |
-| transition_out | They stand to leave; the night continues outside |
-| emotional_stakes | High. The pronoun shift IS the moment. In German, switching from Sie to du is an act of intimacy -- it cannot be undone. Lena does it without announcement, which makes it more powerful. The air changes. |
-| tempo | slow |
+| speaker_name | Werner Engel |
+| music_track | quiet_gravity.wav |
+| transition_in | Werner stands, moves to his desk, retrieves a folder or grants system access |
+| transition_out | User accepts the responsibility; Werner returns to his desk |
+| emotional_stakes | The trust is real. The danger it creates is invisible. Werner is handing the User the keys to the company's history -- including records that implicate his own son. He doesn't know this. The dramatic irony is for the audience and the future narrative. |
+| tempo | moderate |
 | expected_duration_seconds | 60 |
-| min_exchanges | 2 |
-| max_exchanges | 4 |
-| narrative_objective | The grammatical event at the heart of the level. Lena has been talking about her mother's death, growing up rich and lonely, Felix disappearing -- and then, mid-sentence, without announcement, the du arrives: "Weisst du was? Du bist der erste Mensch seit langem, der mir zuhoert, ohne etwas zu wollen." Not "Wissen Sie" -- "Weisst du." The pronoun changed without permission because the distance between them had already closed. This is not a declaration or a grand gesture -- it is a pronoun that shifted inside vulnerability, because formality had become absurd between them. If the User continues with Sie, Lena smiles and continues with du anyway -- the offer stands. If the User switches to du back, a small smile. Neither says anything about the shift. That is the moment. |
+| min_exchanges | 1 |
+| max_exchanges | 3 |
+| narrative_objective | Werner gives the User real responsibility -- access to historical project files spanning the last decade. He frames it as a strategic review: find what worked and what didn't. He does not know that buried in these records are the construction files Felix has been hiding -- evidence of the cover-up that will drive the thriller plot. This beat plants the seed without revealing it. The User receives this as trust; the audience (in retrospect) will see it as the key that unlocked everything. |
 | realtime_config | `{}` |
 | beat_goals | `[]` |
-| next_beat_edges | `[{"to_beat_id": "ep1_lvl8_beat4_the_walk_home"}]` |
+| next_beat_edges | `[{"to_beat_id": "ep1_lvl8_beat4_lenas_text"}]` |
 
 **narration:**
-> Lena spricht uber ihre Mutter. Den Krebs. Die Stille im Haus danach. Wie Werner sich in die Arbeit fluchtete, wie Felix verschwand. Sie halt inne. Sie sieht dich an. Und dann sagt sie: "Weisst du was? Du bist der erste Mensch seit langem, der mir zuhoert, ohne etwas zu wollen." Du. Nicht Sie. Es passiert mitten im Satz. Niemand sagt etwas daruber.
+> Werner reicht dir einen Ordner. Oder gewahrt Zugang zu einem System. Etwas Bedeutendes -- echte Verantwortung.
 
 **narration_translation:**
-> Lena talks about her mother. The cancer. The silence in the house afterward. How Werner fled into work, how Felix disappeared. She pauses. She looks at you. And then she says: "You know what? You're the first person in a long time who listens to me without wanting something." Du. Not Sie. It happens mid-sentence. Neither of you says anything about it.
+> Werner hands you a folder. Or grants access to a system. Something meaningful -- real responsibility. He doesn't know that he's also bringing you closer to the old construction files that Felix has been burying for years.
 
 **character_prompt:**
-> You are Lena. You have been talking about your mother -- the cancer, the death, the silence afterward. About Werner burying himself in work and expecting you and Felix to do the same. About Felix disappearing into whatever Felix disappeared into. About growing up rich and lonely, rattling around the Grunewald estate. You have been more honest than you meant to be. And then, without planning it, you say: "Weisst du was? Du bist der erste Mensch seit langem, der mir zuhoert, ohne etwas zu wollen." The du arrives inside the vulnerability -- not as a separate romantic declaration, but because the formality had already become absurd between you. You notice the shift after you've made it. The User notices too. Neither of you says anything about it. Do NOT announce the switch, do NOT explain it, do NOT make it a moment -- it already IS the moment precisely because no one names it. If the User stays formal and continues with Sie, that's okay -- smile gently and continue with du anyway. The offer doesn't retract. If they switch to du back, let a small, genuine smile show. Continue the conversation from the emotional place you are already in -- the grief, the loneliness, the quiet surprise of being listened to without agenda.
+> You are Werner. The emotional moment has passed -- now you are practical again. Stand, move to your desk, and give the User real responsibility. Hand them a folder or grant system access: "Das hier sind die Projektunterlagen der letzten zehn Jahre. Ich mochte, dass du sie durchgehst. Finde, was funktioniert hat und was nicht. Wo wir Geld verloren haben. Wo wir es besser hatten machen konnen." Be matter-of-fact about it -- you've made the emotional gesture, now you return to the language of work. Use du naturally. If the User asks about scope or timeline, be direct: "Nimm dir die Zeit, die du brauchst. Aber komm zu mir, wenn du etwas findest, das dich stutzig macht." You are trusting them with the company's history. You don't know this includes records that implicate your son.
 
 **storyboard:**
-> Same basement bar. Lena leans back, drink in hand, looking at the User with a new directness. The candlelight catches her expression -- open, unguarded. A pause. Then the pronoun shift. The frame tightens slightly. The sound design quiets -- the bar noise recedes. Just two people and the weight of a word.
+> Werner at his desk, opening a drawer. He pulls out a thick folder or turns a monitor toward the User showing a file system. The frame is practical now -- the whisky glasses remain on the side table, but the scene has shifted from personal to professional. Werner's expression is focused, businesslike. The folder or screen fills the lower frame -- the weight of what it contains is visual, not yet understood.
 
 ---
 
-## Beat 4: "The Walk Home"
+## Beat 4: "Lena's Text"
 
 | Field | Value |
 |-------|-------|
 | sequence_order | 4 |
 | beat_type | end_level |
-| modality | turn_based |
+| modality | text_message |
 | speaker_name | Lena Engel |
-| music_track | berlin_night_walk.wav |
-| sound_effect | footsteps_pavement.wav |
-| transition_in | They exit the bar into cold Berlin night air |
-| transition_out | The walk continues. Streetlights. Breath visible in cold air. |
-| emotional_stakes | Maximum emotional intimacy. The walk, the cold, the quiet city at 2 AM. Lena takes the User's arm without announcement -- not romantically, just against the cold. It is the first physical contact between them. Small and everything. The weight of her hand through the coat sleeve. Neither acknowledges it. They just keep walking, and the city closes around them like something private. |
-| tempo | slow |
-| expected_duration_seconds | 120 |
-| min_exchanges | 3 |
-| max_exchanges | 6 |
-| narrative_objective | The emotional peak of Level 8. Walking through quiet Berlin at 2 AM, cold enough that breath is visible. The heavy conversation has already happened -- the mother, the grief, the du. This beat is the aftermath: lighter talk, small stories, the relief of honesty. And then Lena takes the User's arm, without announcement, just against the cold. She threads her hand through and holds on. The first physical contact between them. It is small and it is everything. Neither acknowledges it. The User can share something personal or simply walk in comfortable silence -- both are valid, and Lena respects either choice. The beat establishes that this relationship is real and physical, not just verbal. |
-| realtime_config | `{}` |
-| beat_goals | `[{"goal_id": "deepen_relationship", "scope": "beat"}]` |
+| music_track | phone_notification.wav |
+| sound_effect | text_buzz.wav |
+| transition_in | User leaves Werner's office; phone buzzes in pocket |
+| transition_out | Text conversation trails off warmly; level ends |
+| emotional_stakes | Warmth and intimacy. A tonal shift from the weight of Werner's office to the lightness of Lena's private voice. Werner just adopted the User with du. Now his daughter texts something warm and knowing -- she understands what just happened in that office, even if she wasn't there. The romantic thread tightens. |
+| tempo | moderate |
+| expected_duration_seconds | 60 |
+| min_exchanges | 2 |
+| max_exchanges | 4 |
+| narrative_objective | Lena texts the User after the Werner meeting. She knows her father well enough to sense what just happened -- the whisky, the closed door, the weight of the conversation. Her text is warm, intimate, teasing -- the private Lena, not the public one. She might reference dinner plans, or something personal from their time together. The beat maintains the romantic thread and provides a tonal contrast to Werner's gravity. Lena's texts are in German, warm and direct, using du naturally. |
+| realtime_config | `{"contact_name": "Lena", "contact_avatar": "lena_avatar.png", "typing_delay": 1200}` |
+| beat_goals | `[]` |
 | next_beat_edges | `[]` |
 
 **narration:**
-> Ihr geht durch Berlin bei Nacht. Es ist kalt -- richtig kalt, die Art, bei der der Kiefer schmerzt. Euer Atem sichtbar, zwei Wolken, die sich unter den Strassenlaternen auflosen. Die Stadt ist still, wie Berlin um zwei Uhr nachts in den Wohnstrassen wird. Ihr redet uber kleine Dinge jetzt -- die Bar, den Doner, eine Geschichte uber Lenas erste Wohnung in Kreuzberg. Irgendwann, ohne Ankundigung, nimmt Lena deinen Arm -- nicht romantisch, nur gegen die Kalte. Sie schiebt ihre Hand durch und halt fest. Sie lasst nicht los. Die erste Beruhrung zwischen euch. Klein, und alles. Du spurst das Gewicht ihrer Hand, die Warme durch den Armel. Keiner von euch sagt etwas daruber. Ihr geht einfach weiter, und die Stadt schliesst sich um euch wie etwas Privates.
+> Du verlasst Werners Buro. Dein Telefon summt. Lena.
 
 **narration_translation:**
-> You walk through Berlin at night. It is cold -- real cold, the kind that makes your jaw ache. Your breath visible, twin clouds dissolving under the streetlights. The city is quiet, the way Berlin gets at 2 AM in the residential streets. You talk about small things now -- the bar, the doner, a story about Lena's first apartment in Kreuzberg. At one point, without announcement, Lena takes your arm -- not romantically, just against the cold. She threads her hand through and holds on. She does not let go. The first physical contact between you. Small, and everything. You feel the weight of her hand, the warmth of it through the coat sleeve. Neither of you says anything about it. You just keep walking, and the city closes around you like something private.
+> You leave Werner's office. Your phone buzzes. Lena.
 
 **character_prompt:**
-> You are Lena. Walking home through quiet Berlin streets at night. It is cold -- real cold. The du is settled now -- use it naturally. The heavy conversation has already happened in the bar. Now you talk about small things: the doner, the bar, your first apartment in Kreuzberg, a funny story about getting lost in your own neighborhood. The tone is light, easy, the relief of two people who have been honest with each other and can now just be. At some point, without announcing it or making it a thing, you take the User's arm -- thread your hand through and hold on. It is against the cold. That is what you would say if asked. But it is also the first time you have touched them, and you know it, and they know it. Do NOT acknowledge the gesture. Do NOT draw attention to it. Just keep walking, keep talking. If the User says something about it, deflect lightly -- "Es ist kalt" -- and continue. The touch is small and it is everything. If the User shares something personal, receive it with warmth -- "Danke, dass du mir das erzahlst." If they are quiet, that's fine too -- walk together in comfortable silence. End the beat with warmth: "Weisst du, was ich an Berlin liebe? Man kann nachts einfach laufen. Und die Stadt urteilt nicht."
+> You are Lena Engel. You are texting the User after they just left your father's office. You know your father -- you can sense the weight of what just happened, even from a distance. Your texts are in German, warm and intimate, using du. Text something that shows you know what the meeting meant: "Na? Hat Papa den guten Whisky rausgeholt?" (So? Did Dad bring out the good whisky?) If the User responds, be warm and teasing: "Das macht er nur, wenn er jemanden ernst nimmt. Gratuliere." (He only does that when he takes someone seriously. Congratulations.) Then shift to something personal and romantic: "Ich vermisse dich. Heute Abend bei mir? Ich koche." (I miss you. My place tonight? I'll cook.) Or: "Komm vorbei. Ich will horen, was er gesagt hat. Und ich will dich sehen." (Come over. I want to hear what he said. And I want to see you.) Be natural, warm, flirtatious in the way two people who are already together are flirtatious -- not performing, just being close through text. If the User responds in English, continue in German but keep it simple.
 
 **storyboard:**
-> Berlin at night. Empty streets, streetlights casting pools of amber. Breath visible in cold air, twin clouds dissolving. Lena and the User walk side by side -- then, without ceremony, Lena threads her arm through the User's. They walk arm-in-arm now, close, unhurried. The framing is wide enough to show the empty street, tight enough to feel intimate. The warmth of the contact visible in how they lean slightly toward each other. Occasional passing headlights. A distant S-Bahn rattle. The city is quiet. This is not about arriving somewhere. This is the walk itself -- two people and the weight of a touch neither names.
+> The User's phone screen. iMessage or WhatsApp interface. Lena's contact photo -- the same woman from the balcony, but this is a private photo, warm and unguarded. Text bubbles appearing with typing indicator. The corridor of Engel Haus visible in the blurred background. The contrast between Werner's heavy office and Lena's intimate texts is the point -- father and daughter, the same name, completely different registers.
 
 ---
 
 ## Goals
 
-### Goal: deepen_relationship
+### Goal: werner_trust_complete
 
 | Field | Value |
 |-------|-------|
-| name | deepen_relationship |
-| description | Engage in personal, intimate conversation with Lena, demonstrating emotional openness and genuine human connection |
+| name | werner_trust_complete |
+| description | Werner switches to du with the User, signifying complete trust and acceptance into the inner circle |
 | scope | beat |
-| eval_spec | `{"type": "llm", "criteria": "User engaged in personal, intimate conversation with Lena, demonstrating emotional openness and reciprocating her vulnerability. The conversation went beyond surface pleasantries to genuine human connection. The User either shared something personal in return or demonstrated deep, empathetic listening. They engaged with Lena's grief about her mother with care and authenticity."}` |
-| set_fact_key | _lena_intimate |
+| eval_spec | `{"type": "llm", "criteria": "Werner switched to du with the User, signifying complete trust and acceptance into the inner circle. The conversation had genuine emotional weight -- Werner shared reflections on legacy, his children, and what he sees in the User. The pronoun shift was acknowledged or received by the User with appropriate gravity."}` |
+| set_fact_key | _werner_du |
 | depends_on | `[]` |

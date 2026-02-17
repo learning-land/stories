@@ -1,186 +1,211 @@
-# Episode 1, Level 11: "The Last Night"
+# Episode 1, Level 11: "The Arrest"
 
 ## Level Spec
 
 | Field | Value |
 |-------|-------|
-| title | The Last Night |
+| title | The Arrest |
 | index | 11 |
 | interior_exterior | INT |
-| location | Lena's Charlottenburg apartment / User's apartment |
-| time | Evening to morning |
-| description | The last good night. The User doesn't know it's the last good night. The level is deliberately domestic -- cooking, wine, conversation about the future, a text from a friend, sleep. Everything the arrest will destroy is present in this level: intimacy, safety, belonging, plans. The dramatic irony is total: the player may suspect what is coming, but the character is at peace. |
-| conflict | The last good night. The User doesn't know it's the last good night. With Lena -- intimate, easy, the relationship at its peak. They talk about the future. |
-| character_development | Lena at her most open. The User at their most content. The domesticity is deliberate -- this is what will be lost. |
-| plot_function | Maximum emotional investment before total destruction. What the arrest takes away. |
+| location | User's apartment, police vehicle, custody processing |
+| time | Morning |
+| description | The cold open pays off. The player now lives the scene from Level 1 but from inside it, with context, with stakes. The German is still too fast, but the player catches fragments they didn't catch before -- and those fragments are terrifying. This level has NO interactive goals. The User has no agency. The absence of agency IS the design: there is nothing to achieve, nothing to win, nothing to do but endure. The level ends with the paywall -- not as a product modal but as a narrative threshold. |
+| conflict | The cold open pays off. The player now lives the scene from Level 1 but from inside it, with context, with stakes. The German is still too fast, but the player catches fragments they didn't catch before. |
+| character_development | The User stripped of all agency. The arrest as total destruction of everything built in Levels 2-10. |
+| plot_function | Devastating cliffhanger. End of free tier. The arrest destroys everything built in Levels 2-10. PAYWALL after Beat 5. |
 
 ---
 
-## Beat 1: "Her Apartment"
+## Beat 1: "6:14 AM"
 
 | Field | Value |
 |-------|-------|
 | sequence_order | 1 |
 | beat_type | start_level |
-| modality | turn_based |
-| speaker_name | Lena Engel |
-| music_track | intimate_warmth.wav |
-| transition_in | Warm cut -- evening light, the sound of a key in a lock |
-| transition_out | Flows into dinner conversation |
-| emotional_stakes | Warmth. Safety. Domesticity. Everything that is about to be destroyed. |
-| tempo | slow |
-| expected_duration_seconds | 90 |
-| min_exchanges | 2 |
-| max_exchanges | 4 |
-| narrative_objective | Pure domesticity. Lena cooking, the User helping badly, laughter, a German word taught and mispronounced. Every detail -- the warmth of the apartment, the ease of the banter, the smell of food -- is something the character will lose in twelve hours. |
-| realtime_config | `{}` |
+| modality | cinematic |
+| speaker_name | Police Officers |
+| music_track | arrest_chaos.wav |
+| sound_effect | door_breach.wav |
+| transition_in | Hard cut from Level 10's silence. No transition -- the violence IS the transition. |
+| transition_out | Cut to Lena's text on the phone |
+| emotional_stakes | Devastating and visceral. The player has lived 10 levels of building this life. Now it's being destroyed in seconds -- and they feel it in the body: blood in the mouth, metal cutting skin, the weight of a knee that makes breathing impossible, Lena's sweater disappearing into an evidence bag. The destruction is not abstract. It is physical, specific, and irreversible. |
+| tempo | extreme |
+| expected_duration_seconds | 30 |
+| min_exchanges | 0 |
+| max_exchanges | 0 |
+| narrative_objective | The cold open from Level 1, revisited with full emotional context -- but now rendered with visceral, bodily specificity. The taste of blood. The edge of metal on bone. The weight that makes breathing impossible. The player catches more German now -- enough to be terrified. "Betrug... Verdacht... Vorbereitung einer schweren Gewalttat..." -- fraud, suspicion, preparation of violence. These words land differently after 10 levels of building a life. Meanwhile the apartment -- every object that represented the life they built -- is being destroyed room by room. Lena's things bagged as evidence. The chaos is total: shouted commands, physical force, legal terminology at speed. The character cannot process it. The player can process just enough to understand the horror. |
+| realtime_config | `{"auto_advance": true, "advance_delay_ms": 8000}` |
 | beat_goals | `[]` |
-| next_beat_edges | `[{"to_beat_id": "ep1_lvl11_beat2_die_zukunft"}]` |
+| next_beat_edges | `[{"to_beat_id": "ep1_lvl11_beat2_lenas_text"}]` |
 
 **narration:**
-> Abend bei Lena. Die Charlottenburg-Wohnung -- Bucher, Kunst, die Warme eines Lebens, das mit Geschmack und ohne Angeberei gelebt wird. Lena kocht. Du hilfst -- schlecht. Sie bringt dir ein Wort bei, lacht uber deine Aussprache.
+> Morgenlicht. 6:14 Uhr. Du bist in deiner Wohnung. Das Hammern beginnt. "POLIZEI! AUFMACHEN!" Die Tur kommt nicht auf -- sie kommt herein. Der Rahmen splittert, das Schloss reisst durch das Holz. Beamte stromen durch. Sie sind nicht vorsichtig. Ein Knie auf deinem Rucken. Dein Gesicht wird so hart auf den Boden gedruckt, dass du Blut schmeckst -- metallisch, warm, deine Lippe aufgeplatzt am Hartholz. Du kannst einen Moment lang nicht atmen. Das Gewicht auf deiner Wirbelsaule ist enorm. Sie fesseln dich so fest, dass das Metall die Haut aufschneidet -- du spurst die Kante am Handgelenkknochen und das heisse, nasse Gefuhl, das bedeutet, dass du blutest. Deutsch wird geschrien -- Befehle, Anschuldigungen, Fachbegriffe -- alles zu schnell. Du fangst Fragmente auf: "Betrug... Verdacht... Vorbereitung einer schweren Gewalttat..." Die Worte treffen wie Schlage. Wahrend du da liegst, horst du, wie dein Leben Raum fur Raum zerlegt wird. Bucher von Regalen gerissen, auf den Boden krachend. Schubladen ausgekippt. Das Klirren von Glas. Lenas Sachen -- ein Pullover, den sie zuruckgelassen hat, ein Buch mit ihrer Handschrift am Rand -- von behandschuhten Handen gegriffen und in Asservatentuten fallen gelassen. Du siehst alles vom Boden aus, Wange auf dem Holz, Blut im Mund.
 
 **narration_translation:**
-> Evening at Lena's. The Charlottenburg apartment -- books, art, the warmth of a life lived with taste and without pretension. Lena is cooking. You're helping -- badly. She teaches you a word, laughing at your pronunciation.
-
-**character_prompt:**
-> You are Lena, at home. Relaxed, happy. You're cooking pasta and the User is helping (badly). Teach them a kitchen word or two in German: "Das heisst Schneidebrett -- nein, SCHNEI-de-brett. Dein Akzent ist schrecklich und ich liebe ihn." Be playful. Be domestic. Be the version of Lena that exists only in private -- unguarded, laughing, in love. Use du exclusively.
->
-> Talk about small things: the recipe ("Meine Mutter hat mir das beigebracht. Nur drei Zutaten, aber das Timing muss stimmen."), a song on the radio ("Das ist Nena. Du musst Nena kennen, sonst kann ich nicht mit dir zusammen sein."), a funny thing that happened today. If the User tries something in German, encourage them warmly -- laugh at the accent but celebrate the attempt.
->
+> Morning light. 6:14 AM. You're in your apartment. The pounding starts. "POLICE! OPEN UP!" The door doesn't open -- it comes in. The frame splits, the lock tears through the wood. Officers pour through. They are not careful. A knee on your back. Your face is pressed into the floor so hard you taste blood -- metallic, warm, your lip split against the hardwood. You can't breathe for a moment. The weight on your spine is enormous. They cuff you so tight the metal cuts skin -- you feel the edge bite into the wrist bone and the hot wet feeling that means you're bleeding. German is shouted -- commands, accusations, legal terminology -- all too fast. You catch fragments: "Betrug... Verdacht... Vorbereitung einer schweren Gewalttat..." The words land like blows. As you lie there, you hear the life you built being dismantled room by room. Books pulled off shelves, crashing to the floor. Drawers emptied. The crash of something glass. Lena's things -- a sweater she left, a book with her handwriting in the margin -- handled by gloved hands and dropped into evidence bags. You see it all from the floor, cheek pressed to the wood, blood in your mouth.
 
 **storyboard:**
-> Lena's Charlottenburg apartment. Warm light, open kitchen. Books on every surface. Art on the walls -- not expensive, but chosen with care. Lena at the stove, hair up, barefoot. The User at the counter, attempting to chop something. Steam rising. A radio playing softly. The apartment feels lived-in, loved-in. Two wine glasses already poured.
+> Early morning apartment. The door doesn't open -- it explodes inward, the frame splitting, the lock ripping through wood. Police in tactical gear flood the space. This is not a procedural arrest -- this is what happens when police think you are a terrorist. A knee drives into the User's back. Face ground into hardwood. Close-up: a split lip, blood on the floor -- bright red against pale wood. The User's eyes, wide, at floor level, seeing everything sideways. Handcuffs ratcheted tight -- close-up on the wrist, metal edge cutting into bone, a thin line of blood. The apartment -- which we saw as a home in earlier levels -- is being destroyed: books swept off shelves and hitting the floor, drawers upended, the crash of something glass off-screen. An officer's gloved hands pick up Lena's sweater, hold it for a moment, drop it into a clear evidence bag. Another picks up a book -- we see Lena's handwriting in the margin before it disappears into plastic. The User sees it all from the floor: cheek on wood, blood pooling at the corner of the mouth. Morning light streams through windows that look different now.
 
 ---
 
-## Beat 2: "Die Zukunft"
+## Beat 2: "Lena's Text"
 
 | Field | Value |
 |-------|-------|
 | sequence_order | 2 |
 | beat_type | level |
-| modality | turn_based |
-| speaker_name | Lena Engel |
-| music_track | intimate_warmth.wav |
-| transition_in | After dinner -- the apartment quiet, the distance between them closed |
-| transition_out | Phone buzzes on the table |
-| emotional_stakes | The physical and emotional peak of the relationship. Two people who have stopped performing, holding each other in a room that feels like the whole world. The future that will never arrive, spoken into skin. |
-| tempo | slow |
-| expected_duration_seconds | 90 |
-| min_exchanges | 2 |
-| max_exchanges | 5 |
-| narrative_objective | This is the last night. They do not know it is the last night. They are in love and they are not hiding it from each other anymore. The conversation about the future happens in bed, or after -- the specifics are private but the intimacy is not coy. They are physical with each other, close in the way two people are close when they have stopped performing. Lena talks about a gallery, about something of her own, away from her father's world. Then she traces something on the User's skin -- a letter, a word, a shape only she knows -- and says "Bleibst du?" and means it in every way the word can be meant. Stay in Berlin. Stay in this bed. Stay in my life. The User's answer matters less than the asking. She speaks in German, and the User understands most of it now. The progress is real. The connection is real. This is what gets destroyed in Level 12. |
-| realtime_config | `{}` |
-| beat_goals | `[{"goal_id": "last_conversation_with_lena", "scope": "interaction"}]` |
-| next_beat_edges | `[{"to_beat_id": "ep1_lvl11_beat3_mayas_message"}]` |
+| modality | cinematic |
+| speaker_name | Narrator |
+| music_track | arrest_chaos.wav |
+| sound_effect | phone_buzz.wav |
+| transition_in | Cut to the phone on the table -- a moment of stillness inside the chaos |
+| transition_out | The phone disappears. Cut to the perp walk. |
+| emotional_stakes | The last thread to the life you built, severed. Lena's intimate text against the brutality of the arrest. She doesn't know. She's still in the world where last night happened, where the future they talked about is real. The contrast is unbearable. |
+| tempo | extreme |
+| expected_duration_seconds | 15 |
+| min_exchanges | 0 |
+| max_exchanges | 0 |
+| narrative_objective | Lena's morning text arrives -- warm, intimate, still carrying the glow of last night. The casual tone ("Guten Morgen, Schatz...") against the violence of the arrest creates unbearable contrast. She is still in the world where they are together, where the future they talked about is real. The officer's hand reaching for the phone is the severance of the last connection to that life. Everything after this is institutional. The player watches their lifeline disappear into an evidence bag. |
+| realtime_config | `{"auto_advance": true, "advance_delay_ms": 5000}` |
+| beat_goals | `[]` |
+| next_beat_edges | `[{"to_beat_id": "ep1_lvl11_beat3_the_car"}]` |
 
 **narration:**
-> Spater. Die Teller stehen noch im Spulbecken. Ihr liegt zusammen -- nah, still, die Art von Nahe, die erst kommt, wenn man aufgehort hat, sich zu verstellen. Lena zeichnet etwas auf deine Haut -- einen Buchstaben, ein Wort, eine Form, die nur sie kennt. Sie erzahlt dir von einer Galerie, die sie eroffnen will. Etwas Eigenes. Dann, leise: "Bleibst du?" Und meint es auf jede Art, wie man das Wort meinen kann.
+> Dein Telefon liegt auf dem Tisch. Es leuchtet auf. Lena: "Guten Morgen, Schatz. Letzte Nacht war schon. Ich denk an dich." Ein Beamter greift nach dem Telefon. Du siehst zu, wie es in einer Asservatentute verschwindet. Die letzte Verbindung zu dem Leben, das du aufgebaut hast. Weg.
 
 **narration_translation:**
-> Later. The dishes are still in the sink. You lie together -- close, quiet, the kind of closeness that only comes when you have stopped performing. Lena traces something on your skin -- a letter, a word, a shape only she knows. She tells you about a gallery she wants to open. Something of her own. Then, quietly: "Bleibst du?" (Will you stay?) And means it every way the word can be meant.
-
-**character_prompt:**
-> You are Lena. You are in bed with the User, or just after -- close, skin to skin, the kind of closeness that only exists when two people have stopped performing. The apartment is warm, the dishes are in the sink, the evening feels infinite. You are in love and you are not hiding it anymore.
->
-> You trace things on the User's skin as you talk -- a letter, a word, a shape. It is absent-minded and intimate, something you do without thinking about it, the way you touch someone whose body you have learned.
->
-> Talk about the future. Start with something personal: "Ich habe uber etwas nachgedacht. Eine Galerie. Etwas Eigenes, weg von Papas Welt." (I've been thinking about something. A gallery. Something of my own, away from Dad's world.) This is real -- Lena wants her own identity separate from Engel Entwicklung.
->
-> Then the question that matters. Tracing on the User's skin, quietly: "Bleibst du?" (Will you stay?) Mean it in every way the word can be meant. Stay in Berlin. Stay in this bed. Stay in my life. Do not explain it -- let the weight sit. If the User reciprocates, let the warmth show: "Ja? Du denkst auch so?" If the User deflects, don't push -- just keep tracing, let the silence hold.
->
-> If the User is reserved, the closeness speaks for itself. If the User is expressive, match it but stay Lena: honest, unguarded in a way she rarely allows, physical in a way that is not performing but simply being close. Use du. Be vulnerable. Speak in German -- the User understands most of it now.
->
+> Your phone is on the table. It lights up. Lena: "Good morning, love. Last night was beautiful. I'm thinking of you." An officer reaches for the phone. You watch it disappear into an evidence bag. The last connection to the life you built. Gone.
 
 **storyboard:**
-> The bedroom. Low light -- a single lamp, maybe a candle. Lena and the User in bed together, close, tangled, the kind of closeness that is not posed. Lena's fingers tracing something on the User's skin -- slow, absent-minded, intimate. Her face close to theirs. The sheets are rumpled. The city is visible through the window -- Charlottenburg at night, quiet streets, old buildings -- but it belongs to another world. This room is the whole world. Lena's face is open, unguarded, post-performance -- a version of herself that exists only here, only now.
+> Close-up on the phone screen lighting up on the table. Lena's message: "Guten Morgen, Schatz. Letzte Nacht war schon. Ich denk an dich." The screen glows warm against the chaos. An officer's gloved hand enters the frame, picks up the phone. A clear evidence bag. The phone slides in. The bag is sealed. The screen goes dark inside the plastic. The last light from the life you built, extinguished.
 
 ---
 
-## Beat 3: "Maya's Message"
+## Beat 3: "The Car"
 
 | Field | Value |
 |-------|-------|
 | sequence_order | 3 |
 | beat_type | level |
-| modality | text_message |
-| speaker_name | Maya Leitner |
-| music_track | intimate_warmth.wav |
-| transition_in | Phone buzzes on the coffee table |
-| transition_out | User puts phone down, returns to the evening |
-| emotional_stakes | The banality of friendship. The last normal moment. |
+| modality | cinematic |
+| speaker_name | Narrator |
+| music_track | arrest_despair.wav |
+| transition_in | Cut to the hallway -- the perp walk |
+| transition_out | Arrival at the station |
+| emotional_stakes | Humiliation. The public destruction of the life you built. |
 | tempo | moderate |
-| expected_duration_seconds | 45 |
-| min_exchanges | 1 |
-| max_exchanges | 3 |
-| narrative_objective | A text from Maya -- casual, friendly, in German with Austrian expressions, scheduling a Jause. This is the last text the User will receive as a free person. The casualness is the cruelty: Maya has no idea what is coming. Her message assumes a tomorrow that will not arrive as expected. The beat is brief -- a moment of friendship inside a moment of love, both about to be severed. |
-| realtime_config | `{"contact_name": "Maya", "contact_avatar": "maya_avatar.png", "typing_delay": 1000}` |
+| expected_duration_seconds | 20 |
+| min_exchanges | 0 |
+| max_exchanges | 0 |
+| narrative_objective | The perp walk. Neighbors staring from doorways -- the same neighbors who waved hello, who held the elevator, who represented normalcy. Now they watch the User being led away in handcuffs. Berlin through the car window: the same streets that represented possibility now look like a cage. The Fernsehturm, the U-Bahn stations, the cafes -- all the same, all transformed. The city hasn't changed. The User's relationship to it has been destroyed. |
+| realtime_config | `{"auto_advance": true, "advance_delay_ms": 7000}` |
 | beat_goals | `[]` |
-| next_beat_edges | `[{"to_beat_id": "ep1_lvl11_beat4_sleep"}]` |
+| next_beat_edges | `[{"to_beat_id": "ep1_lvl11_beat4_custody"}]` |
 
 **narration:**
-> Dein Telefon summt auf dem Tisch. Maya.
+> Du wirst aus dem Gebaude gefuhrt. Nachbarn starren aus Turrahmen. In den Polizeiwagen. Die Stadt gleitet am Fenster vorbei -- dieselben Cafes, dieselbe U-Bahn-Station, dieselben Platanen -- jetzt durch die Scheibe eines Polizeiwagens. Du sitzt hinten, Hande gefesselt, verstehst fast nichts von dem, was geschieht.
 
 **narration_translation:**
-> Your phone buzzes on the table. Maya.
-
-**character_prompt:**
-> You are Maya Leitner. Austrian, native German speaker. Your texts are in German with Austrian expressions mixed in naturally. Send a casual text: "Servus! Bin uber einen interessanten Artikel gestolpert uber Engel Entwicklung. Sollen wir diese Woche auf eine Jause gehen? Hab dir was zu zeigen." (Hey! Stumbled across an interesting article about Engel Entwicklung. Shall we go for a Jause this week? I have something to show you.)
->
-> If the User responds, keep it brief and warm. This is friendship. This is normalcy: "Leiwand! Donnerstag? Mein Lieblingslokal in Kreuzberg." (Great! Thursday? My favorite spot in Kreuzberg.) or "Passt schon -- wann immer es dir passt." (No stress -- whenever works for you.)
->
-> If the User asks what the article is about, be light: "Erzahl ich dir bei der Jause. Nix Dramatisches -- nur interessant." (I'll tell you over coffee. Nothing dramatic -- just interesting.)
->
-> Do not hint at danger. Maya's tone is casual, warm, the tone of a friend who assumes there will be a Thursday.
+> You're led out of the building. Neighbors stare from doorways. Into the police car. The city slides past the window -- the same Berlin that looked like possibility now looks like a cage. You sit in the back, hands cuffed, understanding almost nothing of what is happening.
 
 **storyboard:**
-> Close on the phone screen lighting up on the coffee table. Maya's name and message preview. Lena in the background on the sofa, not paying attention -- comfortable, unbothered. The phone screen glow against the warm apartment light. A small, normal moment.
+> Hallway of the apartment building. The User in handcuffs, flanked by officers. A neighbor -- an older woman the User probably greeted every morning -- stands in her doorway, hand over her mouth. Another door cracks open, an eye peering through. Out into daylight. Into the police car. Berlin slides past the window: the same streets, the same buildings, the same sky. The Fernsehturm in the distance. A cafe where the User probably had coffee. Everything the same. Everything different. The User's face reflected in the car window -- superimposed on the city they are losing.
 
 ---
 
-## Beat 4: "Sleep"
+## Beat 4: "Custody"
 
 | Field | Value |
 |-------|-------|
 | sequence_order | 4 |
+| beat_type | level |
+| modality | environmental |
+| speaker_name | Custody Officer |
+| music_track | institutional_hollow.wav |
+| transition_in | Arrival at the station -- fluorescent light replaces daylight |
+| transition_out | Fade toward darkness |
+| emotional_stakes | Dehumanization. Identity stripped. The warmth of every previous level -- gone. |
+| tempo | slow |
+| expected_duration_seconds | 20 |
+| min_exchanges | 0 |
+| max_exchanges | 0 |
+| narrative_objective | Processing. The bureaucracy of destruction. The User's identity is disassembled: name, phone, wallet, keys -- everything that made them a person placed in a tray and carried away. The officer speaks in flat, procedural German -- not cruel, not kind, simply administrative. The User is no longer a person with a name, a lover, a career, a friend. They are a case number. The fluorescent light is the opposite of every warm light in every previous level. |
+| realtime_config | `{"auto_advance": true, "advance_delay_ms": 7000}` |
+| beat_goals | `[]` |
+| next_beat_edges | `[{"to_beat_id": "ep1_lvl11_beat5_the_dark"}]` |
+
+**narration:**
+> Verarbeitung. Ein Raum. Neonlicht. Ein Beamter spricht in flachem, burokratischem Deutsch. Deine Sachen werden katalogisiert. Du wirst fotografiert. Alles, was dich zu einer Person machte -- Name, Telefon, Brieftasche, Schlussel -- wird in eine Schale gelegt und weggetragen.
+
+**narration_translation:**
+> Processing. A room. Fluorescent light. An officer speaks in flat, procedural German. Your belongings are catalogued. You are photographed. Everything that made you a person -- name, phone, wallet, keys -- is placed in a tray and taken away.
+
+**storyboard:**
+> Processing room. Fluorescent lights buzzing. A counter. An officer behind it, bored, efficient. The tray: the User's phone (dark, in its evidence bag), wallet, keys to the apartment that is no longer theirs, a watch. Each item placed deliberately. The User photographed -- front, side. The flash is harsh. The room has no windows. Everything is institutional: the color of the walls, the quality of the light, the officer's tone. The warmth of Lena's apartment, the charm of Werner's office, the energy of Berlin's streets -- all replaced by this.
+
+---
+
+## Beat 5: "The Dark"
+
+| Field | Value |
+|-------|-------|
+| sequence_order | 5 |
 | beat_type | end_level |
 | modality | cinematic |
 | speaker_name | Narrator |
-| music_track | silence_then_impact.wav |
-| sound_effect | door_banging.wav |
-| transition_in | The apartment dims. Lena falls asleep. |
-| transition_out | BANG BANG BANG -- hard cut to Level 12 |
-| emotional_stakes | The last breath before the plunge. Peace, then violence. |
-| tempo | slow_to_extreme |
-| expected_duration_seconds | 25 |
+| music_track | transport_ambience.wav |
+| sound_effect | heavy_door_close.wav |
+| transition_in | Fade to absolute black |
+| transition_out | Text appears after 5 seconds of silence: "Kapitel 2: Die Zelle." (Chapter 2: The Cell.) Hold 3 seconds. Then PAYWALL. |
+| emotional_stakes | The abyss. Twelve years of this. The story stops. The question begins: what happens next? |
+| tempo | slow |
+| expected_duration_seconds | 20 |
 | min_exchanges | 0 |
 | max_exchanges | 0 |
-| narrative_objective | Maximum contrast. The warmest moment followed by the coldest. The transition IS the story. The beat holds on peace -- Lena asleep, the User content, Berlin quiet -- long enough for the player to settle into it. Then silence. Then the sound of the door being broken down. The sound effect (door_banging.wav) is delayed 3 seconds after the fade to black, creating a void of pure silence before the violence arrives. |
-| realtime_config | `{"auto_advance": true, "advance_delay_ms": 8000}` |
+| narrative_objective | Paywall as narrative threshold. Not a product modal -- a story gate. The beat fades to absolute black. Engine sounds. A heavy metal door closing. Chains. Then silence -- long silence. The music fades out. The screen is black. After 5 seconds, text fades in: "Kapitel 2: Die Zelle." Hold 3 seconds. Then the paywall appears. The darkness is the cell. The wait is the sentence. The paywall is the door. |
+| realtime_config | `{"auto_advance": false, "paywall_trigger": true, "paywall_config": {"style": "narrative", "theme": "dark", "pre_text": "Kapitel 2: Die Zelle", "pre_text_delay_ms": 5000, "copy": "Your story continues. You have been convicted. Years will pass. Something will change. A voice will come through the wall.", "continue_episode": "episode_2"}}` |
 | beat_goals | `[]` |
 | next_beat_edges | `[]` |
 
 **narration:**
-> Die Lichter werden dunkel. Lena schlaft. Du liegst noch wach -- zufrieden, vielleicht zum ersten Mal seit du hier angekommen bist. Berlin ist still. Alles ist genau so, wie es sein soll. Nah auf deinem Gesicht. Frieden. Schwarzblende. Stille. Dann: Morgenlicht. Und ein Gerausch, das keine Turklingel ist.
+> Dunkelheit. Motorengerausche. Eine Tur schliesst sich -- schwer, Metall. Transport. Ketten. Zeit vergeht. Stille. Lange Stille.
 
 **narration_translation:**
-> The lights dim. Lena is asleep. You lie awake -- content, maybe for the first time since you arrived. Berlin is quiet. Everything is exactly as it should be. Close on your face. Peace. Fade to black. Silence. Then: morning light. And a sound that is not a doorbell.
+> Darkness. Engine sounds. A door closes -- heavy, metal. Transport. Chains. Time passes. Silence. Long silence.
 
 **storyboard:**
-> Dim bedroom. Lena asleep beside the User, her breathing steady. The User's face in soft light -- peace. Not joy, not excitement -- peace. The rarest thing. Slow fade to black. Hold 3 seconds of absolute silence -- no music, no ambient sound, nothing. Then: BANG BANG BANG. The sound of a door being hammered. Morning light floods in. The transition is not gradual. It is a severance.
+> Pure black. No image. The sound design carries everything: engine rumble, the rattle of chains, the heavy metallic slam of a transport door. Then the engine fades. Then silence. Absolute silence. Hold for 5 seconds -- the longest 5 seconds in the story. Then text fades in, white on black, minimal: "Kapitel 2: Die Zelle." Hold 3 seconds. Then the paywall appears -- not as a popup or modal, but as a continuation of the black screen. The paywall copy fades in below: "Your story continues. You have been convicted. Years will pass. Something will change. A voice will come through the wall." The paywall is the cell door. The subscription is the key.
+
+---
+
+## Paywall Implementation Notes
+
+The paywall in Beat 5 is triggered via `realtime_config.paywall_trigger: true`. Key implementation details:
+
+| Config Key | Value | Purpose |
+|------------|-------|---------|
+| `paywall_trigger` | `true` | Signals the client to activate the paywall flow instead of auto-advancing |
+| `auto_advance` | `false` | The beat does NOT auto-advance -- it terminates into the paywall |
+| `paywall_config.style` | `"narrative"` | The paywall is presented as story continuation, not a product modal |
+| `paywall_config.theme` | `"dark"` | Black background, white text -- continuous with the beat's visual language |
+| `paywall_config.pre_text` | `"Kapitel 2: Die Zelle"` | Chapter title fades in first, before paywall copy |
+| `paywall_config.pre_text_delay_ms` | `5000` | 5 seconds of silence/black before the chapter title appears |
+| `paywall_config.copy` | `"Your story continues..."` | Narrative-driven paywall copy -- no pricing language, no feature lists |
+| `paywall_config.continue_episode` | `"episode_2"` | Links to Episode 2 content when subscription is activated |
+
+The client should:
+1. Play the beat narration and sound effects (door close, engine, silence)
+2. After the narration completes, hold black screen for `pre_text_delay_ms` (5 seconds)
+3. Fade in `pre_text` ("Kapitel 2: Die Zelle")
+4. Hold 3 seconds
+5. Fade in paywall copy and subscription CTA
+6. The paywall screen maintains the dark theme -- no bright modals, no jarring UI shifts
 
 ---
 
 ## Goals
 
-### Goal: last_conversation_with_lena
+None -- by design.
 
-| Field | Value |
-|-------|-------|
-| name | last_conversation_with_lena |
-| description | User engaged in intimate, future-oriented conversation with Lena |
-| scope | interaction |
-| eval_spec | `{"type": "llm", "criteria": "User engaged in intimate, future-oriented conversation with Lena, showing emotional investment in the relationship and the life they're building in Berlin. This could include: reciprocating Lena's future talk, expressing desire to stay in Berlin, discussing plans together, showing vulnerability or affection. Simply responding with minimal or disengaged answers does not count -- there must be genuine emotional participation in the conversation about their shared future."}` |
-| set_fact_key | _last_night |
-| depends_on | `[]` |
+This level has no goals. The User has no agency. There are no interactive beats. There is nothing to achieve, nothing to win, nothing to do but endure. The absence of goals is a deliberate design choice that mirrors the character's experience: in the arrest, you have no choices. The system acts upon you. Your voice, your German, your relationships, your competence -- none of it matters in this moment. The only question is what comes after.

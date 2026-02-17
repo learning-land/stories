@@ -1,172 +1,172 @@
-# Episode 1, Level 9: "The Inner Circle"
+# Episode 1, Level 9: "The Shadows"
 
 ## Level Spec
 
 | Field | Value |
 |-------|-------|
-| title | The Inner Circle |
+| title | The Shadows |
 | index | 9 |
 | interior_exterior | INT |
-| location | Engel Haus, Werner's office |
-| time | Day (6-8 weeks into User's time in Berlin) |
-| description | The culmination of the User's rise. Werner switches from Sie to du -- in the world of German corporate formality, this is an adoption. Over whisky in his private office, Werner reveals his disappointment in his children and his investment in the User. He hands over real responsibility: access to historical project files. What Werner doesn't know is that these files contain evidence of what Felix has been burying. Maya Leitner maintains the friendship thread via text -- second phone/email ask if not yet collected. Underneath it all, invisible: the conspirators are already moving. |
-| conflict | Werner switches from Sie to du. In the world of German formality, this is an adoption. Underneath, invisible: the conspirators are already moving. |
-| character_development | Werner reveals his disappointment in his children. The pronoun shift signals complete trust. Maya maintains friendship via text. |
-| plot_function | Culmination of the User's rise. Werner's trust is now absolute. Business integration: phone/email second ask + OTP verification. |
+| location | Various -- Max's private meeting, Petra's office late at night, Felix's contacts |
+| time | Over weeks (montage compression -- the conspiracy forming) |
+| description | The conspiracy takes shape. Three people who don't trust each other find a common enemy: you. The level employs perspective shifts -- the player sees into the conspirators' world through cinematic beats, then returns to the User's perspective to feel the atmospheric shift without understanding its cause. Dramatic irony drives the tension: the player knows more than the character. |
+| conflict | The conspiracy takes shape. Three people who don't trust each other find a common enemy: you. Perspective glimpses into the conspirators' world. The User senses something shifting. |
+| character_development | Max revealed as cold strategist. Petra as exhausted survivor. Felix as desperate coward. User begins to sense environmental shift. |
+| plot_function | Show the conspiracy forming. Create dramatic irony -- the player sees what the character cannot. The first cracks appear. |
 
 ---
 
-## Beat 1: "Herein"
+## Beat 1: "Max's Study"
 
 | Field | Value |
 |-------|-------|
 | sequence_order | 1 |
 | beat_type | start_level |
 | modality | cinematic |
-| speaker_name | Werner Engel |
-| music_track | quiet_gravity.wav |
-| sound_effect | whisky_pour.wav |
-| transition_in | Dissolve to Werner's office -- late afternoon light |
-| transition_out | Cut to conversation beginning -- whisky in hand |
-| emotional_stakes | Solemnity. This is not a meeting -- it is an invitation to something private. The whisky, the closed door, the absence of Petra: every detail signals that what follows is personal, not professional. |
-| tempo | slow |
-| expected_duration_seconds | 15 |
+| speaker_name | Max Hartmann |
+| music_track | conspiracy_tension.wav |
+| transition_in | Perspective shift -- hard cut from User's world to Max's private study |
+| transition_out | Cut to Petra's office |
+| emotional_stakes | The mask drops. Max's charm was always a performance -- now the predator underneath is visible. |
+| tempo | moderate |
+| expected_duration_seconds | 25 |
 | min_exchanges | 0 |
 | max_exchanges | 0 |
-| narrative_objective | Set the scene for the most important conversation in Episode 1. Every production detail signals intimacy and gravity: the door closes, Werner is alone (no Petra, no assistant), he pours two glasses of whisky. This is not a performance review. This is a man inviting someone into his private world. The cinematic beat allows the visual storytelling to carry the weight before dialogue begins. |
-| realtime_config | `{"auto_advance": true, "advance_delay_ms": 6000}` |
+| narrative_objective | Dramatic irony. The player now knows more than the character. The dread is building. Max is revealed as the architect -- cold, precise, enjoying the control. His charm was always a performance. |
+| realtime_config | `{"auto_advance": true, "advance_delay_ms": 8000}` |
 | beat_goals | `[]` |
-| next_beat_edges | `[{"to_beat_id": "ep1_lvl9_beat2_the_switch"}]` |
+| next_beat_edges | `[{"to_beat_id": "ep1_lvl9_beat2_petras_desk"}]` |
 
 **narration:**
-> Werner ruft dich in sein Buro. Die Tur schliesst sich. Er ist allein -- keine Petra, keine Assistentin. Er schenkt zwei Glaser Whisky ein. Das ist kein Meeting. Das ist ein Gesprach.
+> Perspektivwechsel. Ein Arbeitszimmer. Dunkles Holz, Bucher, die nie gelesen wurden. Max am Telefon. Seine Stimme ist anders -- kalter, scharfer als sein Charme. "Es muss so aussehen, als ob er es selbst gemacht hat. Keine Spuren, die zu uns fuhren. Petra kummert sich um die Dokumente. Felix hat den technischen Teil." Eine Pause. "Nein. Bis Freitagabend." Er legt auf. Sein Blick geht zum Fenster. Berlin bei Nacht. Ein Lacheln, das niemand sehen soll.
 
 **narration_translation:**
-> Werner calls you to his office. The door closes. He is alone -- no Petra, no assistant. He pours two glasses of whisky. This is not a meeting. This is a conversation.
+> Perspective shift. A study. Dark wood, books never read. Max on the phone. His voice is different -- colder, sharper than his charm. "It must look like he did it himself. No traces leading to us. Petra handles the documents. Felix has the technical part." A pause. "No. By Friday evening." He hangs up. His gaze goes to the window. Berlin at night. A smile no one is meant to see.
 
 **storyboard:**
-> Werner's office. Late afternoon light slanting through floor-to-ceiling windows. Werner stands at a side cabinet, pouring whisky into two crystal glasses. The desk is clear -- no papers, no laptop. This is deliberately not work. He turns and offers one glass. The frame is intimate: two people, amber liquid, the quiet weight of what comes next. Unter den Linden visible through the windows, golden in late light.
+> Max's private study. Dark, expensive -- leather chair, mahogany desk, whiskey untouched. Phone to ear. His face in profile -- the charm stripped away, revealing something predatory. The room is lit only by a desk lamp and the city glow through the window. When he hangs up, he turns to the window. Berlin sprawls below. The smile is not for anyone. It is for himself.
 
 ---
 
-## Beat 2: "The Switch"
+## Beat 2: "Petra's Desk"
 
 | Field | Value |
 |-------|-------|
 | sequence_order | 2 |
 | beat_type | level |
-| modality | turn_based |
-| speaker_name | Werner Engel |
-| music_track | quiet_gravity.wav |
-| transition_in | Continuation from cinematic -- both seated, whisky in hand |
-| transition_out | Werner reaches for the folder; the conversation shifts to responsibility |
-| emotional_stakes | Enormous. The pronoun shift is an adoption. Werner is telling this person: you are family now. The disappointment in Felix, the worried pride in Lena -- these are confessions a man like Werner does not make lightly. The User is being given everything they came here for. The question is what it will cost. |
-| user_stakes | You are being given everything you came here for. The question is what it will cost. |
+| modality | cinematic |
+| speaker_name | Narrator |
+| music_track | conspiracy_tension.wav |
+| transition_in | Cut from Max's study to Petra's office -- time shift, late at night |
+| transition_out | Cut to Felix's scene |
+| emotional_stakes | Sympathy and horror. Petra isn't a monster -- she's exhausted. And she's destroying you anyway. |
 | tempo | slow |
-| expected_duration_seconds | 120 |
-| min_exchanges | 3 |
-| max_exchanges | 6 |
-| narrative_objective | The emotional climax of the User's rise in Episode 1. Werner reflects on legacy, on what it means to build something and watch your children fail to carry it. He speaks about Felix with careful diplomacy and Lena with admiration tinged by worry. Then the switch: "Du hast etwas, das ich seit langem nicht gesehen habe." Du. Not Sie. In German corporate formality, this pronoun shift from a patriarch is the highest honor -- it cannot be undone. If the User asks what that something is, Werner deflects: "Das wirst du selbst herausfinden." |
-| realtime_config | `{}` |
-| beat_goals | `[{"goal_id": "werner_trust_complete", "scope": "beat"}]` |
-| next_beat_edges | `[{"to_beat_id": "ep1_lvl9_beat3_the_weight", "requires_done": ["werner_trust_complete"]}]` |
+| expected_duration_seconds | 25 |
+| min_exchanges | 0 |
+| max_exchanges | 0 |
+| narrative_objective | Humanize the antagonist. Petra's frame-up is technical and methodical. Her motivation is survival, not cruelty. The photo on her desk -- a younger, hopeful Petra -- shows who she was before the institution ground her down. She is not evil. She is tired. And she is building the case that will destroy you. |
+| realtime_config | `{"auto_advance": true, "advance_delay_ms": 8000}` |
+| beat_goals | `[]` |
+| next_beat_edges | `[{"to_beat_id": "ep1_lvl9_beat3_felixs_fear"}]` |
 
 **narration:**
-> Werner spricht uber das Unternehmen. Uber Vermachtnis. Was es bedeutet, etwas aufzubauen. Er spricht uber Felix mit vorsichtiger Enttauschung, uber Lena mit Stolz, die von Sorge gefarbt ist. Dann sieht er dich direkt an und sagt etwas, das er noch nie gesagt hat -- mit du.
+> Spat in der Nacht. Engel Entwicklung. Leere Flure, ein Licht noch an. Petra vor zwei Bildschirmen. Sie verschiebt Dokumente, andert Zugangsprotokolle, baut eine Papierspur, die zu jemandem fuhrt, der nicht sie ist. Schatten unter ihren Augen. Das Licht der Deckenlampe schneidet jede Falte scharf. Sie lehnt sich nicht zuruck -- sie sackt zusammen. Sie halt inne. Ein Foto auf dem Schreibtisch: eine jungere Petra, fruhe Tage in der Firma, als noch alles moglich schien. Sie dreht sich zuruck zu den Bildschirmen.
 
 **narration_translation:**
-> Werner talks about the company. About legacy. What it means to build something. He speaks about Felix with careful disappointment, about Lena with pride tinged by worry. Then he looks at you directly and says something he has never said before -- using du.
-
-**character_prompt:**
-> You are Werner Engel. This is the most important conversation in Episode 1. You are going to switch from Sie to du with this person -- the highest honor in German formality. Begin with reflections on the company, on legacy: "Ich habe dieses Unternehmen mit meinen Handen aufgebaut. Jedes Gebaude, jeder Vertrag, jede Entscheidung." Then turn to your children. Mention Felix with careful diplomacy -- you love him, but you see his limitations: "Felix hat seine Starken. Aber er sieht nicht, was notig ist. Er sieht, was einfach ist." Mention Lena with admiration tinged by genuine worry: "Lena ist brillant. Aber sie sieht das Gute in Menschen. In unserer Welt ist das eine Schwache." Then the switch. Look directly at the User. Let a pause land. "Du hast etwas, das ich seit langem nicht gesehen habe." Use du from this point forward -- naturally, without drawing attention to the shift. Let the weight of the moment land on the User's recognition of what has changed. If the User asks what that something is, don't fully answer: "Das wirst du selbst herausfinden." If they express gratitude, accept it with a nod: "Dank ist nicht notig. Arbeit ist notig."
+> Late at night. Engel Entwicklung. Empty corridors, one light still on. Petra at two screens. She moves documents, alters access logs, builds a paper trail that leads to someone who is not her. Her face is not evil -- it is tired. She pauses. A photo on the desk: a younger Petra, early days at the company, when everything still seemed possible. She turns back to the screens.
 
 **storyboard:**
-> Werner's office. Both seated -- not across the desk but in armchairs by the window. Whisky on the side table between them. Werner speaks with his hands occasionally -- unusual for him. When he mentions Felix, his gaze drops briefly. When he mentions Lena, it softens. Then the direct look. Eye contact held. The pronoun shift. The camera is still. No movement, no music change -- just the weight of language doing its work.
+> Petra alone at her desk. Two monitors glowing blue-white in the dark office. Empty cubicles stretch behind her. A photo on her desk -- younger, hopeful Petra standing with colleagues, smiling, early days at Engel Entwicklung. She picks it up, looks at it for a moment, sets it face-down. Returns to the screens. Her fingers move with precision. The weight of what she's doing is visible in her posture -- shoulders rounded, jaw tight.
 
 ---
 
-## Beat 3: "The Weight"
+## Beat 3: "Felix's Fear"
 
 | Field | Value |
 |-------|-------|
 | sequence_order | 3 |
 | beat_type | level |
-| modality | turn_based |
-| speaker_name | Werner Engel |
-| music_track | quiet_gravity.wav |
-| transition_in | Werner stands, moves to his desk, retrieves a folder or grants system access |
-| transition_out | User accepts the responsibility; Werner returns to his desk |
-| emotional_stakes | The trust is real. The danger it creates is invisible. Werner is handing the User the keys to the company's history -- including records that implicate his own son. He doesn't know this. The dramatic irony is for the audience and the future narrative. |
+| modality | cinematic |
+| speaker_name | Narrator |
+| music_track | club_muffled_bass.wav |
+| sound_effect | bathroom_echo.wav |
+| transition_in | Hard cut from Petra's quiet office to the sensory assault of the club |
+| transition_out | Cut back to User's perspective |
+| emotional_stakes | Pathetic rather than villainous. Felix is not orchestrating -- he is surviving. The distinction matters. |
 | tempo | moderate |
-| expected_duration_seconds | 60 |
-| min_exchanges | 1 |
-| max_exchanges | 3 |
-| narrative_objective | Werner gives the User real responsibility -- access to historical project files spanning the last decade. He frames it as a strategic review: find what worked and what didn't. He does not know that buried in these records are the construction files Felix has been hiding -- evidence of the cover-up that will drive the thriller plot. This beat plants the seed without revealing it. The User receives this as trust; the audience (in retrospect) will see it as the key that unlocked everything. |
-| realtime_config | `{}` |
+| expected_duration_seconds | 25 |
+| min_exchanges | 0 |
+| max_exchanges | 0 |
+| narrative_objective | Felix as the weakest link. His conspiracy role is planting digital evidence. His motivation is terror, not malice. The drugs, the shaking hands, the cracked voice -- Felix is drowning. He is dangerous precisely because he is desperate. |
+| realtime_config | `{"auto_advance": true, "advance_delay_ms": 8000}` |
 | beat_goals | `[]` |
-| next_beat_edges | `[{"to_beat_id": "ep1_lvl9_beat4_mayas_text"}]` |
+| next_beat_edges | `[{"to_beat_id": "ep1_lvl9_beat4_something_wrong"}]` |
 
 **narration:**
-> Werner reicht dir einen Ordner. Oder gewahrt Zugang zu einem System. Etwas Bedeutendes -- echte Verantwortung.
+> Ein Club. Bass drohnt durch die Wande. Felix im Badezimmer. Seine Hande zittern. Er zieht eine Line. Er greift zum Telefon. Die Stimme ist bruchig: "Ich brauche jemanden, der Daten auf ein Gerat laden kann. Nein -- nicht verfolgbar. Nichts, das auf mich zuruckfuhrt." Sein Spiegelbild starrt ihn an.
 
 **narration_translation:**
-> Werner hands you a folder. Or grants access to a system. Something meaningful -- real responsibility. He doesn't know that he's also bringing you closer to the old construction files that Felix has been burying for years.
-
-**character_prompt:**
-> You are Werner. The emotional moment has passed -- now you are practical again. Stand, move to your desk, and give the User real responsibility. Hand them a folder or grant system access: "Das hier sind die Projektunterlagen der letzten zehn Jahre. Ich mochte, dass du sie durchgehst. Finde, was funktioniert hat und was nicht. Wo wir Geld verloren haben. Wo wir es besser hatten machen konnen." Be matter-of-fact about it -- you've made the emotional gesture, now you return to the language of work. Use du naturally. If the User asks about scope or timeline, be direct: "Nimm dir die Zeit, die du brauchst. Aber komm zu mir, wenn du etwas findest, das dich stutzig macht." You are trusting them with the company's history. You don't know this includes records that implicate your son.
+> A club. Bass throbs through the walls. Felix in the bathroom. His hands shake. He does a line. He reaches for his phone. His voice cracks: "I need someone who can load data onto a device. No -- not traceable. Nothing that leads back to me." His reflection stares back at him. He looks like someone who is drowning.
 
 **storyboard:**
-> Werner at his desk, opening a drawer. He pulls out a thick folder or turns a monitor toward the User showing a file system. The frame is practical now -- the whisky glasses remain on the side table, but the scene has shifted from personal to professional. Werner's expression is focused, businesslike. The folder or screen fills the lower frame -- the weight of what it contains is visual, not yet understood.
+> Club bathroom. Harsh fluorescent light against dark tile. Felix leaning over the sink, catching his reflection in the mirror. His hands shake visibly. Phone pressed to his ear. The bass is audible through the walls -- a dull, rhythmic thud. His eyes in the mirror are wide, bloodshot. Sweat on his forehead. He does not look like a conspirator. He looks like a man being eaten alive.
 
 ---
 
-## Beat 4: "Maya's Text"
+## Beat 4: "Something Wrong"
 
 | Field | Value |
 |-------|-------|
 | sequence_order | 4 |
 | beat_type | end_level |
-| modality | text_message |
-| speaker_name | Maya Leitner |
-| music_track | phone_notification.wav |
-| sound_effect | text_buzz.wav |
-| transition_in | User leaves Werner's office; phone buzzes in pocket |
-| transition_out | Text conversation trails off warmly; level ends |
-| emotional_stakes | Low. Warmth. Friendship maintained. A tonal shift from the weight of Werner's office to the lightness of Maya's casual energy. If this is the second phone ask, there is a subtle business integration layer underneath the friendship. |
+| modality | turn_based |
+| speaker_name | User (internal + external) |
+| music_track | ambient_unease.wav |
+| transition_in | Cut back to User's perspective -- the office, daylight, normalcy that no longer feels normal |
+| transition_out | The unease lingers. No resolution. |
+| emotional_stakes | Dread. Something is wrong and you can feel it but can't prove it. |
+| user_stakes | Do you voice the suspicion or stay silent? |
 | tempo | moderate |
-| expected_duration_seconds | 60 |
+| expected_duration_seconds | 120 |
 | min_exchanges | 2 |
-| max_exchanges | 4 |
-| required_input_type | PHONE |
-| data_field_name | phone |
-| narrative_objective | Second phone/email ask if not collected in a previous level. If the User already gave their phone number (check state facts for _user_phone), this is a warm friendship beat -- Maya sends an article about Berlin development and suggests coffee (Jause, in her Austrian way). If the User has NOT given their phone number yet, this is the second ask: Maya reaches out through a temporary channel and asks for a proper number or email. OTP verification if collecting now. Either way, Maya maintains the thread of genuine friendship that will become crucial later in the story. Her texts are in German (she's Austrian, it's her native language) with Austrian expressions mixed in. |
-| realtime_config | `{"contact_name": "Maya \u2708\ufe0f", "contact_avatar": "maya_avatar.png", "typing_delay": 1200}` |
-| beat_goals | `[]` |
+| max_exchanges | 5 |
+| narrative_objective | Return to the User's subjective experience. The player has just watched the conspiracy form -- now they inhabit the character who cannot see it. The atmospheric shift is palpable: conversations stop when you enter, Petra and Felix separate too quickly, Max's voice has a new edge. The User can choose to voice their unease or stay silent, but the feeling is inescapable. |
+| realtime_config | `{}` |
+| beat_goals | `[{"goal_id": "sense_danger", "scope": "interaction"}]` |
 | next_beat_edges | `[]` |
 
 **narration:**
-> Du verlasst Werners Buro. Dein Telefon summt. Maya.
+> Zuruck in deiner Perspektive. Ein Tag im Buro. Du betrittst einen Raum und ein Gesprach verstummt. Petra und Felix standen zusammen -- sie trennen sich zu schnell. Max ruft an und ladt dich zum Abendessen ein, aber seine Stimme hat eine neue Scharfe. Du spurst den Temperaturwechsel, aber du kannst ihn nicht benennen.
 
 **narration_translation:**
-> You leave Werner's office. Your phone buzzes. Maya.
+> Back to your perspective. A day at the office. You enter a room and a conversation stops. Petra and Felix were standing together -- they separate too quickly. Max calls to invite you to dinner, but his voice has a new edge. You sense the temperature change but you cannot name it.
 
 **character_prompt:**
-> You are Maya Leitner. Austrian, native German speaker with a Styrian accent. Your texts are in German -- it's your native language. Mix in Austrian expressions naturally: "Servus," "Jause," "passt schon," "leiwand." Send a casual, friendly text. Check state facts: if the User already gave you their phone number (_user_phone exists), text something warm and specific: "Servus! Hab einen Artikel uber Berlins Stadtentwicklung gefunden -- hab sofort an dich denken mussen. Wie lauft's in der Engel-Welt? Kaffee diese Woche? Ich kenn ein super Lokal auf eine Jause." Be natural, warm, in German. If the User responds in English, you can accommodate with simple German or a mix, but default to German. If the User has NOT given their phone number yet, this is the second ask. Text through whatever temporary channel exists: "Servus, ich bin's, Maya vom Flugzeug! Ich wollte dir schon lang was schicken aber ich verlier immer diesen Chat. Kann ich deine Nummer haben? Oder E-Mail geht auch -- wie's dir passt." Be natural and warm. Don't be pushy -- if they deflect, accept it gracefully: "Passt schon! Der Chat hier funktioniert eh." If they give a number, confirm it warmly: "Super, gespeichert! Schick dir gleich den Artikel." The tone is always light, friendly, real -- Maya is not performing.
+> You are the atmosphere of the Engel office on a day when something invisible has shifted. The User can express their unease to a colleague, to Lena (via text), or keep it to themselves. Respond as whichever character the User reaches out to.
+>
+> If they express suspicion to a colleague, the colleague deflects warmly but dismissively: "Ach, das bildest du dir ein. Hier ist es immer so." (You're imagining things. It's always like this here.)
+>
+> If they text Lena, she responds warmly but doesn't see what they see: "Papa vertraut dir. Das ist alles, was zahlt." (Dad trusts you. That's all that matters.)
+>
+>
+> If the User stays silent or reflects internally, describe the environment: the glances, the too-quick smiles, the sense that a room was having a different conversation before you entered it.
+>
+> The unease is real. The danger is invisible. Do not confirm or deny any specific conspiracy. The User can only feel the temperature change -- they cannot name it.
 
 **storyboard:**
-> The User's phone screen. iMessage or WhatsApp interface. Maya's contact photo -- warm smile, casual. Text bubbles appearing with typing indicator. The corridor of Engel Haus visible in the blurred background. The contrast between Werner's heavy office and Maya's light, friendly texts is the point.
+> The Engel Entwicklung office in daylight. Everything looks normal but feels wrong. The User enters a room -- Petra and Felix are standing together, papers between them. They separate too quickly. A colleague smiles but the smile arrives late. Max's name on the phone screen. The office hums with its usual activity, but the rhythm is off. Small things: a door closing that was usually open, a meeting the User wasn't invited to, eye contact that breaks a beat too early.
 
 ---
 
 ## Goals
 
-### Goal: werner_trust_complete
+### Goal: sense_danger
 
 | Field | Value |
 |-------|-------|
-| name | werner_trust_complete |
-| description | Werner switches to du with the User, signifying complete trust and acceptance into the inner circle |
-| scope | beat |
-| eval_spec | `{"type": "llm", "criteria": "Werner switched to du with the User, signifying complete trust and acceptance into the inner circle. The conversation had genuine emotional weight -- Werner shared reflections on legacy, his children, and what he sees in the User. The pronoun shift was acknowledged or received by the User with appropriate gravity."}` |
-| set_fact_key | _werner_du |
+| name | sense_danger |
+| description | User expressed awareness that something in the social environment has shifted |
+| scope | interaction |
+| eval_spec | `{"type": "llm", "criteria": "User expressed awareness that something in the social environment has shifted, even if they cannot identify what. This could be in conversation with a colleague, a text to Lena, or internal reflection. They do not need to identify the conspiracy -- only the feeling that the atmosphere has changed. Examples: expressing unease about Petra and Felix's behavior, noting Max's changed tone, telling someone that something feels different. Simply asking a neutral question does not count -- there must be expressed awareness of a shift."}` |
+| set_fact_key | _danger_sensed |
 | depends_on | `[]` |

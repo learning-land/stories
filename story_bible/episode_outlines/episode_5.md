@@ -17,7 +17,7 @@
 
 **Key Theme:** The collapse of moral certainty. Revenge that felt righteous in the planning becomes tragic in the execution. The perspective shifts are the mechanism: by inhabiting the betrayers' inner lives, the User (and the player) are denied the comfort of clean hatred. Destruction is destruction, regardless of who deserves it. The cost is paid by everyone in the blast radius.
 
-**Characters Featured:** The User, Maximilian Hartmann (including POV), Petra Vogt (including POV), Felix Engel (including POV), Lena Engel (including POV), Maya Leitner, Max and Lena's daughter.
+**Characters Featured:** The User, Maximilian Hartmann (including POV), Petra Vogt (including POV), Felix Engel (including POV), Lena Engel (including POV), Maya Leitner (journalist ally from Episode 4), Max and Lena's daughter.
 
 **New Vocabulary/Grammar Domains:**
 - **Confrontation German:** Direct, high-stakes conversation. Accusation, denial, exposure, confession. The language of things that cannot be unsaid.
@@ -300,7 +300,7 @@ She asks, without asking: are you finished? Is there anything left of the person
 | **Max** | Cracking. Deals failing. Paranoia growing. The certainty of his life fraying. | Destroyed. Affairs exposed. Financial crimes revealed. Role in the frame-up known. Lena has left with their daughter. Family has disowned him. Alone in the apartment that was supposed to be his palace. |
 | **Petra** | Overextended but still fighting. The acquisition committed to. Ambition driving decisions. | Ruined. The company destroyed by her own overreach. The deal the User designed for her has consumed everything she built. Fifteen years of sacrifice turned to ash. |
 | **Felix** | Unraveling. Documents surfacing. Old fear returning, sharper than ever. | Cornered. The Dresden truth is public. Legal proceedings initiated. The families have answers. The running is over. Not a triumphant fall -- just a broken man finally caught. |
-| **Maya** | Allied investigator. Executing the campaign alongside the User. Does not yet know about Elena. | Transformed. Elena's name on the Dresden list has made her a participant with her own wound. She has answers about her sister. She does not know if answers bring peace. The question she'll ask in Episode 6 is already forming. |
+| **Maya** | Allied investigator recruited in Episode 4. A journalist who joined the User's campaign for professional and moral reasons -- she covers construction safety and housing, and the Engel story is the biggest of her career. Executing the campaign alongside the User. Does not yet know about Elena. During her investigation, she uncovers old photos and records that reveal the Count's true identity -- the American Werner brought to Berlin years ago. | Transformed. Elena's name on the Dresden list has made her a participant with her own wound. She has answers about her sister. She does not know if answers bring peace. Her discovery of the Count's real identity deepens the partnership into something more volatile -- she now understands the full personal stakes driving the revenge. The question she'll ask in Episode 6 is already forming. |
 
 ---
 

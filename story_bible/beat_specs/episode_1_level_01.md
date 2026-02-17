@@ -12,7 +12,7 @@
 | description | A flash-forward to the arrest. German commands shouted too fast to parse. Violence without context. The player experiences the devastating ending before knowing how they got here. Three cinematic beats, no interaction. Pure sensory assault. |
 | conflict | Disorientation. German shouted too fast. Violence without context. The user is overwhelmed by a situation they cannot understand or control. |
 | character_development | The user is established as vulnerable, powerless, and deeply out of their depth. The incomprehension of rapid German IS the character experience. |
-| plot_function | Cold open hook. Show the devastating ending first. Make the player need to know how this happened. Plant Maya's name via the phone screen. Establish the emotional and narrative stakes for the entire episode. |
+| plot_function | Cold open hook. Show the devastating ending first. Make the player need to know how this happened. Plant Lena's name via the phone screen. Establish the emotional and narrative stakes for the entire episode. |
 
 ---
 
@@ -65,19 +65,19 @@
 | expected_duration_seconds | 20 |
 | min_exchanges | 0 |
 | max_exchanges | 0 |
-| narrative_objective | Plant Maya's name. The phone taken = last connection severed. When this scene replays in Level 12, the player will know who Maya is and the emotional weight will be completely different. |
+| narrative_objective | Plant Lena's name. The phone taken = last connection severed. When this scene replays in Level 12, the player will know who Lena is and the emotional weight will be completely different. |
 | realtime_config | `{"auto_advance": true, "advance_delay_ms": 5000}` |
 | beat_goals | `[]` |
 | next_beat_edges | `[{"to_beat_id": "ep1_lvl1_beat3_one_week_earlier"}]` |
 
 **narration:**
-> "Hande hinter den Kopf! HANDE HINTER DEN KOPF!" Dein Gesicht wird auf den Boden gedruckt. Kalte Fliesen. Der Geschmack von Staub. Irgendwo auf dem Tisch summt ein Telefon. Der Bildschirm leuchtet auf. Ein Name: Maya. Eine Hand greift danach. Dann: nichts.
+> "Hande hinter den Kopf! HANDE HINTER DEN KOPF!" Dein Gesicht wird auf den Boden gedruckt. Kalte Fliesen. Der Geschmack von Staub. Irgendwo auf dem Tisch summt ein Telefon. Der Bildschirm leuchtet auf. Ein Name: Lena. Eine Hand greift danach. Dann: nichts.
 
 **narration_translation:**
-> "Hands behind your head! HANDS BEHIND YOUR HEAD!" Your face is pressed against the floor. Cold tiles. The taste of dust. Somewhere on the table, a phone buzzes. The screen lights up. A name: Maya. A hand reaches for it. Then: nothing.
+> "Hands behind your head! HANDS BEHIND YOUR HEAD!" Your face is pressed against the floor. Cold tiles. The taste of dust. Somewhere on the table, a phone buzzes. The screen lights up. A name: Lena. A hand reaches for it. Then: nothing.
 
 **storyboard:**
-> Floor-level perspective. Cheek on cold tiles. Blurred police boots in the foreground. In the mid-ground, a phone on a table glowing with "Maya" notification -- the only warm light in the frame. A gloved hand reaches for the phone. Cut to black on contact.
+> Floor-level perspective. Cheek on cold tiles. Blurred police boots in the foreground. In the mid-ground, a phone on a table glowing with "Lena" notification -- the only warm light in the frame. A gloved hand reaches for the phone. Cut to black on contact.
 
 ---
 

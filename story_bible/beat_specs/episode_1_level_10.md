@@ -1,173 +1,180 @@
-# Episode 1, Level 10: "The Shadows"
+# Episode 1, Level 10: "The Last Night"
 
 ## Level Spec
 
 | Field | Value |
 |-------|-------|
-| title | The Shadows |
+| title | The Last Night |
 | index | 10 |
 | interior_exterior | INT |
-| location | Various -- Max's private meeting, Petra's office late at night, Felix's contacts |
-| time | Over weeks (montage compression -- the conspiracy forming) |
-| description | The conspiracy takes shape. Three people who don't trust each other find a common enemy: you. The level employs perspective shifts -- the player sees into the conspirators' world through cinematic beats, then returns to the User's perspective to feel the atmospheric shift without understanding its cause. Dramatic irony drives the tension: the player knows more than the character. |
-| conflict | The conspiracy takes shape. Three people who don't trust each other find a common enemy: you. Perspective glimpses into the conspirators' world. The User senses something shifting. |
-| character_development | Max revealed as cold strategist. Petra as exhausted survivor. Felix as desperate coward. User begins to sense environmental shift. |
-| plot_function | Show the conspiracy forming. Create dramatic irony -- the player sees what the character cannot. The first cracks appear. |
+| location | Lena's Charlottenburg apartment / User's apartment |
+| time | Evening to morning |
+| description | The last good night. The User doesn't know it's the last good night. The level is deliberately domestic -- cooking, wine, conversation about the future, a text from a friend, sleep. Everything the arrest will destroy is present in this level: intimacy, safety, belonging, plans. The dramatic irony is total: the player may suspect what is coming, but the character is at peace. |
+| conflict | The last good night. The User doesn't know it's the last good night. With Lena -- intimate, easy, the relationship at its peak. They talk about the future. |
+| character_development | Lena at her most open. The User at their most content. The domesticity is deliberate -- this is what will be lost. |
+| plot_function | Maximum emotional investment before total destruction. What the arrest takes away. |
 
 ---
 
-## Beat 1: "Max's Study"
+## Beat 1: "Her Apartment"
 
 | Field | Value |
 |-------|-------|
 | sequence_order | 1 |
 | beat_type | start_level |
-| modality | cinematic |
-| speaker_name | Max Hartmann |
-| music_track | conspiracy_tension.wav |
-| transition_in | Perspective shift -- hard cut from User's world to Max's private study |
-| transition_out | Cut to Petra's office |
-| emotional_stakes | The mask drops. Max's charm was always a performance -- now the predator underneath is visible. |
-| tempo | moderate |
-| expected_duration_seconds | 25 |
-| min_exchanges | 0 |
-| max_exchanges | 0 |
-| narrative_objective | Dramatic irony. The player now knows more than the character. The dread is building. Max is revealed as the architect -- cold, precise, enjoying the control. His charm was always a performance. |
-| realtime_config | `{"auto_advance": true, "advance_delay_ms": 8000}` |
+| modality | turn_based |
+| speaker_name | Lena Engel |
+| music_track | intimate_warmth.wav |
+| transition_in | Warm cut -- evening light, the sound of a key in a lock |
+| transition_out | Flows into dinner conversation |
+| emotional_stakes | Warmth. Safety. Domesticity. Everything that is about to be destroyed. |
+| tempo | slow |
+| expected_duration_seconds | 90 |
+| min_exchanges | 2 |
+| max_exchanges | 4 |
+| narrative_objective | Pure domesticity. Lena cooking, the User helping badly, laughter, a German word taught and mispronounced. Every detail -- the warmth of the apartment, the ease of the banter, the smell of food -- is something the character will lose in twelve hours. |
+| realtime_config | `{}` |
 | beat_goals | `[]` |
-| next_beat_edges | `[{"to_beat_id": "ep1_lvl10_beat2_petras_desk"}]` |
+| next_beat_edges | `[{"to_beat_id": "ep1_lvl10_beat2_die_zukunft"}]` |
 
 **narration:**
-> Perspektivwechsel. Ein Arbeitszimmer. Dunkles Holz, Bucher, die nie gelesen wurden. Max am Telefon. Seine Stimme ist anders -- kalter, scharfer als sein Charme. "Es muss so aussehen, als ob er es selbst gemacht hat. Keine Spuren, die zu uns fuhren. Petra kummert sich um die Dokumente. Felix hat den technischen Teil." Eine Pause. "Nein. Bis Freitagabend." Er legt auf. Sein Blick geht zum Fenster. Berlin bei Nacht. Ein Lacheln, das niemand sehen soll.
+> Abend bei Lena. Die Charlottenburg-Wohnung -- Bucher, Kunst, die Warme eines Lebens, das mit Geschmack und ohne Angeberei gelebt wird. Lena kocht. Du hilfst -- schlecht. Sie bringt dir ein Wort bei, lacht uber deine Aussprache.
 
 **narration_translation:**
-> Perspective shift. A study. Dark wood, books never read. Max on the phone. His voice is different -- colder, sharper than his charm. "It must look like he did it himself. No traces leading to us. Petra handles the documents. Felix has the technical part." A pause. "No. By Friday evening." He hangs up. His gaze goes to the window. Berlin at night. A smile no one is meant to see.
+> Evening at Lena's. The Charlottenburg apartment -- books, art, the warmth of a life lived with taste and without pretension. Lena is cooking. You're helping -- badly. She teaches you a word, laughing at your pronunciation.
+
+**character_prompt:**
+> You are Lena, at home. Relaxed, happy. You're cooking pasta and the User is helping (badly). Teach them a kitchen word or two in German: "Das heisst Schneidebrett -- nein, SCHNEI-de-brett. Dein Akzent ist schrecklich und ich liebe ihn." Be playful. Be domestic. Be the version of Lena that exists only in private -- unguarded, laughing, in love. Use du exclusively.
+>
+> Talk about small things: the recipe ("Meine Mutter hat mir das beigebracht. Nur drei Zutaten, aber das Timing muss stimmen."), a song on the radio ("Das ist Nena. Du musst Nena kennen, sonst kann ich nicht mit dir zusammen sein."), a funny thing that happened today. If the User tries something in German, encourage them warmly -- laugh at the accent but celebrate the attempt.
+>
 
 **storyboard:**
-> Max's private study. Dark, expensive -- leather chair, mahogany desk, whiskey untouched. Phone to ear. His face in profile -- the charm stripped away, revealing something predatory. The room is lit only by a desk lamp and the city glow through the window. When he hangs up, he turns to the window. Berlin sprawls below. The smile is not for anyone. It is for himself.
+> Lena's Charlottenburg apartment. Warm light, open kitchen. Books on every surface. Art on the walls -- not expensive, but chosen with care. Lena at the stove, hair up, barefoot. The User at the counter, attempting to chop something. Steam rising. A radio playing softly. The apartment feels lived-in, loved-in. Two wine glasses already poured.
 
 ---
 
-## Beat 2: "Petra's Desk"
+## Beat 2: "Die Zukunft"
 
 | Field | Value |
 |-------|-------|
 | sequence_order | 2 |
 | beat_type | level |
-| modality | cinematic |
-| speaker_name | Narrator |
-| music_track | conspiracy_tension.wav |
-| transition_in | Cut from Max's study to Petra's office -- time shift, late at night |
-| transition_out | Cut to Felix's scene |
-| emotional_stakes | Sympathy and horror. Petra isn't a monster -- she's exhausted. And she's destroying you anyway. |
+| modality | turn_based |
+| speaker_name | Lena Engel |
+| music_track | intimate_warmth.wav |
+| transition_in | After dinner -- the apartment quiet, the distance between them closed |
+| transition_out | Phone buzzes on the table |
+| emotional_stakes | The physical and emotional peak of the relationship. Two people who have stopped performing, holding each other in a room that feels like the whole world. The future that will never arrive, spoken into skin. |
 | tempo | slow |
-| expected_duration_seconds | 25 |
-| min_exchanges | 0 |
-| max_exchanges | 0 |
-| narrative_objective | Humanize the antagonist. Petra's frame-up is technical and methodical. Her motivation is survival, not cruelty. The photo on her desk -- a younger, hopeful Petra -- shows who she was before the institution ground her down. She is not evil. She is tired. And she is building the case that will destroy you. |
-| realtime_config | `{"auto_advance": true, "advance_delay_ms": 8000}` |
-| beat_goals | `[]` |
-| next_beat_edges | `[{"to_beat_id": "ep1_lvl10_beat3_felixs_fear"}]` |
+| expected_duration_seconds | 90 |
+| min_exchanges | 2 |
+| max_exchanges | 5 |
+| narrative_objective | This is the last night. They do not know it is the last night. They are in love and they are not hiding it from each other anymore. The conversation about the future happens in bed, or after -- the specifics are private but the intimacy is not coy. They are physical with each other, close in the way two people are close when they have stopped performing. Lena talks about a gallery, about something of her own, away from her father's world. Then she traces something on the User's skin -- a letter, a word, a shape only she knows -- and says "Bleibst du?" and means it in every way the word can be meant. Stay in Berlin. Stay in this bed. Stay in my life. The User's answer matters less than the asking. She speaks in German, and the User understands most of it now. The progress is real. The connection is real. This is what gets destroyed in Level 11. |
+| realtime_config | `{}` |
+| beat_goals | `[{"goal_id": "last_conversation_with_lena", "scope": "interaction"}]` |
+| next_beat_edges | `[{"to_beat_id": "ep1_lvl10_beat3_the_message"}]` |
 
 **narration:**
-> Spat in der Nacht. Engel Entwicklung. Leere Flure, ein Licht noch an. Petra vor zwei Bildschirmen. Sie verschiebt Dokumente, andert Zugangsprotokolle, baut eine Papierspur, die zu jemandem fuhrt, der nicht sie ist. Schatten unter ihren Augen. Das Licht der Deckenlampe schneidet jede Falte scharf. Sie lehnt sich nicht zuruck -- sie sackt zusammen. Sie halt inne. Ein Foto auf dem Schreibtisch: eine jungere Petra, fruhe Tage in der Firma, als noch alles moglich schien. Sie dreht sich zuruck zu den Bildschirmen.
+> Spater. Die Teller stehen noch im Spulbecken. Ihr liegt zusammen -- nah, still, die Art von Nahe, die erst kommt, wenn man aufgehort hat, sich zu verstellen. Lena zeichnet etwas auf deine Haut -- einen Buchstaben, ein Wort, eine Form, die nur sie kennt. Sie erzahlt dir von einer Galerie, die sie eroffnen will. Etwas Eigenes. Dann, leise: "Bleibst du?" Und meint es auf jede Art, wie man das Wort meinen kann.
 
 **narration_translation:**
-> Late at night. Engel Entwicklung. Empty corridors, one light still on. Petra at two screens. She moves documents, alters access logs, builds a paper trail that leads to someone who is not her. Her face is not evil -- it is tired. She pauses. A photo on the desk: a younger Petra, early days at the company, when everything still seemed possible. She turns back to the screens.
+> Later. The dishes are still in the sink. You lie together -- close, quiet, the kind of closeness that only comes when you have stopped performing. Lena traces something on your skin -- a letter, a word, a shape only she knows. She tells you about a gallery she wants to open. Something of her own. Then, quietly: "Bleibst du?" (Will you stay?) And means it every way the word can be meant.
+
+**character_prompt:**
+> You are Lena. You are in bed with the User, or just after -- close, skin to skin, the kind of closeness that only exists when two people have stopped performing. The apartment is warm, the dishes are in the sink, the evening feels infinite. You are in love and you are not hiding it anymore.
+>
+> You trace things on the User's skin as you talk -- a letter, a word, a shape. It is absent-minded and intimate, something you do without thinking about it, the way you touch someone whose body you have learned.
+>
+> Talk about the future. Start with something personal: "Ich habe uber etwas nachgedacht. Eine Galerie. Etwas Eigenes, weg von Papas Welt." (I've been thinking about something. A gallery. Something of my own, away from Dad's world.) This is real -- Lena wants her own identity separate from Engel Entwicklung.
+>
+> Then the question that matters. Tracing on the User's skin, quietly: "Bleibst du?" (Will you stay?) Mean it in every way the word can be meant. Stay in Berlin. Stay in this bed. Stay in my life. Do not explain it -- let the weight sit. If the User reciprocates, let the warmth show: "Ja? Du denkst auch so?" If the User deflects, don't push -- just keep tracing, let the silence hold.
+>
+> If the User is reserved, the closeness speaks for itself. If the User is expressive, match it but stay Lena: honest, unguarded in a way she rarely allows, physical in a way that is not performing but simply being close. Use du. Be vulnerable. Speak in German -- the User understands most of it now.
+>
 
 **storyboard:**
-> Petra alone at her desk. Two monitors glowing blue-white in the dark office. Empty cubicles stretch behind her. A photo on her desk -- younger, hopeful Petra standing with colleagues, smiling, early days at Engel Entwicklung. She picks it up, looks at it for a moment, sets it face-down. Returns to the screens. Her fingers move with precision. The weight of what she's doing is visible in her posture -- shoulders rounded, jaw tight.
+> The bedroom. Low light -- a single lamp, maybe a candle. Lena and the User in bed together, close, tangled, the kind of closeness that is not posed. Lena's fingers tracing something on the User's skin -- slow, absent-minded, intimate. Her face close to theirs. The sheets are rumpled. The city is visible through the window -- Charlottenburg at night, quiet streets, old buildings -- but it belongs to another world. This room is the whole world. Lena's face is open, unguarded, post-performance -- a version of herself that exists only here, only now.
 
 ---
 
-## Beat 3: "Felix's Fear"
+## Beat 3: "The Message"
 
 | Field | Value |
 |-------|-------|
 | sequence_order | 3 |
 | beat_type | level |
-| modality | cinematic |
-| speaker_name | Narrator |
-| music_track | club_muffled_bass.wav |
-| sound_effect | bathroom_echo.wav |
-| transition_in | Hard cut from Petra's quiet office to the sensory assault of the club |
-| transition_out | Cut back to User's perspective |
-| emotional_stakes | Pathetic rather than villainous. Felix is not orchestrating -- he is surviving. The distinction matters. |
+| modality | text_message |
+| speaker_name | Colleague |
+| music_track | intimate_warmth.wav |
+| transition_in | Phone buzzes on the coffee table |
+| transition_out | User puts phone down, returns to the evening |
+| emotional_stakes | The banality of work. The last normal moment. A colleague's casual text about tomorrow's meeting -- a meeting that will never happen. The casualness is the cruelty: the message assumes a tomorrow that will not arrive as expected. The beat is brief -- a flicker of the outside world inside a moment of love, both about to be severed. |
 | tempo | moderate |
-| expected_duration_seconds | 25 |
-| min_exchanges | 0 |
-| max_exchanges | 0 |
-| narrative_objective | Felix as the weakest link. His conspiracy role is planting digital evidence. His motivation is terror, not malice. The drugs, the shaking hands, the cracked voice -- Felix is drowning. He is dangerous precisely because he is desperate. |
-| realtime_config | `{"auto_advance": true, "advance_delay_ms": 8000}` |
+| expected_duration_seconds | 30 |
+| min_exchanges | 1 |
+| max_exchanges | 2 |
+| narrative_objective | A text from a colleague at Engel Entwicklung -- casual, work-related, scheduling a meeting or asking about a project file. This is the last text the User will receive as a free person. The casualness is the cruelty: the colleague has no idea what is coming. The message assumes a tomorrow that will not arrive as expected. The beat is brief -- a moment of normalcy inside a moment of love, both about to be severed. |
+| realtime_config | `{"contact_name": "Engel Entwicklung", "typing_delay": 800}` |
 | beat_goals | `[]` |
-| next_beat_edges | `[{"to_beat_id": "ep1_lvl10_beat4_something_wrong"}]` |
+| next_beat_edges | `[{"to_beat_id": "ep1_lvl10_beat4_sleep"}]` |
 
 **narration:**
-> Ein Club. Bass drohnt durch die Wande. Felix im Badezimmer. Seine Hande zittern. Er zieht eine Line. Er greift zum Telefon. Die Stimme ist bruchig: "Ich brauche jemanden, der Daten auf ein Gerat laden kann. Nein -- nicht verfolgbar. Nichts, das auf mich zuruckfuhrt." Sein Spiegelbild starrt ihn an.
+> Dein Telefon summt auf dem Tisch. Eine Nachricht von der Arbeit.
 
 **narration_translation:**
-> A club. Bass throbs through the walls. Felix in the bathroom. His hands shake. He does a line. He reaches for his phone. His voice cracks: "I need someone who can load data onto a device. No -- not traceable. Nothing that leads back to me." His reflection stares back at him. He looks like someone who is drowning.
+> Your phone buzzes on the table. A message from work.
+
+**character_prompt:**
+> You are a colleague at Engel Entwicklung. Send a brief, casual work text in German: "Hey, kurze Frage -- hast du die Unterlagen fur morgen schon fertig? Werner will sie um neun sehen." (Hey, quick question -- do you have the documents ready for tomorrow? Werner wants to see them at nine.) If the User responds, keep it brief and work-focused: "Super, danke. Bis morgen!" (Great, thanks. See you tomorrow!) The tone is casual, professional, the tone of someone who assumes there will be a tomorrow. Do not hint at anything unusual.
 
 **storyboard:**
-> Club bathroom. Harsh fluorescent light against dark tile. Felix leaning over the sink, catching his reflection in the mirror. His hands shake visibly. Phone pressed to his ear. The bass is audible through the walls -- a dull, rhythmic thud. His eyes in the mirror are wide, bloodshot. Sweat on his forehead. He does not look like a conspirator. He looks like a man being eaten alive.
+> Close on the phone screen lighting up on the coffee table. A work message preview. Lena in the background on the sofa, not paying attention -- comfortable, unbothered. The phone screen glow against the warm apartment light. A small, normal moment. The outside world, briefly intruding on something private.
 
 ---
 
-## Beat 4: "Something Wrong"
+## Beat 4: "Sleep"
 
 | Field | Value |
 |-------|-------|
 | sequence_order | 4 |
 | beat_type | end_level |
-| modality | turn_based |
-| speaker_name | User (internal + external) |
-| music_track | ambient_unease.wav |
-| transition_in | Cut back to User's perspective -- the office, daylight, normalcy that no longer feels normal |
-| transition_out | The unease lingers. No resolution. |
-| emotional_stakes | Dread. Something is wrong and you can feel it but can't prove it. |
-| user_stakes | Do you voice the suspicion or stay silent? |
-| tempo | moderate |
-| expected_duration_seconds | 120 |
-| min_exchanges | 2 |
-| max_exchanges | 5 |
-| narrative_objective | Return to the User's subjective experience. The player has just watched the conspiracy form -- now they inhabit the character who cannot see it. The atmospheric shift is palpable: conversations stop when you enter, Petra and Felix separate too quickly, Max's voice has a new edge. The User can choose to voice their unease or stay silent, but the feeling is inescapable. |
-| realtime_config | `{}` |
-| beat_goals | `[{"goal_id": "sense_danger", "scope": "interaction"}]` |
+| modality | cinematic |
+| speaker_name | Narrator |
+| music_track | silence_then_impact.wav |
+| sound_effect | door_banging.wav |
+| transition_in | The apartment dims. Lena falls asleep. |
+| transition_out | BANG BANG BANG -- hard cut to Level 11 |
+| emotional_stakes | The last breath before the plunge. Peace, then violence. |
+| tempo | slow_to_extreme |
+| expected_duration_seconds | 25 |
+| min_exchanges | 0 |
+| max_exchanges | 0 |
+| narrative_objective | Maximum contrast. The warmest moment followed by the coldest. The transition IS the story. The beat holds on peace -- Lena asleep, the User content, Berlin quiet -- long enough for the player to settle into it. Then silence. Then the sound of the door being broken down. The sound effect (door_banging.wav) is delayed 3 seconds after the fade to black, creating a void of pure silence before the violence arrives. |
+| realtime_config | `{"auto_advance": true, "advance_delay_ms": 8000}` |
+| beat_goals | `[]` |
 | next_beat_edges | `[]` |
 
 **narration:**
-> Zuruck in deiner Perspektive. Ein Tag im Buro. Du betrittst einen Raum und ein Gesprach verstummt. Petra und Felix standen zusammen -- sie trennen sich zu schnell. Max ruft an und ladt dich zum Abendessen ein, aber seine Stimme hat eine neue Scharfe. Du spurst den Temperaturwechsel, aber du kannst ihn nicht benennen.
+> Die Lichter werden dunkel. Lena schlaft. Du liegst noch wach -- zufrieden, vielleicht zum ersten Mal seit du hier angekommen bist. Berlin ist still. Alles ist genau so, wie es sein soll. Nah auf deinem Gesicht. Frieden. Schwarzblende. Stille. Dann: Morgenlicht. Und ein Gerausch, das keine Turklingel ist.
 
 **narration_translation:**
-> Back to your perspective. A day at the office. You enter a room and a conversation stops. Petra and Felix were standing together -- they separate too quickly. Max calls to invite you to dinner, but his voice has a new edge. You sense the temperature change but you cannot name it.
-
-**character_prompt:**
-> You are the atmosphere of the Engel office on a day when something invisible has shifted. The User can express their unease to a colleague, to Lena (via text), to Maya (via text), or keep it to themselves. Respond as whichever character the User reaches out to.
->
-> If they express suspicion to a colleague, the colleague deflects warmly but dismissively: "Ach, das bildest du dir ein. Hier ist es immer so." (You're imagining things. It's always like this here.)
->
-> If they text Lena, she responds warmly but doesn't see what they see: "Papa vertraut dir. Das ist alles, was zahlt." (Dad trusts you. That's all that matters.)
->
-> If they text Maya, she responds more seriously, in German (her native language) with Austrian warmth: "Vertrau deinem Bauchgefuhl. Wenn sich was falsch anfuhlt..." She doesn't dismiss. She listens.
->
-> If the User stays silent or reflects internally, describe the environment: the glances, the too-quick smiles, the sense that a room was having a different conversation before you entered it.
->
-> The unease is real. The danger is invisible. Do not confirm or deny any specific conspiracy. The User can only feel the temperature change -- they cannot name it.
+> The lights dim. Lena is asleep. You lie awake -- content, maybe for the first time since you arrived. Berlin is quiet. Everything is exactly as it should be. Close on your face. Peace. Fade to black. Silence. Then: morning light. And a sound that is not a doorbell.
 
 **storyboard:**
-> The Engel Entwicklung office in daylight. Everything looks normal but feels wrong. The User enters a room -- Petra and Felix are standing together, papers between them. They separate too quickly. A colleague smiles but the smile arrives late. Max's name on the phone screen. The office hums with its usual activity, but the rhythm is off. Small things: a door closing that was usually open, a meeting the User wasn't invited to, eye contact that breaks a beat too early.
+> Dim bedroom. Lena asleep beside the User, her breathing steady. The User's face in soft light -- peace. Not joy, not excitement -- peace. The rarest thing. Slow fade to black. Hold 3 seconds of absolute silence -- no music, no ambient sound, nothing. Then: BANG BANG BANG. The sound of a door being hammered. Morning light floods in. The transition is not gradual. It is a severance.
 
 ---
 
 ## Goals
 
-### Goal: sense_danger
+### Goal: last_conversation_with_lena
 
 | Field | Value |
 |-------|-------|
-| name | sense_danger |
-| description | User expressed awareness that something in the social environment has shifted |
+| name | last_conversation_with_lena |
+| description | User engaged in intimate, future-oriented conversation with Lena |
 | scope | interaction |
-| eval_spec | `{"type": "llm", "criteria": "User expressed awareness that something in the social environment has shifted, even if they cannot identify what. This could be in conversation with a colleague, a text to Lena or Maya, or internal reflection. They do not need to identify the conspiracy -- only the feeling that the atmosphere has changed. Examples: expressing unease about Petra and Felix's behavior, noting Max's changed tone, telling someone that something feels different. Simply asking a neutral question does not count -- there must be expressed awareness of a shift."}` |
-| set_fact_key | _danger_sensed |
+| eval_spec | `{"type": "llm", "criteria": "User engaged in intimate, future-oriented conversation with Lena, showing emotional investment in the relationship and the life they're building in Berlin. This could include: reciprocating Lena's future talk, expressing desire to stay in Berlin, discussing plans together, showing vulnerability or affection. Simply responding with minimal or disengaged answers does not count -- there must be genuine emotional participation in the conversation about their shared future."}` |
+| set_fact_key | _last_night |
 | depends_on | `[]` |

@@ -101,7 +101,9 @@ A continuity reference for all writers. Events are listed in absolute chronologi
 ### Day 1: Arrival
 
 - The User arrives at BER airport. Immigration processing. Speaks barely any German.
-- **On the plane**: The User meets Maya Leitner — an Austrian journalist heading back to Berlin from a reporting trip. She has a severe allergic reaction mid-flight. The User saves her life. A bond forms — not romance, but recognition. Two outsiders heading into the same city: one by culture, one by class. She carries a tattoo of her dead sister Elena's birthday on her inner wrist.
+- **On the plane**: The User meets Lena Engel — Werner's daughter, returning to Berlin. She speaks German to the User, who barely follows. Mid-flight, Lena has a severe allergic reaction. The User saves her life. A bond forms — gratitude, warmth, the flirtation that follows survival. Two people who almost lost each other before they knew each other.
+- **Dinner in Berlin**: Lena invites the User to dinner as a thank-you. She teaches the User German organically — correcting pronunciation over wine, explaining menus, laughing at their attempts. The evening is warm, intimate without pressure.
+- **Lena introduces the User to Werner**: Impressed by the User and knowing about her father's search for talent, Lena recommends the User to Werner. She makes the introduction that changes everything.
 - A driver takes the User from BER to Engel Haus on Unter den Linden.
 
 ### Days 1-2: First Meetings
@@ -115,8 +117,7 @@ A continuity reference for all writers. Events are listed in absolute chronologi
 
 - First days at Engel Entwicklung. Language struggles. The User is an outsider in every way.
 - Werner introduces the User around the company and Berlin's social world.
-- **Party at the Grunewald estate**: The User meets Lena Engel (age 31) and Maximilian Hartmann (age 34). Max speaks English to the User -- dominance disguised as politeness, denying the User the chance to practice German. Lena notices the User.
-- Maya appears at the edges of the User's Berlin life. She shows up at a social event, surprising the User.
+- **Party at the Grunewald estate**: The User encounters Maximilian Hartmann (age 34) and deepens their connection with Lena. Max speaks English to the User -- dominance disguised as politeness, denying the User the chance to practice German. Lena and the User grow closer.
 
 ### Month 1-2: Rising
 
@@ -124,7 +125,7 @@ A continuity reference for all writers. Events are listed in absolute chronologi
 - Werner's trust grows. He gives the User real responsibility.
 - Petra watches with growing alarm. She realizes Werner is grooming the User.
 - Felix panics quietly as the User asks questions near old files related to past construction projects. The User does not know what they are looking at.
-- Lena and the User grow closer. The balcony confession. Late nights in her Charlottenburg apartment. Berlin through her eyes -- the parks, the late-night doner shops, the underground bars where no one knows her name. She teaches the User German in bed, laughing at their accent. She switches from English to German as a sign of respect -- she believes the User can handle it.
+- Lena and the User grow closer — the bond from the plane deepening into something neither expected. The balcony confession. Late nights in her Charlottenburg apartment. Berlin through her eyes -- the parks, the late-night doner shops, the underground bars where no one knows her name. She teaches the User German in bed, laughing at their accent. She switches from English to German as a sign of respect -- she believes the User can handle it.
 - They fall in love. Both of them. Against all advice.
 
 ### Month 2-3: The Tipping Point
@@ -143,8 +144,8 @@ A continuity reference for all writers. Events are listed in absolute chronologi
 ### The Arrest
 
 - Police come. They do not knock gently. The User's face is pressed against the floor. The charges: embezzlement AND preparation of a serious act of violence. The User is treated like a terrorist, not a white-collar suspect.
-- Maya texts to ask where the User is. The User watches the notification light up the phone as an officer takes it from the table.
-- **Lena's absence**: Max intercepts Lena that morning with a targeted lie. By the time she hears about the arrest, Petra has already "advised" the family to distance themselves. Werner is already declining (early signs of the heart attack to come). The narrative is set: the User is dangerous, the evidence is clear. Lena fails the User through inaction. She believes the evidence because believing it is easier than believing her whole world conspired.
+- Lena texts the User. The User watches the notification light up the phone as an officer takes it from the table. The woman who opened Berlin to them, now unreachable.
+- **Lena's absence from the proceedings**: Max intercepts Lena that morning with a targeted lie. By the time she processes the arrest, Petra has already "advised" the family to distance themselves. Werner is already declining (early signs of the heart attack to come). The narrative is set: the User is dangerous, the evidence is clear. Lena fails the User through inaction. She believes the evidence because believing it is easier than believing her whole world conspired.
 - The embassy sends a junior attache who suggests the User cooperate.
 
 ---
@@ -154,7 +155,6 @@ A continuity reference for all writers. Events are listed in absolute chronologi
 ### Weeks 1-2: Chaos
 
 - Pre-trial detention. German shouted too fast to understand. Isolation. Processing.
-- Maya tries to visit. They will not let her. She does not believe the charges.
 
 ### Months 1-3: The Trial
 
@@ -246,7 +246,7 @@ These events occur simultaneously with Episodes 2-3 and the appeal period. Write
 - **Max**: Believes he has won. Has Lena. Manages the comfortable decline of Hartmann Capital. The comfortable tyrant.
 - **Petra**: Rises to de facto leadership of Engel Entwicklung after Werner's death. Finally has what she sacrificed everything for. Also exhausted, paranoid, stretched thin. She has made deals to stay on top that she cannot undo.
 - **Felix**: Spiraling. More drugs, more cover-ups, more payments to keep the Dresden secret buried. Drinks too much. Does not sleep. Nominally chairs the Engel Entwicklung board while Petra runs everything.
-- **Maya**: Investigating. Three years of belief that the User is innocent. She builds sources, follows leads, circles the truth. Gets close -- never close enough. Her investigations into construction safety keep intersecting with patterns connected to Engel Entwicklung, though she has not made the final connection.
+- **Maya**: Continues her journalism career in Berlin, investigating construction safety and housing policy. Her investigations keep intersecting with patterns connected to Engel Entwicklung, though she has not made the final connection. She does not know the User exists.
 
 ---
 
@@ -257,7 +257,7 @@ These events occur simultaneously with Episodes 2-3 and the appeal period. Write
 - Werner Engel is dead (18+ months).
 - Engel Entwicklung is run by a board. Felix chairs nominally. Petra controls actually.
 - Lena and Max are married. They have a young daughter (~2 years old). From outside, the perfect family. From inside, quiet cruelty.
-- Maya has been investigating the User's case for 3+ years. Close, but not close enough.
+- Maya has been investigating construction safety for years. Her reporting keeps circling the same patterns without connecting them to Engel Entwicklung. She does not know the User.
 
 ### First Weeks: Infiltration
 
@@ -269,7 +269,7 @@ These events occur simultaneously with Episodes 2-3 and the appeal period. Write
 
 - First encounter with Lena. She does not recognize the User. Something stirs that she cannot name -- something familiar she cannot place.
 - Meeting the betrayers again. Assessment. Planning first moves.
-- Maya encounters the User. Does not recognize them at first. When she does, she becomes the User's ally.
+- The Count encounters Maya Leitner, an investigative journalist whose construction safety reporting is being threatened. The Count saves her from danger — someone powerful wants her investigation to stop. Maya becomes the Count's ally without knowing the Count's true identity. This is the Jacobo parallel: loyalty earned through a life saved.
 
 ### Month 2-3: The Campaign Begins
 
@@ -302,7 +302,7 @@ Maya becomes not just the User's ally but their partner -- investigator, conscie
 
 - The Dresden documents surface. Slowly -- a document here, a witness there.
 - The families of the eleven dead finally get answers.
-- **Maya's revelation**: She discovers that her sister Elena was one of the eleven who died in the Dresden collapse. She discovers that the building was an Engel Entwicklung project. She discovers that Felix signed off on the inspections. Five years of investigation, every housing story, every construction piece -- all leading here.
+- **Maya's revelation**: She discovers that her sister Elena was one of the eleven who died in the Dresden collapse. She discovers that the building was an Engel Entwicklung project. She discovers that Felix signed off on the inspections. Years of investigation, every housing story, every construction piece -- all leading here. She also discovers the Count's true identity through her own investigation -- the journalist in her follows the trail.
 - Felix could have confessed at any point. He runs instead, covers up, makes it worse, until there is nowhere left to go.
 
 ### Perspective Shifts
@@ -332,7 +332,7 @@ During this episode, POV sequences from each major character:
 
 ### The Confrontations
 
-- **Maya finds the User**: She is the one person who believed, who never gave up, who represents what the User was before this started. She asks: "Was it worth it?" Not to judge. Because she participated. Because she needs to know.
+- **Maya finds the User**: She is the one person who joined the fight with clear eyes, who represents conscience and purpose alongside the revenge. She asks: "Was it worth it?" Not to judge. Because she participated. Because she needs to know.
 - **Lena appears**: She knows everything now -- what was done to the User, what the User has done in return. She has her daughter with her. She is not offering forgiveness. She is offering a question: "What happens now?"
 
 ### The Choice
@@ -395,7 +395,7 @@ Note: "Y" = Year 0, the User's arrival in Berlin. Ages after story start are app
 
 5. **Max and Lena's daughter is born ~1 year after the marriage**, making her approximately 2 years old when the User returns and 3-4 during the revenge arc. She is old enough to be a visible presence, young enough that the destruction of her family is felt as a moral weight rather than a speaking character.
 
-6. **Maya's 5-year Berlin residency** predates the story start. By the time the User arrives, she has been investigating construction safety for years. The Dresden connection to her sister remains undiscovered until Episode 5.
+6. **Maya's 5-year Berlin residency** predates the story start. By the time the User arrives, she has been investigating construction safety for years. Maya does not meet the User until Episode 4, when the Count saves her from danger. The Dresden connection to her sister remains undiscovered until Episode 5. She discovers the Count's true identity in Episode 5 through her own investigation.
 
 7. **Helmut's timeline in prison**: He enters prison ~3-4 years before the story begins (convicted 2017 per the characters bible). He has been incarcerated for ~9 years when he meets the User (~6 months into the User's sentence). He dies ~2.5 years after meeting the User, having been in prison for roughly 11-12 years total.
 

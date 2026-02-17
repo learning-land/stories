@@ -15,11 +15,11 @@ The fifteen beats mapped across all six episodes. Each beat lands in a specific 
 |------|---------|----------------|----------------|
 | **Opening Image** | Ep 1 | The User as they are: alone, stalled, watching potential rot. Then the email. Then the plane. A person with nothing, heading toward everything. | Airport arrival at BER. Immigration officer speaks too fast. The User stumbles through German, clutching Werner's printed email. Berlin through a taxi window -- enormous, indifferent, full of possibility. |
 | **Theme Stated** | Ep 1 | "In Berlin, what you don't understand can destroy you." The series thesis, delivered before the User can appreciate it. | Werner's office, first meeting. Werner says something to the effect of: "German is not just a language. It is a system. And systems reward those who understand them -- and punish those who do not." It sounds like a lesson about the company. It is a prophecy. |
-| **Set-Up** | Ep 1 | The User's world established: Werner's trust, the Engel orbit, the rising. Meet every major player, establish every fault line. The User climbs. The language improves. Love blooms. | First 6-8 levels of Episode 1. Office introductions (Petra's cold assessment, Felix's nervous energy). The Grunewald party (Max speaking English as dominance). Lena on the balcony. Maya at the edges. Werner switching from Sie to du. |
-| **Catalyst** | Ep 1 | The arrest. A single morning that annihilates everything the Set-Up built. The User is face-down on the floor. German shouted too fast. Maya's text lighting up the confiscated phone. | Final level of Episode 1. Police breach the apartment. Charges: embezzlement and preparation of a serious act of violence. The User is not a white-collar suspect. They are treated as a threat. |
+| **Set-Up** | Ep 1 | The User's world established: Werner's trust, the Engel orbit, the rising. Meet every major player, establish every fault line. The User climbs. The language improves. Love blooms. | First 6-8 levels of Episode 1. The plane — Lena's allergic reaction, the User saves her life (Level 1). Dinner in Berlin with Lena (Level 2). Lena introduces the User to Werner (Level 3). Office introductions (Petra's cold assessment, Felix's nervous energy). The Grunewald party (Max speaking English as dominance). Lena on the balcony. Werner switching from Sie to du. |
+| **Catalyst** | Ep 1 | The arrest. A single morning that annihilates everything the Set-Up built. The User is face-down on the floor. German shouted too fast. Lena's text lighting up the confiscated phone. | Final level of Episode 1. Police breach the apartment. Charges: embezzlement and preparation of a serious act of violence. The User is not a white-collar suspect. They are treated as a threat. |
 | **Debate** | Ep 2 | Prison. Should the User give up? Is there any point in fighting? The trial is in German they cannot follow. The conviction lands. Twelve years. The embassy sends a junior attache. No one comes. | First half of Episode 2. Pre-trial detention, the incomprehensible trial, the sentencing, the transfer east. The gray hallway with no doors. The User descending into numbness. |
 | **Break Into Two** | Ep 2 | Helmut's voice through the wall. The offer: "I will teach you everything I know, if you are willing to become someone new." The User commits. The old life is dead. Something begins. | Final levels of Episode 2. Six months into the sentence, a new prisoner in the next cell. First contact through concrete. The agreement. The User crosses the threshold from victim to student. |
-| **B Story** | Ep 2-5 | Maya. Loyalty, belief, the ally thread -- but also moral agency. She texts the morning of the arrest. She tries to visit. She spends three years investigating. She is the person who never stopped believing. But she is not the User's instrument. When the User deploys Elena's death without asking, Maya acts alone -- publishing the Dresden article on her own timeline, forcing the User to adapt, and establishing herself as a co-equal with her own red lines. | Referenced in Ep 2 (the text, the failed visit). Dormant in Ep 3. Reactivated in Ep 4 (the reunion -- fury first, then loyalty, then alliance). Peaks in Ep 5 (the Dresden revelation, the confrontation, Maya's independent publication that damages the User's campaign and forces the alliance to reform on equal terms). |
+| **B Story** | Ep 1-6 | Two B Stories, sequential. **Lena** is the love thread: met on the plane (Ep 1, Level 1), the User saves her life, dinner in Berlin, introduction to Werner, falling in love, losing each other to the arrest. Lena's thread runs through every episode — love, loss, hollow marriage, recognition, confrontation, the offer. **Maya** is the Jacobo ally thread, entering in Episode 4: the Count encounters a journalist whose investigation is being threatened, saves her life, forms a strategic alliance. Maya brings moral agency — she is not the User's instrument. When the User deploys Elena's death without asking, Maya acts alone, publishing the Dresden article on her own timeline, forcing the User to adapt, and establishing herself as a co-equal with her own red lines. | Lena: Ep 1 (the plane, dinner, love), Ep 2 (the absence that haunts), Ep 3 (off-screen: marriage, daughter), Ep 4 (something stirs), Ep 5 (confrontation), Ep 6 (the offer). Maya: Absent Ep 1-3. Enters Ep 4 (the Count saves her, alliance forms). Peaks in Ep 5 (Dresden revelation, discovers the Count's identity through investigation, independent publication). Ep 6 ("Was it worth it?"). |
 | **Fun and Games** | Ep 3-4 | The promise of the premise: transformation and return. Helmut's education -- the User becoming someone extraordinary. The Hamburg warehouse. The new identity. Then Berlin again: the thrill of walking among enemies who do not know you. Perfect German deployed like a blade. The first invisible moves against the betrayers. The revenge feels GOOD. This is essential. The first moves against Max -- watching his deals fail, seeing his confidence crack -- should be genuinely satisfying. The player should enjoy it. The story WANTS you to enjoy it. Because the enjoyment is what makes the later reckoning devastating. If the revenge never feels good, the moral crisis is academic. | Ep 3's education montage through Ep 4's infiltration. The warehouse scene (wealth made real). The return to Berlin under a new name. The first encounter with Lena (she feels something she cannot name). The first deal that poisons Max's portfolio. The first "opportunity" fed to Petra. The audience gets what they came for: the Count in action. |
 | **Midpoint** | Ep 4 | False victory. The campaign is working. Max's deals are failing. Petra is overextending. Felix's documents are surfacing. The User feels powerful, in control, righteous. But: Lena sees the "new" User at an event and something familiar unsettles her. The first hint that revenge has a blast radius. DANGER: Petra has hired a private intelligence firm. One of their investigators, reviewing the Count's background, finds an inconsistency -- a gap in the Count's history that doesn't add up. The investigator arranges a meeting. The User must improvise. The plan, which felt like a perfect machine, suddenly has a gear loose. Meanwhile: Felix, cornered and paranoid, does something genuinely dangerous -- he tries to have someone killed. Not the User (he doesn't know about the Count yet) but a former contractor who's been making noise about Dresden. The hit is amateur, sloppy, and Felix's hands shake so badly he has to pay someone else to make the call. This raises the physical stakes and shows that Felix's cowardice, under enough pressure, becomes lethal. | Late Episode 4. The User surveys the board and believes they are winning. But a scene with Lena's daughter -- innocent, unaware, the collateral damage that has not yet landed -- plants a seed. The false victory tastes clean. It will not last. |
 | **Bad Guys Close In** | Ep 5 | The betrayers fight back, each in character. Petra, sensing invisible forces, tightens her grip and makes desperate alliances. Max, his world cracking, lashes out at Lena and deploys lawyers. Felix runs -- more drugs, more payments, more cover-ups that make it worse. And the User's own campaign generates consequences they did not anticipate. THE INDEFENSIBLE CHOICE: The User has information that Petra's collapse will destroy the livelihoods of 400+ employees. Maya tells them. She has a name -- Thomas Kellner, a project manager with twenty-two years at the company, a daughter in university, a wife who just finished chemotherapy. Maya shows the User his face. The User can slow the campaign -- give Petra's people time to find other jobs, restructure, land somewhere. Instead, the User accelerates. Not out of momentum, not out of habit. The User looks at Thomas Kellner's photograph and makes a calculation: Petra destroyed twelve years of their life. Thomas Kellner is a stranger. Petra is not. The User chooses. They know the name, the face, the situation -- and they decide that Petra's destruction matters more than a stranger's livelihood. The User makes a choice they can never take back. It should be quiet, specific, and horrifying. MAYA'S GRIEF DEPLOYED: The User uses Maya's grief about Elena to accelerate the Felix campaign. Not cruelly -- the User genuinely believes Maya deserves justice. But the timing of the Dresden document releases is calibrated to maximize Felix's destruction, not to serve Maya's healing. The User doesn't ask Maya how she wants to handle her own sister's death. They deploy it. Maya notices. She doesn't say anything yet. But something shifts. | First half of Episode 5. Petra doubles down on deals the User has poisoned, accelerating her own destruction but taking employees with her. Max's cruelty toward Lena escalates as he loses control. Felix's paranoia metastasizes into public behavior that draws attention. The machinery is in motion and cannot be stopped -- even by the User. |
@@ -75,7 +75,7 @@ The revenge is complete. Every betrayer is destroyed by the thing they wanted mo
 2. **Need:** To become someone. To stop watching potential rot.
 3. **Go:** Berlin. BER airport. Immigration in a language you barely speak.
 4. **Search:** Navigating Engel Entwicklung. Learning names, learning customs, learning to exist in German. Rising.
-5. **Find:** Werner's trust (the Sie-to-du shift). Lena's love (the balcony confession). Belonging.
+5. **Find:** Lena on the plane — the first connection (Level 1). Werner's trust (the Sie-to-du shift). Lena's love (the balcony confession). Belonging.
 6. **Take:** The conspiracy forms. The evidence is built. The arrest.
 7. **Return:** There is no return in Episode 1. The cycle breaks. The "return" is to a prison cell -- the familiar made nightmarish.
 8. **Changed:** The hopeful outsider is dead. What replaces them has not yet formed.
@@ -86,26 +86,26 @@ The revenge is complete. Every betrayer is destroyed by the thing they wanted mo
 - *Werner's office:* The first meeting. The User is assessed and accepted. The world opens.
 - *The Grunewald party:* Max speaks English. Lena watches. Felix laughs too hard. The cast assembles. Fault lines are visible to anyone who knows how to look.
 - *The balcony confession:* Lena and the User cross from professional proximity to emotional truth. After this, the User has something to lose.
-- *The arrest:* Police breach the apartment. Face pressed to the floor. Maya's text glowing on the confiscated phone. The world ends.
+- *The arrest:* Police breach the apartment. Face pressed to the floor. Lena's text glowing on the confiscated phone. The world ends.
 
 **Character Arc Tracking:**
 - *User:* Hopeful stranger --> rising insider --> lover --> destroyed innocent.
-- *Lena:* Guarded daughter --> slowly opening --> in love --> abandoned (she believes).
+- *Lena:* Stranger on the plane --> life saved by the User --> dinner, flirtation, introduction to Werner --> guarded daughter slowly opening --> in love --> abandoned (she believes).
 - *Max:* Charming host --> jealous observer --> active conspirator.
 - *Petra:* Professional assessor --> threatened strategist --> frame-up architect.
 - *Felix:* Nervous presence --> paranoid liability --> conspiracy participant.
-- *Maya:* Stranger on a plane --> emerging friend --> the text that goes unanswered.
 - *Werner:* Patron and judge --> surrogate father --> absent when it matters (declining health).
 
 **Episode Hook (stacked at ending):**
 - *Reversal:* Everything the User built -- trust, love, career, identity -- is revealed as destroyable in minutes. The world they believed in was a trap.
 - *Question:* Who did this? The User knows they are framed but not by whom.
-- *Emotional:* Where is Lena? Why did she not come?
+- *Emotional:* Where is Lena? Why did she not come? Lena's text glowing on the confiscated phone — the woman who saved you and whom you saved, now unreachable.
 - *Decision:* The User is now a prisoner. No choices left. The loss of agency IS the hook.
 
 **Narrow Banks:**
-- The User arrives in Berlin and enters the Engel world.
-- The User meets all major characters (Werner, Lena, Max, Petra, Felix, Maya).
+- The User meets Lena on the plane, saves her life (Level 1).
+- Dinner with Lena in Berlin (Level 2). Lena introduces User to Werner (Level 3).
+- The User enters the Engel world and meets the remaining major characters (Werner, Max, Petra, Felix).
 - The User and Lena fall in love.
 - The conspiracy forms and executes.
 - The arrest happens.
@@ -113,8 +113,7 @@ The revenge is complete. Every betrayer is destroyed by the thing they wanted mo
 
 **Wide River Moments:**
 - How the User responds to Max's English dominance (deference, pushback, humor).
-- The emotional texture of the Lena relationship (shy, bold, hesitant, passionate).
-- Whether the User confides in Maya or keeps her at arm's length.
+- How the User's relationship with Lena deepens across the early levels — from the plane through the balcony (shy, bold, hesitant, passionate).
 - How the User handles Felix's nervous energy (suspicious, sympathetic, oblivious).
 - Whether the User notices specific warning signs about the conspiracy (Felix's too-many questions, Petra's late-night office light) and what they do about it -- dismiss, investigate, or confide in someone.
 - The User's emotional register during the arrest (rage, dignity, shock, silence).
@@ -123,7 +122,7 @@ The revenge is complete. Every betrayer is destroyed by the thing they wanted mo
 - Dominated by *turn_based* interactions (the User is learning; time to think, compose, submit).
 - *Environmental* moments for Berlin exploration (walking the streets, navigating transit, ordering food).
 - *Cinematic* sequences for key dramatic beats (the arrest, the balcony scene).
-- No sustained *realtime* -- one brief burst in Level 2 (the flight emergency, 20 seconds) as a taste of what's to come. Otherwise, the User's German is too new.
+- No sustained *realtime* -- one brief burst in Level 1 (Lena's allergic reaction on the plane, 20 seconds) as a taste of what's to come. Otherwise, the User's German is too new.
 
 **Key Language Domains:**
 - Survival German: airport, transit, ordering, introductions.
@@ -163,7 +162,7 @@ The revenge is complete. Every betrayer is destroyed by the thing they wanted mo
 - *User:* Destroyed innocent --> despairing prisoner --> nascent student.
 - *Helmut:* Absent --> voice through the wall --> mentor. His presence transforms the episode's trajectory.
 - *Lena:* Off-screen. Max intercepts her the morning of the arrest. She fails the User through inaction. (This will be explored in Ep 5 POV.)
-- *Maya:* Tries to visit, is turned away. Begins her three-year investigation. Referenced but not seen.
+- *Maya:* Off-screen. Continues her journalism career in Berlin, investigating construction safety. Does not know the User.
 - *Werner:* Declining health. Does not visit. The absence stings more than any presence could.
 - *Max/Petra/Felix:* Invisible. Living their post-conspiracy lives. The User does not yet know who betrayed them.
 
@@ -232,7 +231,7 @@ The revenge is complete. Every betrayer is destroyed by the thing they wanted mo
 - *Max (off-screen):* Marries Lena. Believes he has won.
 - *Petra (off-screen):* Rises to de facto CEO after Werner's death. Finally has what she bled for.
 - *Felix (off-screen):* Spiraling. More drugs, more cover-ups. The secret metastasizes.
-- *Maya (off-screen):* Three years of investigation. Close, never close enough.
+- *Maya (off-screen):* Continues investigating construction safety. Her reporting keeps circling the same patterns, the same companies. She does not yet know the User exists.
 
 **Episode Hook (stacked at ending):**
 - *Revelation:* The User is wealthy beyond measure. The warehouse contains a new life.
@@ -281,7 +280,7 @@ The revenge is complete. Every betrayer is destroyed by the thing they wanted mo
 1. **You:** The Count. New name, new bearing, new life. Berlin again, but as a stranger to your own history.
 2. **Need:** To infiltrate the world that expelled you. To position the pieces for destruction.
 3. **Go:** Back into high society. Events, introductions, the invisible choreography of Berlin's elite.
-4. **Search:** Finding the angles. Testing the betrayers. Locating weaknesses. Reuniting with Maya.
+4. **Search:** Finding the angles. Testing the betrayers. Locating weaknesses. Encountering Maya, saving her from danger, forming alliance.
 5. **Find:** The first victories. Max's deals start failing. Petra takes the bait. Felix's old documents resurface. The machinery is working.
 6. **Take:** The cost appears. Lena sees the "new" User at an event and something familiar unsettles her. The revenge is not surgical -- it has a blast radius.
 7. **Return:** The User is already "returned" to Berlin. The circle's return here is internal: standing in the Engel world again, surrounded by the people who destroyed you, wearing a face they do not recognize. The familiar made alien.
@@ -291,7 +290,7 @@ The revenge is complete. Every betrayer is destroyed by the thing they wanted mo
 
 **Key Turning Points:**
 - *The return to Berlin:* Walking the same streets, speaking flawless German, unrecognized. The dissonance between memory and present. The city has not changed. The User has.
-- *The reunion with Maya:* She does not recognize the User at first. When she does, the scene should be electric -- years of belief, years of investigation, and now the person she never stopped fighting for is standing in front of her wearing a different face.
+- *The Count encounters Maya:* A journalist investigating construction safety whose work is being threatened. The Count saves her from danger — someone powerful wants her reporting to stop. This is the Jacobo parallel: loyalty earned through a life saved. Maya does not know the Count's true identity. She becomes the Count's ally because the Count did the one thing no one else in this world would — acted on her behalf without an angle.
 - *First encounter with Lena:* She does not know who the User is. But something stirs. A gesture, a way of holding a glass, a cadence in the voice. She cannot place it. The User watches her feel it and cannot decide if this is triumph or grief.
 - *The first moves:* Max's portfolio starts bleeding. Petra receives an acquisition opportunity she cannot resist. Felix's old files begin appearing where they should not. The game is on.
 - *The near-exposure:* Petra's investigator finds the gap in the Count's history. A meeting is arranged. The User must improvise under pressure -- the first time the plan genuinely wobbles. The German that saves them is the German Helmut taught: the subjunctive, the careful deflection, the art of answering a question with a question.
@@ -303,7 +302,7 @@ The revenge is complete. Every betrayer is destroyed by the thing they wanted mo
 - *Max:* Comfortable tyrant --> first cracks (deals failing, whispers he cannot trace) --> paranoia begins.
 - *Petra:* In control of the company --> fed "opportunities" she cannot resist --> does not yet suspect.
 - *Felix:* Spiraling quietly --> old documents surfacing --> the old fear returns, sharper than ever.
-- *Maya:* Three years of investigation --> reunited with the User --> becomes the ally, the investigator, the right hand.
+- *Maya:* Unknown journalist --> the Count saves her from danger (someone threatening her investigation) --> becomes the ally, the investigator, the right hand. Does not know the Count's true identity.
 
 **Episode Hook (stacked at ending):**
 - *Reversal:* The User's campaign is working -- but the first collateral damage is visible. This is not the clean operation the User planned.
@@ -315,13 +314,13 @@ The revenge is complete. Every betrayer is destroyed by the thing they wanted mo
 - The User enters Berlin under the new identity.
 - The User encounters all three betrayers without being recognized.
 - The User encounters Lena.
-- The User reunites with Maya.
+- The Count encounters Maya, saves her from danger, forms alliance.
 - The campaign against each betrayer begins.
 - The midpoint false victory lands.
 
 **Wide River Moments:**
 - How the User handles seeing Lena again (controlled distance, emotional leakage, strategic warmth).
-- The texture of the Maya reunion (joy, guilt, strategy, genuine friendship).
+- The texture of the Maya encounter (gratitude, cautious trust, strategy, genuine connection).
 - How aggressively or subtly the User moves against each betrayer.
 - Whether the User engages with Lena's daughter or avoids her entirely.
 - Whether the User lies directly to Lena during their Episode 4 encounter or merely lets the lie of omission stand. The active lie is worse. Both are available.
@@ -373,7 +372,7 @@ The revenge is complete. Every betrayer is destroyed by the thing they wanted mo
 - *Max:* Cracking --> exposed --> abandoned by Lena --> alone. The performance of adequacy finally fails.
 - *Petra:* Doubling down --> trapped by her own ambition --> destroyed. The thing she sacrificed everything for, turned to ash by the overreach she could not resist.
 - *Felix:* Running --> caught. The Dresden truth surfaces. Not triumphant justice -- just a broken man finally cornered.
-- *Maya:* Investigator --> Elena's name on the list --> transformed by grief and rage --> partner in the revenge with her own stake.
+- *Maya:* Ally and investigator --> Elena's name on the list --> discovers the Count's true identity through investigation --> transformed by grief and rage --> partner in the revenge with her own stake and her own red lines.
 
 **Episode Hook (stacked at ending):**
 - *Revelation:* The perspective shifts reveal the full human cost. The betrayers are people, not targets.
@@ -481,11 +480,11 @@ There are no hooks. The series ends. The final scene is not a hook but a release
 | Character | Ep 1 Start --> End | Ep 2 Start --> End | Ep 3 Start --> End | Ep 4 Start --> End | Ep 5 Start --> End | Ep 6 Start --> End |
 |-----------|-------------------|-------------------|-------------------|-------------------|-------------------|-------------------|
 | **User** | Hopeful stranger --> Arrested innocent | Prisoner in shock --> Committed student | Student --> Released, wealthy, transformed | The Count arrives --> Operator, first doubt | Instrument of revenge --> Moral crisis | Hollow victor --> The choice --> whatever they chose to become |
-| **Lena** | Guarded daughter --> In love | Absent (manipulated by Max) --> Failed the User through inaction | Off-screen: grieves Werner, marries Max, has daughter --> Ghost in her own life | Encounters "new" User, something stirs --> Growing unease | Discovers truth, confronts Max, leaves him --> Confronts the User | Arrives at the estate --> Asks: "What happens now?" |
+| **Lena** | Stranger on the plane --> life saved --> dinner, introduction to Werner --> In love --> Abandoned (she believes) | Absent (manipulated by Max) --> Failed the User through inaction | Off-screen: grieves Werner, marries Max, has daughter --> Ghost in her own life | Encounters "new" User, something stirs --> Growing unease | Discovers truth, confronts Max, leaves him --> Confronts the User | Arrives at the estate --> Asks: "What happens now?" |
 | **Max** | Charming host --> Active conspirator | Victorious --> Marrying into what he wanted | Off-screen: married to Lena --> Comfortable tyrant | First cracks (deals failing) --> Paranoia | Exposed, abandoned by Lena --> Alone | Alone in the apartment --> End |
 | **Petra** | Cold professional --> Frame-up architect | Victorious --> Ascending | Off-screen: Werner dies, she rises --> De facto CEO | Fed "opportunities" --> Does not yet suspect | Trapped by ambition --> Company destroyed | Ruins --> End |
 | **Felix** | Nervous, too friendly --> Conspiracy participant | Victorious --> Spiraling | Off-screen: more drugs, more cover-ups --> Worse than ever | Old documents surfacing --> Old fear returns | Dresden exposed, Maya's sister revealed --> Cornered | Facing justice --> The running is over |
-| **Maya** | Stranger on a plane --> Emerging friend | Texts, tries to visit --> Begins investigating | Off-screen: 3 years of investigation --> Close, not close enough | Reunites with User --> Allied investigator | Elena's name on the list --> Partner with her own stake | Asks "Was it worth it?" --> The conscience |
+| **Maya** | Absent | Absent | Off-screen: continues investigating construction safety | The Count encounters Maya, saves her from danger --> Allied investigator (does not know Count's identity) | Elena's name on the list --> Discovers Count's true identity --> Publishes independently --> Partner with her own stake | Asks "Was it worth it?" --> The conscience |
 | **Werner** | Patron, assessor --> Declining health | Absent --> Dies (off-screen, Ep 3 timeline) | Dead | -- | -- | -- |
 | **Helmut** | -- | Voice through the wall --> Mentor | Full teaching arc --> Dies | Presence haunts | Presence haunts | Presence haunts |
 
@@ -496,7 +495,7 @@ There are no hooks. The series ends. The final scene is not a hook but a release
 **Episode 1 ending:**
 - *Reversal:* The life the User built is a trap that has sprung. Everything trusted was weaponized.
 - *Question:* Who did this? (The User does not know which of the people they trusted orchestrated the frame-up.)
-- *Emotional:* Where is Lena? Why did she not come? The unanswered text from Maya glowing on the confiscated phone.
+- *Emotional:* Where is Lena? Why did she not come? Her unanswered text glowing on the confiscated phone — the woman who opened Berlin to you, now unreachable.
 - *Decision (forced):* The User has no choices left. They are in custody. The loss of agency is itself the hook -- the audience needs to know what happens to someone who has had everything taken.
 
 **Episode 2 ending:**

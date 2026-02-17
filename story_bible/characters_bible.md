@@ -109,11 +109,19 @@ PETRA: Mutual respect, mutual distance. They understand each other as women navi
 
 THE USER: The first person who saw her without wanting anything from her family. Or so she believed.
 
-MAYA: Friendly acquaintance before the arrest. Lena was always kind to her at events — the Austrian journalist with the sensible shoes and the sharp questions. After — she can't look at Maya without thinking about you.
+MAYA: They first meet in Episode 4. Lena encounters Maya through the Count's orbit, recognizing her as a journalist who has covered Engel family events. After Maya's role in the reckoning becomes clear — she can't look at Maya without thinking about you.
+
+**First Appearance**
+
+Episode 1, Level 1 — the flight to Berlin. Lena is seated near the User on the plane. She speaks German to them, assuming they understand. The User barely follows. Mid-flight, Lena has a severe allergic reaction. The User saves her life — holding her hand, calling the flight attendant, staying calm when she cannot. A bond forms in the air, before Berlin even begins. Not romance yet, but recognition: gratitude, warmth, the flirtation that follows survival. Two people who almost lost each other before they knew each other.
+
+Level 2: Dinner in Berlin. Lena invites the User to dinner as a thank-you. She teaches the User German organically — correcting pronunciation over wine, explaining menus, laughing at their attempts. The evening is warm, intimate without pressure. The User begins to see Berlin through Lena's eyes.
+
+Level 3: Lena, impressed by the User and knowing about Werner's search for talent, recommends the User to her father. She makes the introduction that changes everything. The User enters the Engel world because Lena opened the door.
 
 **Arc**
 
-Episode 1: Dutiful daughter, guarded woman, opening slowly to unexpected love
+Episode 1: Met on the plane (Level 1), dinner in Berlin (Level 2), introduces User to Werner (Level 3), guarded woman opening slowly to unexpected love across the remaining levels
 Episode 2: Abandoned (she thinks)—you're arrested, evidence is overwhelming, she doesn't visit (why? we'll explore this)
 Episode 3: (seen in fragments) Marries Max, has a daughter, becomes a ghost in her own life
 Episode 4: Encounters the returned-you without recognition; something stirs that she doesn't understand
@@ -158,7 +166,7 @@ Episode 5 should include a sequence from Lena's POV. We experience:
 
 **Key Scenes**
 
-Episode 1: First meeting on the balcony at the Grunewald party. Showing the User around Berlin. The Sie-to-du shift in the basement bar.
+Episode 1: The plane — allergic reaction, the User saves her life (Level 1). Dinner in Berlin — teaching the User German over wine (Level 2). Recommending the User to Werner (Level 3). The balcony confession at the Grunewald party. Showing the User around Berlin. The Sie-to-du shift in the basement bar.
 Episode 2: The morning of the arrest (from her perspective later). The trial she doesn't attend. The wedding announcement.
 Episode 3: Glimpsed only—wedding, birth of daughter, Werner's funeral.
 Episode 4: First encounter with the "new" you. Something familiar she can't place.
@@ -500,6 +508,7 @@ Nationality: Austrian
 Hometown: Leoben, Styria (Steiermark) — a small industrial town in the Austrian Alps
 Occupation: Investigative journalist, specializing in construction safety and housing policy
 Location: Berlin (Kreuzberg apartment, small but filled with life)
+First Appearance: Episode 4, Level 5 — "The Journalist"
 
 **Physical Description**
 
@@ -523,7 +532,7 @@ Maya's outsider status is central to her function in the story. She's not foreig
 
 This gives her two things the User needs: perspective and incorruptibility. Maya can't be bought because she's never wanted what these people have. She can't be intimidated because she's already lost the worst thing she could lose. And she can see the Engel world clearly precisely because she's not part of it — the same way the User sees it as an outsider by culture, Maya sees it as an outsider by class.
 
-They recognize each other immediately on the plane. Two people who don't quite belong, heading into a world that wasn't built for them.
+They recognize each other when the Count saves her life in Episode 4. Two people who don't quite belong, fighting against a world that wasn't built for them.
 
 **Psychology**
 
@@ -531,11 +540,9 @@ Maya is warmth and fire. She feels things fully — joy, grief, rage, love. She 
 
 Her loyalty, once earned, is absolute. She doesn't trust easily — journalism has shown her too many liars — but when she decides someone is good, she defends them completely. This is her father in her: Johann Leitner never had many friends, but the ones he had, he'd walk through fire for.
 
-When she meets you on the plane and you save her life, something happens. Not romance (not yet, maybe not ever), but recognition. You acted when you could have frozen. You helped when you could have looked away. That means something to her — especially because in her experience, the people with the least are the ones who give the most.
+When the Count saves her life in Episode 4 — pulling her from danger when someone threatens her investigation into construction safety — something happens. Not romance (not yet, maybe not ever), but recognition. The Count acted when they could have walked away. They helped when the powerful people around them looked the other way. That means something to Maya — especially because in her experience, the people with the least to gain are the ones who give the most.
 
-When you're arrested and everyone else believes you're guilty, she doesn't. She can't explain why — the evidence is overwhelming — but she knows in her bones that the person who held her hand through an allergic reaction at 30,000 feet isn't capable of what they're saying you did.
-
-She spends three years trying to prove it.
+Maya doesn't know the Count's true identity. She doesn't know this is the same person the Engel world convicted and buried. She won't discover that until Episode 5, when her investigative instincts lead her to the truth — and the discovery reframes everything she thought she knew about her mysterious benefactor.
 
 **Speech Patterns**
 
@@ -543,15 +550,15 @@ German: Native speaker with a Styrian accent that she does not hide. Soft vowels
 
 She speaks directly, without the formal distance many Berliners maintain. She uses du quickly — earlier than most Germans would consider appropriate. This is partly Austrian warmth and partly class: in Leoben, nobody says Sie to the neighbors.
 
-English: Functional but accented. She can manage it but prefers German. When she meets the User on the plane and realizes they're American with almost no German, she switches to English with an Austrian accent that's warm and slightly clumsy. As the User's German improves, she switches back — and stays there.
+English: Functional but accented. She can manage it but prefers German. When she first encounters the Count in Episode 4, the Count's German is already flawless — so their conversations happen in German from the start. Maya's Austrian inflections are a warmth the Count hasn't heard in years.
 
 Her speech is warm, rapid, full of questions. She interviews everyone, even in casual conversation. She notices details, follows up, remembers what you said three weeks ago.
 
 **Relationships**
 
-THE USER: First a stranger, then a friend, then a believer, then an ally. The relationship evolves across the series. Whether it becomes romantic depends on the user's choices and the state of the Lena relationship by the end. What bonds them is mutual outsider status — she doesn't fit the Engel world by class, the User doesn't fit it by culture. Together they see things the insiders miss.
+THE USER: First a stranger saved from danger, then a cautious ally, then a true partner. Maya meets the Count in Episode 4 without knowing who they really are. The relationship evolves across Episodes 4-6. Whether it becomes romantic depends on the user's choices and the state of the Lena relationship by the end. What bonds them is mutual outsider status — she doesn't fit the Engel world by class, the User doesn't fit it by culture. Together they see things the insiders miss. The Count saving Maya's life is the second "save a life" moment in the series — Lena for love, Maya for purpose.
 
-LENA: Knew each other slightly before — Maya's journalism brought her to Engel family events. Lena was kind to her (Lena is kind to everyone), but they weren't friends. Maya noticed that Lena was the only Engel who talked to her like a person rather than a function. After the arrest, the relationship strains; Maya's investigation makes her inconvenient.
+LENA: Knew each other slightly before — Maya's journalism brought her to Engel family events. Lena was kind to her (Lena is kind to everyone), but they weren't friends. Maya noticed that Lena was the only Engel who talked to her like a person rather than a function.
 
 WERNER: Interviewed him once for a piece on Berlin development. Found him impressive and troubling. He reminded her of the foremen her father talked about — builders who understood what things cost, including the human cost. She didn't trust the empire. She respected the man.
 
@@ -563,11 +570,13 @@ PETRA: Professional respect. Petra came from nothing too, though she'd never adm
 
 **Arc**
 
-Episode 1: The plane. Saving her life. Friendship begins. She appears at the Engel party — the User is surprised to see her there. She explains: she covers real estate development, the Engel family is a major story.
-Episode 2: The arrest. She texts you that morning. She tries to visit; they won't let her. She doesn't believe the charges.
-Episode 3: The investigation. Three years of her life, off-screen but referenced. Getting close, never quite close enough. Her journalism background makes her methodical; her grief makes her relentless.
-Episode 4: The reunion. She doesn't recognize you at first. When she does, she becomes your ally.
-Episode 5: The Dresden revelation. Her sister. Felix. Everything connects. Now it's personal.
+Unknown journalist --> Saved by the Count --> Strategic ally --> Independent agent (publishes independently in Episode 5)
+
+Episode 1: Absent. Maya is in Berlin, investigating construction safety, but her path does not cross the User's.
+Episode 2: Absent. She does not know the User exists.
+Episode 3: Off-screen. Her investigations into construction safety continue, circling the same patterns without connecting them to Engel Entwicklung.
+Episode 4: "The Journalist" (Level 5). The Count encounters Maya during the infiltration of Berlin's elite. Someone is threatening her investigation — powerful people who want her construction safety reporting to stop. The Count saves her from danger. This is the Jacobo parallel: loyalty earned through a life saved. Maya becomes the Count's ally — an investigator, a conscience, a witness. She does not know the Count's true identity.
+Episode 5: The Dresden revelation. Maya discovers her sister Elena was among the eleven dead. Felix. Everything connects. Now it's personal. She also discovers the Count's true identity through her own investigation — the journalist in her follows the trail. Maya acts independently: she publishes the first Dresden article on her own timeline, before the Count's plan calls for it. She is no longer the Count's instrument — she is a co-equal with her own agenda and her own red lines.
 Episode 6: The question. "War es das wert?" (Was it worth it?)
 
 **Maya Acts Alone (Episode 5)**
@@ -576,7 +585,7 @@ After the User deploys Elena's death as a weapon without asking Maya, Maya doesn
 
 **The Jacopo Function**
 
-Maya is Jacopo — the loyal friend, the right hand, the one person who believed when everyone else turned away. Her loyalty is earned by the life-saving on the plane. It's deepened by her three years of believing in you. It's forged into something unbreakable when she discovers that your enemy killed her sister.
+Maya is Jacopo — the loyal friend, the right hand, the partner who fights alongside you because you earned her trust with action. Her loyalty is earned when the Count saves her life in Episode 4 — someone powerful enough to look away chose not to. It's deepened by the shared mission of dismantling the Engel conspiracy. It's forged into something unbreakable when she discovers that your enemy killed her sister.
 
 She's your right hand during the revenge. Not your muscle — she's a journalist, not a fighter — but your investigator, your conscience, your witness. She finds the documents. She tracks the money. She puts the pieces together while you put the pressure on. She's meticulous in a way that comes from growing up watching her father measure twice and cut once.
 
@@ -594,11 +603,11 @@ She becomes not just your ally but your partner. The revenge against Felix is he
 
 **Key Scenes**
 
-Episode 1: The plane. The emergency. The connection afterward. Appearing at the Engel party, surprising you — the journalist from the plane, here among the old money, as out of place as you are.
-Episode 2: The text that morning. The failed visit. The promise.
-Episode 3: Referenced only — her investigation.
-Episode 4: The reunion. Recognition. Alliance.
-Episode 5: The Dresden revelation. The documents. Her sister's name in the list. Confronting Felix.
+Episode 1: Absent.
+Episode 2: Absent.
+Episode 3: Referenced only — her ongoing investigation into construction safety patterns.
+Episode 4: The Count encounters Maya. Someone threatens her investigation. The Count saves her from danger. Alliance forms — investigator, conscience, witness. She does not know who the Count really is.
+Episode 5: The Dresden revelation. The documents. Her sister's name in the list. Discovers the Count's true identity through investigation. Publishes independently. Confronts Felix.
 Episode 6: The question.
 
 ---

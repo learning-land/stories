@@ -35,7 +35,7 @@ Each betrayer's destruction generates its own episode of conflict, its own moral
 
 The series opens with radical vulnerability. You arrive in a foreign country speaking a language you barely know, dependent on people whose motives you can't read. Trust isn't optional — it's survival. You trust Werner because he's the only door that opened. You trust Lena because she's the first person who sees you without wanting something from the family. You trust Felix and Petra and Max because they smile and shake your hand and you don't yet speak enough German to hear what they're really saying.
 
-The betrayal is devastating precisely because the trust was real. And when you return, the central tension is: can you ever trust anyone again? Maya believed in you for three years. Helmut gave you everything and asked for nothing. But you've been rebuilt by betrayal. Every relationship in the back half of the series is shadowed by the question: who do you believe when everyone has an angle?
+The betrayal is devastating precisely because the trust was real. And when you return, the central tension is: can you ever trust anyone again? Lena loved you and failed you through inaction. Maya, whom you save in Episode 4, becomes your ally without knowing who you really are. Helmut gave you everything and asked for nothing. But you've been rebuilt by betrayal. Every relationship in the back half of the series is shadowed by the question: who do you believe when everyone has an angle?
 
 ### Justice vs. Revenge
 
@@ -91,7 +91,7 @@ The story contains: violence (the arrest, prison, physical intimidation), substa
 
 **German language difficulty maps to story tension.** When the user struggles with German in early episodes, the character struggles. When the user improves, the character's power grows. This isn't metaphor — it's mechanics. The language IS the gameplay, and the gameplay IS the story.
 
-**The app never breaks the fourth wall.** Every administrative task — phone number collection, email verification, payment — is embedded in narrative. Maya asks for your number on the plane. Werner's driver needs to verify your identity. The paywall is a story beat, not a modal. If the user ever feels like they've left the fiction, we've failed.
+**The app never breaks the fourth wall.** Every administrative task — phone number collection, email verification, payment — is embedded in narrative. Lena asks for your number on the plane. Werner's driver needs to verify your identity. The paywall is a story beat, not a modal. If the user ever feels like they've left the fiction, we've failed.
 
 **Modality progression mirrors character growth.** Turn-based interactions (training wheels, time to think) dominate early episodes. Text messages arrive mid-series as written fluency develops. Real-time voice conversations emerge in the back half as the payoff for everything the user has learned. This isn't arbitrary game design — it tracks the character's journey from stumbling outsider to fluent operator.
 
@@ -107,7 +107,7 @@ This is the section that makes Learning Land different from every other language
 
 **The User.** Not a vague "young American." An architect and urban planner whose firm collapsed after a partner's embezzlement. They left America with debt and ruin behind them — a career destroyed by someone else's greed, a reputation shredded, a life that stopped making sense. Werner's offer is salvation: a position in Berlin with a real estate dynasty, the chance to use the skills that defined them before everything fell apart. Werner noticed the User's architectural knowledge specifically — it's what drew him to an outsider with no connections and no safety net. And it's that same knowledge, that instinct for reading blueprints and construction documents, that accidentally leads the User toward Felix's buried Dresden files. The User doesn't go looking for a conspiracy. They recognize a structural irregularity because that's what architects do.
 
-**Early episodes (1-2): Vulnerability.** The user's limited German is the character's limited German. Immigration officials speak too fast. Workplace conversations have subtext you can't parse. Lena's friends joke in Berlin dialect and you catch maybe half of it. The learning objectives are survival: introductions, directions, basic workplace communication, ordering food, understanding instructions. The emotional experience is authentic alienation — you're an outsider, and the language is why.
+**Early episodes (1-2): Vulnerability.** The user's limited German is the character's limited German. Lena speaks German to you on the plane and you barely follow. Immigration officials speak too fast. Workplace conversations have subtext you can't parse. Lena's friends joke in Berlin dialect and you catch maybe half of it. The learning objectives are survival: introductions, directions, basic workplace communication, ordering food, understanding instructions. The emotional experience is authentic alienation — you're an outsider, and the language is why.
 
 **Prison (Episode 3): Education.** Helmut teaches power German. Formal registers that signal education and status. Subjunctive moods that convey threat without stating it. The vocabulary of law, finance, and politics. Historical and cultural references that mark someone as deeply literate. The learning objectives shift from survival to sophistication. By the end of prison, the user's German should feel qualitatively different — not just more words, but a different relationship to the language.
 
@@ -120,7 +120,7 @@ This is the section that makes Learning Land different from every other language
 - **Petra:** Corporate German, efficient and cold. Never wastes a word. The language of power without warmth.
 - **Felix:** Erratic — formal when performing, slangy when high, fragmented when scared. The language of someone falling apart.
 - **Helmut:** Archaic, beautiful, Socratic. The German of Goethe and Thomas Mann. A register that signals mastery and history.
-- **Maya:** Native German with a Styrian (Austrian) accent — soft vowels, lilting warmth, distinctly "provincial" to Berlin ears. Direct, warm, full of questions. Austrian expressions slip in: "Grüß Gott," "Servus." The German of someone who comes from honest, working people and carries that in every word.
+- **Maya** (enters Episode 4)**:** Native German with a Styrian (Austrian) accent — soft vowels, lilting warmth, distinctly "provincial" to Berlin ears. Direct, warm, full of questions. Austrian expressions slip in: "Grüß Gott," "Servus." The German of someone who comes from honest, working people and carries that in every word.
 
 **Modality progression:** Turn-based text (read, think, compose, submit) dominates Episodes 1-2. Text messages and written exchanges enter in Episode 3. Real-time voice conversations emerge in Episodes 4-6. The progression isn't arbitrary — turn-based is how you learn; real-time is how you live. The payoff of hearing yourself speak fluent German in a real-time confrontation with Max should feel earned because it is.
 
@@ -151,7 +151,7 @@ Each level (scene) within an episode is a micro-arc: setup, tension, payoff. Lev
 
 ### Wide River, Narrow Bank Convergence
 
-User choices create genuine branching within each level. You can be hostile or warm to Max at the party. You can confide in Maya or keep her at arm's length. You can rage at the guards or go quiet. But within one to three beats, all branches converge back to the mandatory plot spine. The arrest happens. The conviction happens. Helmut teaches you. The revenge proceeds. The user's freedom is in texture, approach, and relationship — not in plot architecture. This keeps the story coherent while making every playthrough feel personal.
+User choices create genuine branching within each level. You can be hostile or warm to Max at the party. You can open up to Lena or keep your guard up. You can rage at the guards or go quiet. But within one to three beats, all branches converge back to the mandatory plot spine. The arrest happens. The conviction happens. Helmut teaches you. The revenge proceeds. The user's freedom is in texture, approach, and relationship — not in plot architecture. This keeps the story coherent while making every playthrough feel personal.
 
 ---
 
@@ -173,7 +173,7 @@ The Engel House is written for German as the default language. The plot skeleton
 
 The paywall lives at the end of Episode 1, the most narratively charged moment in the series. Free tier users get the entire pilot — arrival in Berlin, meeting Werner, falling in love with Lena, the slow-building dread, and the catastrophic arrest.
 
-**The moment:** You're face-down on your apartment floor. German shouted too fast to understand. Your phone lights up with Maya's text as an officer takes it. The screen doesn't cut to a pricing modal. The screen goes dark. Sounds of transport — doors, engines, chains. Time passes. Silence. Then, in the darkness, text appears:
+**The moment:** You're face-down on your apartment floor. German shouted too fast to understand. Your phone lights up with Lena's text as an officer takes it. The screen doesn't cut to a pricing modal. The screen goes dark. Sounds of transport — doors, engines, chains. Time passes. Silence. Then, in the darkness, text appears:
 
 *Chapter 2: The Cell*
 
