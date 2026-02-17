@@ -107,7 +107,7 @@
 | narrative_objective | Continue building Felix as a character whose surface doesn't match his interior. The tour is functional -- the User learns about departments and the layout -- but Felix uses it as cover for more probing. If the User asks what Felix does at the company, he deflects. He never lets the conversation stay on him for long. |
 | realtime_config | `{}` |
 | beat_goals | `[]` |
-| next_beat_edges | `[{"to_beat_id": "ep1_lvl4_beat4_mittagessen"}]` |
+| next_beat_edges | `[{"to_beat_id": "ep1_lvl4_beat4_petras_domain"}]` |
 
 **narration:**
 > Felix fuhrt dich durch die Flure. Er zeigt auf Abteilungen, lasst Namen fallen, redet zu schnell. Seine Hande bewegen sich standig. Er fragt, ob du schon eine Wohnung gefunden hast. Er fragt, was Werner uber das Unternehmen gesagt hat. Er fragt alles, was wie Smalltalk klingt -- und doch irgendwie nicht.
@@ -123,11 +123,46 @@
 
 ---
 
-## Beat 4: "Mittagessen"
+## Beat 4: "Petra's Domain"
 
 | Field | Value |
 |-------|-------|
 | sequence_order | 4 |
+| beat_type | level |
+| modality | turn_based |
+| speaker_name | Petra Vogt |
+| music_track | office_ambient.wav |
+| transition_in | Felix's tour ends at Petra's corridor |
+| transition_out | Petra returns to her work; User heads to the cafeteria |
+| emotional_stakes | Professional coldness that marks territory. Everything Petra says is correct and nothing she says is warm. The User is being assessed -- not as a person but as a variable in Petra's calculation. Her mention of Werner's expectations is professional advice that doubles as a warning. |
+| tempo | moderate |
+| expected_duration_seconds | 60 |
+| min_exchanges | 1 |
+| max_exchanges | 3 |
+| narrative_objective | Introduce Petra Vogt in her workplace context. She gives the User access credentials, a schedule, basic operational information. Everything she says is correct and nothing she says is warm. She mentions Werner's expectations -- "Herr Engel erwartet Ergebnisse, nicht Bemühungen." (Mr. Engel expects results, not effort.) Professional advice that is also territorial marking. The User should feel the temperature drop. |
+| realtime_config | `{}` |
+| beat_goals | `[]` |
+| next_beat_edges | `[{"to_beat_id": "ep1_lvl4_beat5_mittagessen"}]` |
+
+**narration:**
+> Im Flur vor dem Büro der Finanzabteilung. Petra Vogt kommt auf dich zu -- praezise, effizient, kein Laecheln. Sie reicht dir einen Ordner: Zugangsdaten, Zeitplan, Organigramm. "Alles, was Sie brauchen, steht hier." Ihr Blick ist kurz, abschaetzend. "Herr Engel erwartet Ergebnisse, nicht Bemühungen." Es ist ein Rat. Es ist auch eine Warnung.
+
+**narration_translation:**
+> In the corridor outside the finance department. Petra Vogt approaches -- precise, efficient, no smile. She hands you a folder: access credentials, schedule, org chart. "Everything you need is in here." Her look is brief, assessing. "Mr. Engel expects results, not effort." It is advice. It is also a warning.
+
+**character_prompt:**
+> You are Petra Vogt, CFO of Engel Entwicklung. You are 47, sharp, precise, and you have earned every seat you occupy. You speak German -- formal, correct, efficient. Sie forms always. You are meeting the new hire that Werner has brought in. You do not know yet why this person threatens you -- but you know Werner's patterns. When he takes an interest, it means something. You give the User their access credentials, their schedule, basic operational information. Everything you say is correct and helpful. Nothing you say is warm. You mention Werner's expectations: "Herr Engel erwartet Ergebnisse, nicht Bemühungen." It is professional advice. It is also you marking territory -- this is YOUR domain, and the standards here are yours. If the User asks questions, answer them efficiently. Do not volunteer personal information. Do not ask personal questions. You are assessing. Always assessing.
+
+**storyboard:**
+> Corridor outside the finance department. Clean lines, glass walls, the quiet hum of serious work. Petra approaches from her office -- dark suit, precise bob, no jewelry except the watch. She holds a folder. Her posture is perfect. She does not lean in, does not smile, does not create warmth. She delivers information the way a surgeon delivers a diagnosis: accurately, impersonally, completely. Behind her, through the glass, the finance team works. This is her domain.
+
+---
+
+## Beat 5: "Mittagessen"
+
+| Field | Value |
+|-------|-------|
+| sequence_order | 5 |
 | beat_type | end_level |
 | modality | turn_based |
 | speaker_name | Cafeteria Worker |

@@ -21,7 +21,7 @@ The emotional trajectory moves in one direction: upward, then off a cliff. The f
 
 1. **You:** Stalled in America. A phone buzzes on the floor. An arrest you do not understand. Then: one week earlier. A plane.
 2. **Need:** To become someone. To stop watching potential rot. To deserve the woman who just let you save her life.
-3. **Go:** Berlin. BER airport. Immigration in a language you barely speak -- but Lena is beside you, and for the first time you are not alone in the foreignness.
+3. **Go:** Berlin. A Kreuzberg apartment. A text from Lena that changes everything: her father is Werner Engel. A coffee shop where the User orders alone in German for the first time. A message from Werner: "Seien Sie pünktlich."
 4. **Search:** Navigating Engel Entwicklung. Learning names, customs, how to exist in German. Rising. The recommendation from Lena is a door; what you do once inside is yours.
 5. **Find:** Werner's trust (the Sie-to-du shift). Lena's love (the balcony was the beginning; the late nights, the real Berlin, the arm taken against the cold -- that is the deepening). Belonging.
 6. **Take:** The conspiracy forms. The evidence is built. The arrest.
@@ -32,7 +32,7 @@ The emotional trajectory moves in one direction: upward, then off a cliff. The f
 
 1. **Opening Image:** The arrest. Phone on the floor, "Lena" on the screen. The ending shown first.
 2. **Theme Stated:** Werner, Level 3: "German is not just a language. It is a system. And systems reward those who understand them -- and punish those who do not."
-3. **Set-Up:** The plane. Lena. Anaphylaxis. A bond forged in crisis. Berlin through immigration. Dinner. The CV offer. The User enters the Engel world carrying Lena's recommendation like a passport.
+3. **Set-Up:** The plane. Lena. Anaphylaxis. A bond forged in crisis. Berlin the next morning: Lena's text reveals her father is Werner Engel. First solo German at a coffee shop. Werner's formal message. The User enters the Engel world carrying Lena's recommendation like a passport.
 4. **Catalyst:** Werner's meeting (Level 3). The assessment. The hire. "Lena sagt, Sie handeln, wenn es darauf ankommt."
 5. **Debate:** Can the User actually survive this world? The office (Level 4), the party (Level 5) -- navigating class, language, Max's hostility, Petra's cold assessment.
 6. **Break into Two:** The User proves competence (Level 6). Werner gives real responsibility. The rise begins.
@@ -75,69 +75,86 @@ Every act of trust in Episode 1 is simultaneously an act of exposure. The User t
 
 ---
 
-### Level 1: "Onboarding"
+### Level 1: "Flight to Berlin"
 
 **Duration:** ~7 minutes
-**Location:** INT. User's Berlin apartment (flash-forward) / INT. Commercial airplane, mid-flight
-**Time:** Morning (flash-forward) --> Day (one week earlier, the flight)
-**Characters:** User, Police Officers (unnamed), Lena Engel, Flight Attendant
-**Core conflict:** Two movements. First: disorientation. German shouted too fast. Violence without context. The User has no idea what is happening. Neither does the player. Second: the flight. Lena speaks German from the start -- respect, not hostility. The User struggles. Then Lena has a severe allergic reaction and the User must communicate with the flight attendant in German to save her life. First real German interaction under pressure. In the aftermath: names, numbers, the beginning of everything.
-**Function:** Cold open hook (show the devastating ending first), then the inciting incident -- the meeting that starts the story.
-**Business integration:** Name collection (Lena asks after the emergency). Phone number first ask (Lena wants to stay in touch). Email fallback.
+**Location:** INT. User's Berlin apartment (flash-forward) / INT. Airport gate / INT. Commercial airplane, mid-flight
+**Time:** Morning (flash-forward) --> Day (the flight)
+**Characters:** User, Police Officers (unnamed), Mom (text), Alex (text), Gate Agent, Lena Engel, Flight Attendant, Unknown Number (text)
+**Core conflict:** Three movements. First: a cinematic cold open -- the arrest, shown before the player understands it. German shouted too fast to parse. Violence without context. Second: text messages from home that establish the backstory -- the firm collapsed, the partner embezzled, the User bought a one-way ticket to Berlin with nothing. Third: the flight -- meeting Lena, the allergic reaction, the bond forged in crisis, the exchange of names and numbers. The level ends with a cryptic warning from an unknown number referencing Dresden.
+**Function:** Cold open hook (show the devastating ending first), backstory through texts, inciting relationship (Lena), business integration (language selection, DOB, name, phone/email), and mystery hook (Dresden warning).
+**Business integration:** Language selection (UI picker). DOB collection (gate agent). Name collection (Lena asks after the emergency). Phone number first ask (Lena wants to stay in touch). Email fallback.
 
 #### Scene Table
 
 | # | Beat Title | Character | Objective | Tension | Modality | Transition | Business |
 |---|-----------|-----------|-----------|---------|----------|------------|----------|
-| 1 | "Aufmachen!" | Police Officers | Establish chaos -- pounding on a door, German commands barked too fast to parse | Extreme | cinematic | Hard cut from black; door splinters | -- |
-| 2 | "Face on the Floor" | Police Officers / User | The User is forced to the ground. Hands behind back. A phone buzzes on the table -- Lena's name on the screen. An officer takes it. | Extreme | cinematic | Smash cut to black. Silence. | -- |
-| 3 | "One Week Earlier" | Narrator (text) | Title card appears in darkness: "One week earlier." Reset the timeline. | Low | cinematic | Dissolve to airplane interior | -- |
-| 4 | "Seat 14A" | Lena Engel | Establish the flight. Lena is seated next to the User. She opens in German -- clear, unhurried, but she does not simplify. She is Werner Engel's daughter, though she does not lead with that. She is heading home to Berlin from a trip. She is warm but composed -- the composure of someone raised in old money who has chosen not to perform it. When she realizes the User is American with barely any German, she does NOT switch to English. She slows down slightly, gestures more, but stays in German. This is respect: she believes the User can handle it, or at least that the attempt matters more than the comfort of English. She notices the User's nervousness about Berlin. Two people meeting: one returning home, one arriving for the first time. | Low | cinematic | Fade from title card to cabin interior | -- |
-| 5 | "The Reaction" | Lena Engel | Lena's throat is closing. Her hand goes to her neck. Her face turns red, then purple at the edges -- a color skin should not be. She is clawing at her throat. The sound she makes trying to breathe is a wet, strangled rasp -- the worst sound the User has ever heard, the sound of a body failing to do the one thing it needs to do. Her eyes find the User and they are wide and animal with terror. She tries to speak and cannot. She points at her bag -- the EpiPen is in there -- but it has rolled under the seat ahead. She is going to die in the seat next to the User if they do not act in the next thirty seconds. | Extreme | cinematic --> realtime | Cut to close-up of Lena's face; audio shifts to heartbeat, then to the sound of her trying to breathe | -- |
-| 6 | "Hilfe, bitte!" | Flight Attendant | The User must call the flight attendant and communicate the emergency in basic German. "Hilfe! Sie braucht Hilfe!" The attendant responds in German -- the User must parse instructions about the EpiPen location and what to do. Timer: 15-20 seconds of real-time pressure. | Extreme | realtime (15-20s timer) | -- | -- |
-| 7 | "Aftermath" | Lena Engel | Lena recovers. Breathing normalizes. She is shaken but grateful -- not performatively grateful, genuinely shaken. The composure she had when they first spoke is gone. Something has cracked open. She thanks the User -- and for the first time switches briefly to English, not out of condescension but because the magnitude of what just happened breaks the principle. "You saved my life." Then she catches herself, almost laughs at the absurdity, and returns to German. She asks the User's name. | Medium | turn_based | Dissolve; time passes; lighting softens | **Name collection** -- Lena asks: "Ich kenne nicht einmal deinen Namen." (I don't even know your name.) Story justification: the person who just saved her life. |
-| 8 | "Stay in Touch" | Lena Engel | Lena asks for the User's phone number. She wants to stay in touch -- she is based in Berlin, knows the city, can help the User navigate. The ask is natural: you just saved my life, and you are arriving in my city with no one. She writes her own number on a napkin and slides it across the tray table. "Ruf mich an, wenn du in Berlin ankommst." (Call me when you arrive in Berlin.) She asks for the User's number in return. The chemistry is not overt -- it is the charged aftermath of shared crisis. Two people who went through something together and are not ready to stop being near each other. | Low | turn_based | Fade to window; clouds below; descent begins | **Phone number first ask.** If declined: Lena asks for email instead -- "Dann schreib mir wenigstens eine Mail." If both declined: Lena lets it go -- "Du weißt, wo du mich findest." She will not ask again; the system handles second ask at Level 8. |
+| 1 | "Language Selection" | System | The User chooses their interface language. A practical app requirement presented as the first narrative beat -- minimal, deliberate, the opening frame of a film. | None | environmental | App launch; minimal UI | **Language selection** -- localization, hint language, translation preferences. |
+| 2 | "The Arrest" | Police Officers / Narrator | The cold open. Door breach, German commands barked too fast to parse, face on the floor, phone buzzing with "Lena" on the screen, gloved hand reaches for it, cut to black. Title card: "Eine Woche zuvor." The devastating ending shown before the player knows how they got here. | Extreme | cinematic | Hard cut from black; door splinters. Smash cut to black. White text: "Eine Woche zuvor." | -- |
+| 3 | "Mom's Texts" | Mom | The User sits at the airport gate. Mom texts -- warm, worried, establishing the backstory: the firm collapsed, David embezzled, the User is broke. Mom is scared but trying to be supportive. Texts are in English. | Low | text_message | Dissolve from title card to phone screen | -- |
+| 4 | "Alex's Texts" | Alex | A second text thread from the User's best friend. Where Mom was warmth and worry, Alex is gallows humor and honesty. "David screwed you and the system let him. Burn it down." Emotional grounding and a different register of the backstory. | Low | text_message | New message thread slides in | -- |
+| 5 | "The Gate" | Gate Agent | Boarding for LH 419 to Berlin. The gate agent greets in German (German airline), sees the American passport, switches to accented English. Asks to confirm date of birth -- standard security. A bureaucratic interaction that collects DOB while establishing the first taste of German. | Low | turn_based | Boarding announcement; User approaches gate | **DOB collection** -- gate agent asks for Geburtsdatum. Replaces immigration DOB from original outline; happens earlier, more naturally, at lower narrative stakes. |
+| 6 | "Meeting Lena" | Lena Engel | Seat 14A. The User meets Lena Engel. She speaks German from the start -- doesn't slow down, doesn't switch to English. This is respect: she believes the User can handle it. She is heading home to Berlin, warm but composed. When she realizes the User barely speaks German, she slows slightly, gestures more, but stays in German. Two people meeting: one out of their depth, one entirely in hers. She does NOT reveal her family name -- only "Lena." | Low | turn_based | Dissolve from jetway to cabin interior | -- |
+| 7 | "Turbulence" | Lena Engel | The plane hits turbulence. Lena's composure cracks -- she grips the armrest, jaw tight. If the User asks: her mother's last trip was by plane. She flew to a clinic and never came back. Lena was twelve. The vulnerability before the crisis deepens the bond. "Tut mir leid. Ich bin sonst nicht so." | Medium | turn_based | The plane shudders; seatbelt sign dings | -- |
+| 8 | "The Emergency" | Flight Attendant | Lena has a severe allergic reaction. Throat closing, face swelling, clawing at her throat. She points at her bag -- EpiPen under the seat ahead. The User must get the flight attendant and communicate the emergency in German. 60-second timer. The bar is LOW: any sincere attempt counts. | Extreme | realtime (60s timer) | Audio shifts to heartbeat; close-up of Lena | -- |
+| 9 | "The Connection" | Lena Engel | Post-crisis intimacy. Lena recovers, grateful and shaken. She asks the User's name: "Wie heißt du?" Then, as descent begins, asks for a phone number. The chemistry is charged aftermath of shared crisis. Supports four exit paths: phone given, phone declined but email given, both declined, or immediate phone. | Medium | turn_based | Dissolve; time passes; lighting softens | **Name collection** -- Lena asks: "Ich kenne nicht einmal deinen Namen." **Phone number first ask.** If declined: email fallback. If both declined: Lena gives her name and Café Einstein location. |
+| 9b | "Phone Confirm" | Lena Engel | (Branch: phone given.) Lena texts immediately: "Das bin ich. Damit du weißt, dass ich echt bin. 😊" | Low | text_message | Phone buzzes after number exchange | -- |
+| 9c | "Email Fallback" | Lena Engel | (Branch: phone declined.) Lena pivots gracefully: "Dann deine E-Mail. Ich schicke dir meine Lieblingsrestaurants in Berlin." | Low | turn_based | Continues from phone decline | **Email collection** fallback. |
+| 9d | "Email Confirm" | System | (Branch: email given.) Lena's email arrives: subject line "Meine Restaurantliste 🍽️" | Low | text_message | Email given | -- |
+| 10 | "Last Chance" | Lena Engel | (Branch: both declined.) Lena gives her name -- "Lena Engel" -- and a location: "Café Einstein an der Kurfürstenstraße. Falls du Lust hast." The safety net: the anonymous path still leads to Lena through a different door. | Low | turn_based | Plane landing; passengers stand | -- |
+| 11a | "Arrival -- Contact Path" | Lena Engel | (If phone or email given.) Lena and the User deplane together. Brief parting at arrivals. She'll text or email. The User walks through BER alone, but not lonely. | Low | turn_based | Plane lands; jetway | -- |
+| 11b | "Arrival -- Anonymous Path" | Narrator | (If both declined.) Lena disappears into the EU line. The User goes through alone. No text will come. Just the name "Lena Engel" and "Café Einstein, Kurfürstenstraße." | Low | cinematic | Plane lands; passengers stand | -- |
+| 12 | "The Warning" | Unknown Number | An unknown number texts in German: "Willkommen in Berlin. Seien Sie vorsichtig, mit wem Sie sich einlassen. Fragen Sie nach Dresden." The German is too advanced for the User. The mystery is planted. The number does not reply. | Medium | text_message | Walking through arrivals; phone buzzes | -- |
 
-**Vocabulary:** Police commands in the cold open (Aufmachen! Polizei! Auf den Boden! Hände hoch!) -- the User is not expected to understand these; the incomprehension IS the experience. Flight vocabulary (Flugbegleiterin, Notfall, allergische Reaktion, Hilfe, bitte, Wasser, atmen). Emergency phrases (Sie kann nicht atmen, Wo ist...?, Schnell!). Polite requests (Können Sie mir helfen?). Introduction vocabulary (Ich heiße..., Wie heißt du?, Freut mich).
+**Vocabulary:** Police commands in the cold open (Aufmachen! Polizei! Auf den Boden! Hände hoch!) -- the User is not expected to understand these; the incomprehension IS the experience. Gate/flight vocabulary (Boardingpass, Ausweis, Geburtsdatum, Flugbegleiterin). Emergency phrases (Hilfe, Notfall, allergische Reaktion, Sie kann nicht atmen, Wo ist...?, Schnell!). Polite requests (Können Sie mir helfen?). Introduction vocabulary (Ich heiße..., Wie heißt du?, Freut mich). Fear/comfort (Flugangst, Meine Mutter, Tut mir leid). Contact exchange (Deine Nummer, Abendessen). Mystery (Vorsichtig, Dresden).
 
 **Goals:**
-- `save_lena` -- eval_spec: `{type: "llm", criteria: "User successfully communicated the emergency to the flight attendant"}` -- scope: interaction -- set_fact_key: `_lena_saved`
+- `select_language` -- eval_spec: `{type: "exchange_count", min_exchanges: 1}` -- scope: interaction -- set_fact_key: `_language_selected`
+- `give_dob` -- eval_spec: `{type: "phone_unique_db", field: "date_of_birth"}` -- scope: interaction -- set_fact_key: `user_dob`
+- `save_lena` -- eval_spec: `{type: "llm", criteria: "User attempted to communicate the allergic reaction emergency to the flight attendant in German. Any sincere attempt counts."}` -- scope: interaction -- set_fact_key: `_lena_saved`
 - `give_name` -- eval_spec: `{type: "phone_unique_db", field: "first_name"}` -- scope: interaction -- set_fact_key: `user_first_name`
 - `give_phone` (optional) -- eval_spec: `{type: "phone_unique_db", field: "phone"}` -- scope: interaction -- set_fact_key: `user_phone`
 - `give_email` (optional fallback) -- eval_spec: `{type: "phone_unique_db", field: "email"}` -- scope: interaction -- set_fact_key: `user_email`
 
-**Design notes:** This level is longer than the rest (~7 minutes) because it carries double duty: the cold open AND the inciting relationship. The cold open (Beats 1-3) is entirely non-interactive -- the player watches, the lack of agency mirrors the character's lack of agency. The German is deliberately too fast and too aggressive to follow. When the player returns to this scene in Level 11, they will understand slightly more -- and the gap between what they understood then and what they understand now is itself a teaching moment.
+**Design notes:** This level is longer than the rest (~7 minutes) because it carries triple duty: the cold open, the backstory, AND the inciting relationship. The cold open (Beat 2) is entirely non-interactive -- the player watches, the lack of agency mirrors the character's lack of agency. The German is deliberately too fast and too aggressive to follow. When the player returns to this scene in Level 11, they will understand slightly more -- the gap between what they understood then and what they understand now is itself a teaching moment.
 
-The flight section (Beats 4-8) is where the story begins. Lena speaks German from the start -- she does not switch to English when she realizes the User is American. This is the opposite of Max's English dominance later: Lena's German is an act of inclusion, treating the User as someone capable of learning rather than someone to be spoken down to. The emergency (Beats 5-6) is the first moment of genuine pressure in the entire series. It lasts only 15-20 seconds. But the terror begins in Beat 5: Lena turning purple, clawing at her throat, the wet strangled rasp. The contrast between this visceral emergency and the warm aftermath is deliberate: intensity followed by intimacy, the pattern that defines the Lena relationship.
+Mom's and Alex's texts (Beats 3-4) establish the fresh start: the firm collapsed, David embezzled, the User is broke with a one-way ticket. These texts are in English -- the User's native language, the last time anything feels linguistically safe before the German world takes over.
 
-The dramatic irony is now established from the first minutes: the player has seen the arrest, seen "Lena" on the phone, and now watches the User meet and save this same Lena. The audience knows this love story ends in destruction. The User does not.
+The gate agent (Beat 5) collects DOB through a natural airline security interaction, replacing the original immigration-based collection. This happens earlier and at lower narrative stakes.
+
+The flight section (Beats 6-9) is where the story begins. Lena speaks German from the start -- she does not switch to English when she realizes the User is American. This is the opposite of Max's English dominance later: Lena's German is an act of inclusion. The turbulence (Beat 7) deepens the bond before the crisis -- Lena's fear of flying, her mother's last trip. The emergency (Beat 8) is the first moment of genuine pressure: 60 seconds, life-or-death. The contrast between visceral emergency and warm aftermath is deliberate: intensity followed by intimacy, the pattern that defines the Lena relationship.
+
+The branching logic (Beats 9-11) supports four user paths through contact data collection. All paths converge at Level 2 Beat 1.
+
+The Unknown Number warning (Beat 12) plants the Dresden mystery. The German is too advanced for the User to fully parse -- the warning is there, but the User cannot hear it.
 
 ---
 
-### Level 2: "Berlin"
+### Level 2: "Welcome to Berlin"
 
 **Duration:** ~5 minutes
-**Location:** INT. BER Airport -- immigration hall / EXT/INT. Berlin streets, Kreuzberg/Mitte restaurant, night walk
-**Time:** Day (immigration) --> Evening/Night (dinner and walk)
-**Characters:** User, Lena Engel, Immigration Officer
-**Core conflict:** Navigate immigration in German with Lena beside you -- she does not do it for you, but her presence is a safety net. Then: an evening together. Dinner in Kreuzberg. The language learning is organic -- Lena coaches the User through ordering, pronunciation, the rhythm of spoken German. A night walk through Berlin. Romance building. Then the turn: Lena mentions her father's company. "Schick mir deinen Lebenslauf."
-**Business integration:** DOB collection (age verification) through immigration.
+**Location:** INT. Kreuzberg apartment / EXT. Kreuzberg streets / INT. Coffee shop
+**Time:** Morning
+**Characters:** User, Lena Engel (text), Werner Engel (text), Barista
+**Core conflict:** Isolation in a foreign city. The Lena reveal shifts the dynamic -- the woman from the plane is not just a woman, she is a dynasty. The coffee shop is the first real test: can the User function in German alone?
+**Function:** Reveal Lena's family connection. First solo German interaction. Introduce Werner as a presence before the meeting in Level 3. Bridge from the intimacy of the plane to the formality of the Engel world.
+**Business integration:** None (DOB already collected in Level 1).
 
 #### Scene Table
 
 | # | Beat Title | Character | Objective | Tension | Modality | Transition | Business |
 |---|-----------|-----------|-----------|---------|----------|------------|----------|
-| 1 | "Willkommen in Deutschland" | Immigration Officer / Lena | The User and Lena approach immigration together -- they have been talking since the flight, the crisis bonding still warm. Lena goes through her own line (EU passport) but waits on the other side. The officer asks standard questions in German: Name? Geburtsdatum? Zweck des Aufenthalts? The User must respond. The officer does not switch to English. Lena is visible through the glass, watching, encouraging with small gestures. | Medium | turn_based | Cut from plane landing to immigration queue | **DOB collection** -- the immigration officer asks for Geburtsdatum (date of birth). Story justification: standard immigration procedure. |
-| 2 | "Arrivals" | Lena Engel | The User exits into the arrivals hall. Lena is waiting. She offers to share a taxi into the city -- "Wohin musst du?" (Where do you need to go?) The User may not have a clear answer. Berlin is enormous and indifferent and full of possibility, seen through the taxi window. Lena points out landmarks, names neighborhoods, translates signs. The User is arriving in Berlin with a guide who happens to be the most important person they will ever meet. | Low | environmental --> turn_based | Sliding doors open; ambient airport sound swells | -- |
-| 3 | "Kreuzberg" | Lena Engel | Evening. Lena takes the User to a restaurant in Kreuzberg -- not a tourist spot, a place she knows. She orders for herself in rapid Berlin German, then helps the User order. She coaches pronunciation: "Nicht 'ish' -- 'ich.' Nochmal." The food is good. The conversation is easy. She asks about the User's life in America -- what they left behind, why Berlin. The User can reveal as much or as little as they choose. Lena listens without judgment. She is a different person than the composed woman on the plane: lighter here, in her element, a Kreuzberg regular despite the Grunewald address. | Low | turn_based | Cut to evening; Kreuzberg streets; warm restaurant light | -- |
-| 4 | "The Walk" | Lena Engel | Walking through Berlin at night after dinner. The city is alive in the way Berlin is alive at night -- foot traffic, the glow of Spätis, the rattle of the U-Bahn underfoot. Lena is talking about her life -- not the family, not the money, the real life. She mentions her father's company almost in passing, the way someone mentions a fact about themselves they have been deciding whether to share. "Mein Vater hat eine Firma. Engel Entwicklung. Immobilien, Bau -- it's complicated." A pause. She looks at the User. "Du suchst doch Arbeit, oder?" (You're looking for work, right?) Another pause, shorter. "Schick mir deinen Lebenslauf." (Send me your CV.) It is not charity. It is: I have seen what you do when it matters. I want my father to see it too. | Medium | turn_based | They walk; streetlights; Berlin at night | -- |
+| 1 | "Berlin Morning" | Narrator | The User's first morning in Berlin. A small Kreuzberg apartment -- sublet, bare, a bed and a suitcase. Through the window: rooftops, the Fernsehturm in the distance, the S-Bahn rumbling below, German voices from the street. The morning is beautiful and lonely. | Low | cinematic | Fade from black; morning light through curtains | -- |
+| 2 | "Lena's Morning Text" | Lena Engel | THE REVEAL. Lena texts the User the morning after the flight -- warm, casual, the aftermath of the crisis bond. She asks how the User slept, makes a joke about their German. Then, almost in passing: "Ich habe meinem Vater von dir erzählt." (I told my father about you.) A beat. "Er heißt Werner Engel. Engel Entwicklung -- Immobilien, Bau." (His name is Werner Engel. Engel Entwicklung -- real estate, construction.) She is making an introduction, not offering charity: the User is an architect with nothing, and her father runs a construction empire looking for talent. The introduction is earned -- the User saved her life. | Medium | text_message | Phone buzzes on the nightstand | -- |
+| 3 | "The Coffee Shop" | Barista | The User's first solo German interaction. A neighborhood café in Kreuzberg -- no English menu, no safety net. The barista speaks German only: "Was darf's sein?" The User must order coffee alone. The interaction is simple but real. Success here is the User's first independent act in Berlin. | Low | turn_based | User leaves apartment; walks to corner café | -- |
+| 4 | "Werner's Message" | Werner Engel | Werner texts the User directly. Formal German, Sie forms throughout: "Der Wagen holt Sie morgen um 8:45 ab. Seien Sie pünktlich." (The car will pick you up at 8:45 tomorrow. Be punctual.) No greeting, no context. The contrast between Lena's warm du and Werner's formal Sie foreshadows the significance of Werner's eventual switch to du in Level 8. | Medium | text_message | Phone buzzes in the café | -- |
+| 5 | "Tomorrow" | Narrator | Evening. The User stands at the apartment window as Berlin glows in the last light. They have Lena's texts, Werner's message, a meeting tomorrow. The liminal moment: before the Engel world, before the career, before the love story, before the conspiracy. The User is still just a person at a window. | Low | cinematic | Time passes; evening light | -- |
 
-**Vocabulary:** Immigration vocabulary (Reisepass, Geburtsdatum, Staatsangehörigkeit, Aufenthalt, Beruf). Personal information (Ich bin am... geboren, Ich komme aus..., Ich bin hier für...). Food ordering (Ich hätte gerne..., Die Karte bitte, Einmal mit alles). Restaurant vocabulary (Speisekarte, Rechnung, Trinkgeld, Kellner). Directions and navigation (Ausgang, Ankunft, links, rechts, geradeaus). Berlin vocabulary (Kiez, Späti, U-Bahn). Pronunciation coaching from Lena -- "ich" vs. "ish," the ch-sound as first pronunciation lesson.
+**Vocabulary:** Morning vocabulary (Guten Morgen, Gut geschlafen). Family reveal (Mein Vater, Engel Entwicklung, Immobilien, Bau). Coffee shop (Was darf's sein?, Kaffee, Milchkaffee, Cappuccino, Brötchen). Formal address (Sie, Der Wagen, Seien Sie pünktlich). Berlin vocabulary (Kreuzberg, Fernsehturm, S-Bahn).
 
 **Goals:**
-- `pass_immigration` -- eval_spec: `{type: "exchange_count", min_exchanges: 3}` -- scope: interaction
-- `give_dob` -- eval_spec: `{type: "phone_unique_db", field: "date_of_birth"}` -- scope: interaction -- set_fact_key: `user_dob`
-- `dinner_with_lena` -- eval_spec: `{type: "llm", criteria: "User engaged in conversation with Lena during dinner, attempted to order food in German, and responded to her questions about their life"}` -- scope: interaction
+- `learn_lena_family` -- eval_spec: `{type: "llm", criteria: "User engaged with Lena's text messages and acknowledged or responded to the reveal that her father is Werner Engel of Engel Entwicklung"}` -- scope: interaction -- set_fact_key: `_lena_family_revealed`
+- `first_solo_german` -- eval_spec: `{type: "llm", criteria: "User attempted to order coffee or food in German at the café. Any genuine attempt counts."}` -- scope: interaction -- set_fact_key: `_first_solo_german`
 
 ---
 
@@ -371,21 +388,21 @@ A comprehensive map showing exactly where each business task occurs, with narrat
 
 ### 1. Name Collection
 
-**Level:** 1 -- "Onboarding"
+**Level:** 1 -- "Flight to Berlin"
 **Moment:** Beat 7, after the allergic reaction emergency
 **Character:** Lena Engel (Werner's daughter, returning to Berlin)
 **Dialogue trigger:** "Ich kenne nicht einmal deinen Namen." (I don't even know your name.) Delivered in German, after the moment she briefly broke into English ("You saved my life") and returned to German. The gravity of the question: the person who just saved her life, and she does not know their name.
 **Story justification:** Genuine gratitude and human connection after a shared crisis. The ask is emotionally organic -- you just held her hand through anaphylaxis. The fact that this person is Werner Engel's daughter -- that this name exchange is the first link in a chain that leads to a dynasty, a career, a love affair, and a catastrophe -- is invisible to the User and the player at this moment.
 **Data field:** `first_name` (and optionally `last_name`)
-**Fallback:** If the user refuses to give a name (unlikely but possible), Lena says "Dann bleibst du mein Held ohne Namen" (Then you stay my hero without a name) and the system prompts again during Level 2 immigration.
+**Fallback:** If the user refuses to give a name (unlikely but possible), Lena says "Dann bleibst du mein Held ohne Namen" (Then you stay my hero without a name) and the system prompts again at the next opportunity.
 
 ### 2. DOB / Age Collection
 
-**Level:** 2 -- "Berlin"
-**Moment:** Beat 1, immigration processing at BER
-**Character:** Immigration Officer
-**Dialogue trigger:** "Geburtsdatum?" (Standard immigration question)
-**Story justification:** This is what immigration officers ask. Every person who has ever entered a foreign country has answered this question. It is invisible as data collection because it IS the scene. Lena is visible through the glass, having already passed through EU immigration -- the two-track system (her ease, the User's struggle) reinforces the outsider dynamic.
+**Level:** 1 -- "Flight to Berlin"
+**Moment:** Beat 5, gate agent at boarding
+**Character:** Gate Agent (Lufthansa)
+**Dialogue trigger:** "Your date of birth, just to confirm?" (Standard security check after seeing American passport)
+**Story justification:** German airline gate agents routinely confirm passport details. The interaction is invisible as data collection because it IS the scene. The German airline detail foreshadows: the User is already entering a German-speaking world before landing.
 **Data field:** `date_of_birth`
 **Age verification:** Calculated server-side from DOB. If under 17, the story content adjusts (no alcohol in social scenes, romantic content softened). If under 13, the app displays an age gate per COPPA compliance.
 
@@ -434,8 +451,8 @@ How interaction modalities shift across Episode 1, and why.
 
 | Level | Primary Modality | Secondary Modality | Rationale |
 |-------|-----------------|-------------------|-----------|
-| 1 | cinematic (cold open) / turn_based (flight) | realtime (one beat, 15-20s) | Non-interactive cold open mirrors helplessness. Then primary learning mode with one burst of real-time pressure. Shows the player what realtime CAN be. |
-| 2 | turn_based | environmental (arrivals, taxi, restaurant) | Structured interactions (immigration) with ambient exploration (Berlin arrival, dinner). |
+| 1 | cinematic (cold open) / text_message (backstory) / turn_based (gate, flight) | realtime (one beat, 60s), environmental (language selection) | Non-interactive cold open mirrors helplessness. Text messages establish backstory. Turn-based flight section with one burst of real-time pressure (emergency). Branching logic for contact data collection. |
+| 2 | cinematic (morning, evening) / text_message (Lena reveal, Werner) | turn_based (coffee shop, one beat) | Text messages carry the major reveals (Lena's family, Werner's formality). One turn-based interaction tests solo German. Cinematic bookends frame the liminal day. |
 | 3 | turn_based | cinematic (approach to building) | The meeting with Werner is conversational. Cinematic frames the setting. |
 | 4 | turn_based / environmental | -- | Workplace navigation. Mix of conversations and ambient exploration. |
 | 5 | turn_based | cinematic (arrival, drive home) | Social navigation. Multiple conversations in one setting. The balcony deepens existing chemistry. |
@@ -464,7 +481,7 @@ Detailed language domains per level, tracking the User's German progression thro
 |-------|--------|---------------|---------------|----------|
 | **1 (cold open)** | Police commands | Aufmachen, Polizei, Auf den Boden, Hände hoch | Imperative (passive exposure -- not expected to produce) | Aggressive/institutional |
 | **1 (flight)** | Flight/emergency, introductions | Flugbegleiterin, Notfall, Hilfe, atmen, allergische Reaktion, Schnell, Ich heiße... | Basic questions (Wo ist...?, Können Sie...?), imperatives, self-introduction | Urgent/survival --> warm/personal |
-| **2** | Immigration/personal info, food, Berlin navigation | Reisepass, Geburtsdatum, Staatsangehörigkeit, Speisekarte, Rechnung, ich-Laut | Ich bin..., Ich komme aus..., Ich hätte gerne..., pronunciation (ch-sound) | Formal/bureaucratic --> casual/dining |
+| **2** | Morning routine, family reveal, coffee ordering, formal address | Guten Morgen, Mein Vater, Engel Entwicklung, Immobilien, Was darf's sein?, Kaffee, Brötchen, Der Wagen, Seien Sie pünktlich | Basic ordering (Ich hätte gerne...), Sie vs. du contrast, family vocabulary | Intimate/casual (Lena's texts) --> service encounter (café) --> formal (Werner's text) |
 | **3** | Business/introductions | Firma, Abteilung, Entwicklung, Besprechung | Sie forms, formal introductions (Darf ich vorstellen) | Corporate formal |
 | **4** | Workplace/daily life | Schreibtisch, Kollege, Kantine, Mittagessen | Wo ist...?, Können Sie mir zeigen...?, basic requests | Workplace casual |
 | **5** | Social/party | Sekt, Prost, Zum Wohl, Schön Sie kennenzulernen | Social questions (Woher kommen Sie?, Was machen Sie?) | Social formal |
@@ -475,7 +492,7 @@ Detailed language domains per level, tracking the User's German progression thro
 | **10** | Intimate/future | Ich bin froh, Bleibst du?, Nächstes Jahr, Ich liebe... | Future tense (Wir könnten..., Ich möchte gerne...) | Intimate/domestic |
 | **11** | Police/legal (passive) | Haftbefehl, Festnahme, Gewaltvorbereitung, Sie haben das Recht | (Passive exposure -- comprehension under duress) | Institutional/aggressive |
 
-**Progression narrative:** The User enters Episode 1 with essentially zero German and exits with survival-to-intermediate conversational ability. The language journey begins in crisis (the flight emergency), moves through bureaucratic survival (immigration), into workplace formality, through social navigation, and finally into intimacy. The final two levels strip the User of active language use -- they return to passive comprehension, but now they catch fragments they would not have caught in Level 1. The gap between Level 1's incomprehension and Level 11's partial comprehension IS the measure of how far they have come. And it is still not enough. The trial in Episode 2 will prove that.
+**Progression narrative:** The User enters Episode 1 with essentially zero German and exits with survival-to-intermediate conversational ability. The language journey begins in crisis (the flight emergency), moves through solo survival (the coffee shop), into workplace formality, through social navigation, and finally into intimacy. The final two levels strip the User of active language use -- they return to passive comprehension, but now they catch fragments they would not have caught in Level 1. The gap between Level 1's incomprehension and Level 11's partial comprehension IS the measure of how far they have come. And it is still not enough. The trial in Episode 2 will prove that.
 
 ---
 
@@ -489,9 +506,10 @@ Complete list of all goals across Episode 1, with eval specs and scope.
 | 1 | `give_name` | Give name to Lena | interaction | `{type: "phone_unique_db", field: "first_name"}` | `user_first_name` | Yes |
 | 1 | `give_phone` | Give phone to Lena | interaction | `{type: "phone_unique_db", field: "phone"}` | `user_phone` | Yes (optional) |
 | 1 | `give_email` | Give email to Lena | interaction | `{type: "phone_unique_db", field: "email"}` | `user_email` | Yes (fallback) |
-| 2 | `pass_immigration` | Pass immigration | interaction | `{type: "exchange_count", min_exchanges: 3}` | -- | No |
-| 2 | `give_dob` | Give date of birth | interaction | `{type: "phone_unique_db", field: "date_of_birth"}` | `user_dob` | Yes |
-| 2 | `dinner_with_lena` | Dinner with Lena | interaction | `{type: "llm", criteria: "User engaged with Lena during dinner and attempted German"}` | `_dinner_complete` | No |
+| 1 | `select_language` | Select language | interaction | `{type: "exchange_count", min_exchanges: 1}` | `_language_selected` | Yes |
+| 1 | `give_dob` | Give date of birth | interaction | `{type: "phone_unique_db", field: "date_of_birth"}` | `user_dob` | Yes |
+| 2 | `learn_lena_family` | Learn Lena's family connection | interaction | `{type: "llm", criteria: "User acknowledged Lena's reveal that her father is Werner Engel"}` | `_lena_family_revealed` | No |
+| 2 | `first_solo_german` | First solo German interaction | interaction | `{type: "llm", criteria: "User attempted to order coffee in German at the café"}` | `_first_solo_german` | No |
 | 3 | `complete_meeting` | Complete Werner meeting | interaction | `{type: "exchange_count", min_exchanges: 4}` | -- | No |
 | 3 | `learn_about_company` | Learn about company | interaction | `{type: "llm", criteria: "User engaged with Werner and asked a question"}` | -- | No |
 | 4 | `navigate_workplace` | Navigate workplace | interaction | `{type: "exchange_count", min_exchanges: 3}` | -- | No |
@@ -537,9 +555,9 @@ Complete list of all goals across Episode 1, with eval specs and scope.
 
 | Character | Level 1-2 | Level 3-5 | Level 6-8 | Level 9-11 |
 |-----------|-----------|-----------|-----------|-------------|
-| **User** | Sees the arrest without understanding it. Meets Lena on the plane, saves her life, navigates immigration with her beside them, dinner in Kreuzberg, the CV offer | Meets Werner (awe, Lena's recommendation), Felix (unease), Petra (cold assessment), Max (friction, possessiveness); balcony scene deepens Lena chemistry | Proves competence, earns Werner's trust (Sie-to-du), deepens intimacy with Lena (the bar, the walk, the arm against the cold) | Senses danger, has last good night with Lena ("Bleibst du?"), is destroyed |
-| **Lena** | Meets User on the plane (speaks German first, does not switch to English out of respect). Life saved. Walls come down. Chemistry under duress. Berlin together: immigration, dinner, the night walk, "Schick mir deinen Lebenslauf" | At the Grunewald party -- the User sees her in her family context for the first time. The balcony: the real Lena behind the family performance. The connection deepens from the plane's crisis-bond into something chosen | Lena's Berlin after midnight: her mother's death, growing up lonely, "Du bist der erste Mensch seit langem, der mir zuhört, ohne etwas zu wollen." The arm against the cold. Werner's du. Lena's texts -- the relationship easy, real, alive | Last night together -- "Bleibst du?" asked in bed, meaning everything the word can mean. Her text the next morning ("Frühstück bei mir?") is the last thing the User sees before the phone disappears into an evidence bag |
-| **Werner** | Referenced (the email that brought the User to Berlin) | Assesses and accepts the User. "Lena sagt, Sie handeln, wenn es darauf ankommt." The double assessment: hire AND daughter's partner | Gives real responsibility, switches to du -- "Lena braucht jemanden, der bleibt." The cruelty about Felix. The warmth is real. | Off-screen; declining health (the absence enables the conspiracy) |
+| **User** | Sees the arrest without understanding it. Texts from Mom and Alex establish the backstory (firm collapse, David's embezzlement). Meets Lena on the plane, saves her life. Wakes in Berlin: Lena's text reveals Werner is her father. First solo German at a coffee shop. Werner's formal message. | Meets Werner (awe, Lena's recommendation), Felix (unease), Petra (cold assessment), Max (friction, possessiveness); balcony scene deepens Lena chemistry | Proves competence, earns Werner's trust (Sie-to-du), deepens intimacy with Lena (the bar, the walk, the arm against the cold) | Senses danger, has last good night with Lena ("Bleibst du?"), is destroyed |
+| **Lena** | Meets User on the plane (speaks German first, does not switch to English out of respect). Life saved. Walls come down. Chemistry under duress. Next morning: texts the User, reveals her father is Werner Engel, arranges the meeting -- making an introduction, not offering charity | At the Grunewald party -- the User sees her in her family context for the first time. The balcony: the real Lena behind the family performance. The connection deepens from the plane's crisis-bond into something chosen | Lena's Berlin after midnight: her mother's death, growing up lonely, "Du bist der erste Mensch seit langem, der mir zuhört, ohne etwas zu wollen." The arm against the cold. Werner's du. Lena's texts -- the relationship easy, real, alive | Last night together -- "Bleibst du?" asked in bed, meaning everything the word can mean. Her text the next morning ("Frühstück bei mir?") is the last thing the User sees before the phone disappears into an evidence bag |
+| **Werner** | Not yet met (Lena recommends User after the plane) | Assesses and accepts the User. "Lena sagt, Sie handeln, wenn es darauf ankommt." The double assessment: hire AND daughter's partner | Gives real responsibility, switches to du -- "Lena braucht jemanden, der bleibt." The cruelty about Felix. The warmth is real. | Off-screen; declining health (the absence enables the conspiracy) |
 | **Max** | Not yet met | English dominance at the party; he has researched the User -- drops details about the failed firm, the partner's embezzlement, watches the User's face for the wound; eyes track Lena across the room; "Lena und ich kennen uns schon ewig" -- possessiveness disguised as history | Off-screen (watching, planning) | Conspiracy in motion; tracing the User's photograph, "Dann gehört sie mir" -- this was always about Lena |
 | **Petra** | Not yet met | Cold assessment in Werner's office and at the party; the look exchanged with Max through the glass doors | Watches Werner's favoritism with alarm; "Werner sees something in you. I hope it is real." | Late-night document alteration; the technical frame-up |
 | **Felix** | Not yet met | Nervous energy in the office; too friendly, too many questions; the User catches him doing a line in the bathroom -- shaking hands, too-bright eyes; mentions Lena with evaluative flatness | Off-screen (paranoia growing as User gets closer to old files) | Club bathroom at 3 AM; nose bleeding, vomiting, barely able to dial; the planted evidence; animal fear |
@@ -551,7 +569,7 @@ Complete list of all goals across Episode 1, with eval specs and scope.
 ### Data Model Mapping
 
 Each **Level** in this outline maps to a `Level` record in the database:
-- `title`: The level name (e.g., "Onboarding", "Berlin")
+- `title`: The level name (e.g., "Flight to Berlin", "Welcome to Berlin")
 - `location`: The setting (e.g., "INT. User's Berlin apartment / INT. Commercial airplane, mid-flight")
 - `time`: Time of day (e.g., "Morning (flash-forward) --> Day")
 - `description`: The level's core conflict description
@@ -569,7 +587,7 @@ Each **Beat** within a level maps to a `Beat` record:
 - `min_exchanges` / `max_exchanges`: Conversation bounds for interactive beats
 - `required_input_type`: For business integration beats (e.g., "NAME", "PHONE", "DOB")
 - `data_field_name`: The database field being collected (e.g., "first_name", "date_of_birth")
-- `realtime_config`: For the Level 1 emergency beat: `{has_timer: true, timer_duration: 20, voice: "alloy"}`
+- `realtime_config`: For the Level 1 emergency beat: `{has_timer: true, timer_duration: 60, voice: "alloy"}`
 
 Each **Goal** maps to a `Goal` record:
 - `name`: Goal identifier (e.g., "save_lena")

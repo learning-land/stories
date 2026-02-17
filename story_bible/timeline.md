@@ -94,9 +94,9 @@ A continuity reference for all writers. Events are listed in absolute chronologi
 
 ## Episode 1: "The Fall" (~3 Months)
 
-### Week 0: The Invitation
+### Week 0: The Departure
 
-- Werner Engel emails the User. A mysterious job offer. He has "seen your work." He is offering a position in Berlin. The User does not know why he was chosen. Neither does anyone else.
+- The User's architecture firm in America has collapsed. The partner embezzled. Debts, legal fees, a lease that can no longer be paid. There is no backup plan. The User buys a one-way ticket to Berlin -- a city where nobody knows their name, a language they barely speak, and the kind of desperate hope that comes from having nothing left to lose.
 
 ### Day 1: Arrival
 

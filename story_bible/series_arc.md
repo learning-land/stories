@@ -13,7 +13,7 @@ The fifteen beats mapped across all six episodes. Each beat lands in a specific 
 
 | Beat | Episode | Story Function | Specific Scene |
 |------|---------|----------------|----------------|
-| **Opening Image** | Ep 1 | The User as they are: alone, stalled, watching potential rot. Then the email. Then the plane. A person with nothing, heading toward everything. | Airport arrival at BER. Immigration officer speaks too fast. The User stumbles through German, clutching Werner's printed email. Berlin through a taxi window -- enormous, indifferent, full of possibility. |
+| **Opening Image** | Ep 1 | The User as they are: alone, stalled, watching potential rot. Then the one-way ticket. Then the plane. A person with nothing, heading toward everything. | The arrest -- cold open. Then: the airport gate. Texts from Mom and Alex establish the backstory (firm collapsed, partner embezzled). The User boards a plane to Berlin with no job, no contacts, just desperate hope. Meets Lena. Saves her life. Berlin through a taxi window -- enormous, indifferent, full of possibility. |
 | **Theme Stated** | Ep 1 | "In Berlin, what you don't understand can destroy you." The series thesis, delivered before the User can appreciate it. | Werner's office, first meeting. Werner says something to the effect of: "German is not just a language. It is a system. And systems reward those who understand them -- and punish those who do not." It sounds like a lesson about the company. It is a prophecy. |
 | **Set-Up** | Ep 1 | The User's world established: Werner's trust, the Engel orbit, the rising. Meet every major player, establish every fault line. The User climbs. The language improves. Love blooms. | First 6-8 levels of Episode 1. The plane — Lena's allergic reaction, the User saves her life (Level 1). Dinner in Berlin with Lena (Level 2). Lena introduces the User to Werner (Level 3). Office introductions (Petra's cold assessment, Felix's nervous energy). The Grunewald party (Max speaking English as dominance). Lena on the balcony. Werner switching from Sie to du. |
 | **Catalyst** | Ep 1 | The arrest. A single morning that annihilates everything the Set-Up built. The User is face-down on the floor. German shouted too fast. Lena's text lighting up the confiscated phone. | Final level of Episode 1. Police breach the apartment. Charges: embezzlement and preparation of a serious act of violence. The User is not a white-collar suspect. They are treated as a threat. |
@@ -39,7 +39,7 @@ The eight steps mapped across the complete narrative arc.
 Stalled in America. Career at a wall, relationship ended, the creeping sense that your best years are rotting in real time. You have potential, but potential without motion is just another word for regret. This is comfortable not because it is good but because it is known. You understand the rules. You speak the language. You are safe in your smallness.
 
 **2. NEED (Want Something)**
-Werner's email. An invitation from a man you have never met, offering a position in Berlin with a dynasty you have never heard of. The email is a door. Behind it: purpose, identity, the chance to become someone. You do not know why he chose you. You do not care. You need to stop watching your life happen to you.
+A one-way ticket. Your firm collapsed, your partner embezzled, your name is poison. Berlin is not an invitation -- it is a last resort. A city where nobody knows you, a language you barely speak, and the desperate hope that comes from having nothing left to lose. You need to stop watching your life happen to you.
 
 **3. GO (Enter an Unfamiliar Situation)**
 Berlin. You arrive speaking barely any German, an outsider in every dimension -- language, culture, class, history. The Engel world is old money and invisible rules. Every conversation has subtext you cannot parse. Every social interaction is a test you do not know you are taking. The unfamiliarity is total: you are a child in an adult's world, and the adults are watching.
@@ -67,15 +67,15 @@ The revenge is complete. Every betrayer is destroyed by the thing they wanted mo
 
 ### Episode 1: "The Fall"
 
-**Logline:** A young American arrives in Berlin with nothing but a mysterious invitation, rises inside one of Europe's most powerful dynasties, falls in love with the founder's daughter, and loses everything in a single catastrophic morning when three conspirators frame them for crimes they did not commit.
+**Logline:** A young American, fleeing professional ruin, meets a woman on a plane to Berlin and saves her life. She brings them into her father's dynasty -- one of Europe's most powerful. They rise, fall in love, and lose everything in a single catastrophic morning when three conspirators frame them for crimes they did not commit.
 
 **Dan Harmon Circle for this episode:**
 
-1. **You:** Stalled in America. The email from Werner arrives.
+1. **You:** Stalled in America. Firm collapsed. Partner embezzled. A one-way ticket to Berlin.
 2. **Need:** To become someone. To stop watching potential rot.
-3. **Go:** Berlin. BER airport. Immigration in a language you barely speak.
-4. **Search:** Navigating Engel Entwicklung. Learning names, learning customs, learning to exist in German. Rising.
-5. **Find:** Lena on the plane — the first connection (Level 1). Werner's trust (the Sie-to-du shift). Lena's love (the balcony confession). Belonging.
+3. **Go:** Berlin. The plane -- Lena, the allergic reaction, the bond forged in crisis. BER airport. A city where nobody knows your name.
+4. **Search:** Lena introduces the User to Werner. Navigating Engel Entwicklung. Learning names, learning customs, learning to exist in German. Rising.
+5. **Find:** Werner's trust (the Sie-to-du shift). Lena's love (the balcony confession). Belonging.
 6. **Take:** The conspiracy forms. The evidence is built. The arrest.
 7. **Return:** There is no return in Episode 1. The cycle breaks. The "return" is to a prison cell -- the familiar made nightmarish.
 8. **Changed:** The hopeful outsider is dead. What replaces them has not yet formed.

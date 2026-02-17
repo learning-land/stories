@@ -14,11 +14,11 @@ The User is Edmond Dantes — the young person with potential who is destroyed b
 
 **Defined Backstory (non-negotiable)**
 
-The User is an architect and urban planner. This is WHY Werner noticed them — he saw their work on a housing project, recognized real talent. Someone who understands how buildings stand up and why they fall down. This gives the User a specific professional reason to be at Engel Entwicklung, a specific reason to stumble into Felix's construction files, and a specific reason Werner would look at them and see a younger version of himself.
+The User is an architect and urban planner. This gives the User a specific professional reason to be at Engel Entwicklung, a specific reason to stumble into Felix's construction files, and a specific reason Werner would see a younger version of himself once Lena makes the introduction.
 
 They left America because something collapsed. Not vague "transition" — a specific failure. Their firm went under after a partner embezzled funds. They were innocent but the stain followed them. Projects dried up. Colleagues stopped returning calls. The professional reputation they'd spent years building dissolved in someone else's crime. This creates a MIRROR with the frame-up: they've already been destroyed by someone else's sins once. They know what it feels like to watch your name become poison. It also means Werner's offer feels like salvation — a chance to rebuild in a place where nobody knows the old story. Which makes the second betrayal hit like a hammer on a bruise.
 
-They have debt. Real debt. Student loans from architecture school. Legal fees from trying to save the firm. A lease on an apartment they can no longer afford. The Berlin job isn't just opportunity — it's survival. If this doesn't work, there is no backup plan. There is no safety net. There is a one-way ticket and a suitcase and the kind of desperate hope that makes you say yes to a mysterious email from a German real estate magnate because the alternative is bankruptcy.
+They have debt. Real debt. Student loans from architecture school. Legal fees from trying to save the firm. A lease on an apartment they can no longer afford. The Berlin job isn't just opportunity — it's survival. If this doesn't work, there is no backup plan. There is no safety net. There is a one-way ticket and a suitcase and the kind of desperate hope that makes you buy a one-way ticket to Berlin because the alternative is bankruptcy. No job offer. No safety net. Just a city where nobody knows your name and a language you barely speak.
 
 **Still user-defined (through dialogue choices):**
 
@@ -795,7 +795,7 @@ Episode 1 only, but his death haunts the rest.
 
 The arc within Episode 1:
 
-- The email (before you arrive)
+- Lena's recommendation (after the plane)
 - First meeting at Engel Haus
 - Watching you succeed
 - The moment he trusts you with something real
@@ -803,11 +803,7 @@ The arc within Episode 1:
 
 **The "Why You?" Question**
 
-Werner dies before you can ask him why he chose you. This is intentional. Throughout the series, you wonder. The betrayers wonder. Everyone assumes you must have been special somehow—that Werner saw something no one else saw.
-
-The truth? We never know. Maybe Werner had a reason. Maybe it was chance—he read an article you wrote, or heard about something you did, or simply saw your resume at the right moment. Maybe you were nothing special and he just needed someone.
-
-The ambiguity is the point. You perform certainty when you return as the Count—you act like you deserve everything you have—but underneath, you're still that person who got an email out of nowhere and said yes without knowing why.
+Werner dies before you can ask him why he invested so deeply in you. The surface answer is known: Lena recommended you after you saved her life on the plane. Werner hired you on his daughter's word. But the deeper question haunts: why the whisky, the du, the file access, the adoption into the inner circle? Lena's recommendation explains the hire. It does not explain Werner seeing a younger version of himself. It does not explain the cruelty about Felix or the command "Lena braucht jemanden, der bleibt." The ambiguity is the point -- not why you were hired, but why you were chosen. You perform certainty when you return as the Count -- you act like you deserve everything you have -- but underneath, you're still that person who bought a one-way ticket to Berlin with nothing and was handed a dynasty because a woman on a plane couldn't breathe.
 
 **What Lena Says (Episode 5)**
 
@@ -821,7 +817,7 @@ The User's clean narrative of betrayal gets complicated: if Werner used you too,
 
 Episode 1:
 
-- The email (read by you, voice-over by him)
+- Lena introduces the User; Werner assesses
 - First meeting in his office
 - The scene where he gives you real responsibility
 - The dinner where you meet the family (his assessment of everyone)

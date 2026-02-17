@@ -9,7 +9,7 @@
 
 ## Logline
 
-A young American, lured to Berlin by a dying industrialist's mysterious invitation, is framed and imprisoned by the three people closest to them, then returns years later under a new identity — fluent, wealthy, and methodical — to destroy each betrayer using the very ambitions that drove them to conspire.
+A young American, fleeing professional ruin, meets a woman on a plane to Berlin and saves her life. She brings them into her father's dynasty. They rise, fall in love, and are framed and imprisoned by the three people closest to them, then return years later under a new identity — fluent, wealthy, and methodical — to destroy each betrayer using the very ambitions that drove them to conspire.
 
 ---
 
@@ -105,7 +105,7 @@ The story contains: violence (the arrest, prison, physical intimidation), substa
 
 This is the section that makes Learning Land different from every other language product. The language learning is not layered on top of the story. The language learning IS the story.
 
-**The User.** Not a vague "young American." An architect and urban planner whose firm collapsed after a partner's embezzlement. They left America with debt and ruin behind them — a career destroyed by someone else's greed, a reputation shredded, a life that stopped making sense. Werner's offer is salvation: a position in Berlin with a real estate dynasty, the chance to use the skills that defined them before everything fell apart. Werner noticed the User's architectural knowledge specifically — it's what drew him to an outsider with no connections and no safety net. And it's that same knowledge, that instinct for reading blueprints and construction documents, that accidentally leads the User toward Felix's buried Dresden files. The User doesn't go looking for a conspiracy. They recognize a structural irregularity because that's what architects do.
+**The User.** Not a vague "young American." An architect and urban planner whose firm collapsed after a partner's embezzlement. They left America with debt and ruin behind them — a career destroyed by someone else's greed, a reputation shredded, a life that stopped making sense. They bought a one-way ticket to Berlin — no job offer, no safety net, just a city where nobody knows their name and the desperate hope that comes from having nothing left to lose. On the plane, they meet Lena Engel and save her life during an allergic reaction. Lena, grateful and impressed, introduces the User to her father Werner — and Werner, seeing a younger version of himself, hires the User into the dynasty. The User's architectural knowledge is what makes them valuable at Engel Entwicklung and what Werner recognizes as real talent. And it's that same knowledge, that instinct for reading blueprints and construction documents, that accidentally leads the User toward Felix's buried Dresden files. The User doesn't go looking for a conspiracy. They recognize a structural irregularity because that's what architects do.
 
 **Early episodes (1-2): Vulnerability.** The user's limited German is the character's limited German. Lena speaks German to you on the plane and you barely follow. Immigration officials speak too fast. Workplace conversations have subtext you can't parse. Lena's friends joke in Berlin dialect and you catch maybe half of it. The learning objectives are survival: introductions, directions, basic workplace communication, ordering food, understanding instructions. The emotional experience is authentic alienation — you're an outsider, and the language is why.
 
@@ -133,7 +133,7 @@ The series operates on three nested narrative circles, each providing its own em
 ### Series Circle (Dan Harmon Story Circle)
 
 1. **Comfort:** You're stuck in your American life — stalled, restless, watching potential rot.
-2. **Want:** Werner's email. The possibility of becoming someone new.
+2. **Want:** A one-way ticket to Berlin. The possibility of becoming someone new.
 3. **Unfamiliar situation:** Berlin. New language, new world, new rules you don't understand.
 4. **Adaptation:** You learn, you rise, you fall in love. You start to belong.
 5. **Get what you wanted:** Werner's trust. Lena's love. A future.
